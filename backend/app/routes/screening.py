@@ -127,9 +127,7 @@ def reorder(body: ReorderRequest):
 @router.post("/assistant")
 def assistant(body: AssistantRequest):
 
-    # -----------------------------
-    # Load Job
-    # -----------------------------
+  
     job = (
         supabase
         .table("jobs")
@@ -145,31 +143,23 @@ def assistant(body: AssistantRequest):
             detail="Job not found."
         )
 
-    # -----------------------------
-    # Load Existing Questions
-    # -----------------------------
+  
     questions = get_questions(body.job_id)
 
-    # -----------------------------
-    # Ask AI what to modify
-    # -----------------------------
+ 
     operations = edit_questions(
         job=job.data,
         questions=questions,
         hr_prompt=body.prompt
     )
 
-    # -----------------------------
-    # Apply changes
-    # -----------------------------
+
     updated_questions = apply_operations(
         body.job_id,
         operations
     )
 
-    # -----------------------------
-    # Return latest questions
-    # -----------------------------
+ 
     return {
         "success": True,
         "operations": [
