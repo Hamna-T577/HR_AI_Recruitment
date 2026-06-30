@@ -182,7 +182,7 @@ def save_job_endpoint(request: SaveJobRequest):
         
         response = save_job(job_data)
 
-# Newly created Job ID
+
         job_id = response.data[0]["id"]
         
         
@@ -193,7 +193,7 @@ def save_job_endpoint(request: SaveJobRequest):
         ChatService.update_draft(chat_id, draft)
         print("JOB ID:", job_id)
 
-# Fetch complete job details from Supabase
+
         job = (
     supabase
     .table("jobs")
@@ -203,13 +203,13 @@ def save_job_endpoint(request: SaveJobRequest):
     .execute()
 )
 
-# Generate screening questions using AI
+
         questions = generate_screening_questions(job.data)
 
-# Save generated questions
+
         save_questions(job_id, questions)
 
-# Retrieve saved questions
+
         saved_questions = get_questions(job_id)
 
         ChatService.mark_job_saved(
