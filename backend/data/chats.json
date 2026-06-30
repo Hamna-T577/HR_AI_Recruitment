@@ -1,0 +1,1187 @@
+{
+  "22530679-8ace-41a0-a72b-7f4be9de2f23": {
+    "chat_id": "22530679-8ace-41a0-a72b-7f4be9de2f23",
+    "title": "frontend developer",
+    "messages": [
+      {
+        "role": "user",
+        "content": "need frontend developer in  kannur",
+        "timestamp": "2026-06-25T11:04:41.613644"
+      },
+      {
+        "role": "assistant",
+        "content": "\nI researched this role and found common skills:\n\nHTML, CSS, JavaScript, jQuery, React, TypeScript, API integration, browser testing and debugging\n\n\nSuggested Salary Range:\n\nRs 6-50+ LPA (broad-market expectation), Rs 5-10 LPA (0-2 years), Rs 10-22 LPA (2-5 years), Rs 18-40 LPA (5-8 years), Rs 32-60 LPA (8-12 years), Rs 45-75+ LPA (12+ years)\n\n\nTo generate a professional Job Description, I still need:\n\n\n• Company Name\n• Experience Required\n• Employment Type\n\nYou can provide multiple details in one message.",
+        "timestamp": "2026-06-25T11:04:41.638755"
+      },
+      {
+        "role": "user",
+        "content": "xyz tech, 6 year, full time",
+        "timestamp": "2026-06-25T11:05:16.171884"
+      },
+      {
+        "role": "assistant",
+        "content": "\n# Job Summary\n\nWe are seeking an experienced Frontend Developer to join our team at XYZ Tech in Kannur. As a Frontend Developer, you will be responsible for creating high-quality and enjoyable user experiences by building interfaces that are simple, intuitive, performant, and reliable. With 6 years of experience and a strong background in HTML, CSS, JavaScript, jQuery, React, TypeScript, API integration, browser testing and debugging, layout aesthetics, SEO principles, Adobe Suite, Photoshop, and content management systems, you will be an integral part of our team.\n\n# Responsibilities\n\nCreate high-quality and enjoyable user experiences by building interfaces that are simple, intuitive, performant, and reliable, build, test, and ship user-facing features, build and maintain reusable code and libraries, guide front-end stack, identify and select the right tools and frameworks, assist in documenting, debugging, evaluating, and unit testing projects, mentor and pair-program with junior software engineers, participate in decision-making process, stay up-to-date on the latest front-end engineering\n\n# Requirements\n\nProven work experience as a Front-end developer, hands-on experience with markup languages, experience with JavaScript, CSS, and jQuery, familiarity with browser testing and debugging, in-depth understanding of the entire web development process, understanding of layout aesthetics, knowledge of SEO principles, familiarity with software like Adobe Suite, Photoshop, and content management systems, ability to perform well in a fast-paced environment, excellent analytical and multitasking skills, BSc degree in Computer Science or relevant field\n\n# Benefits\n\nCompetitive salary (Rs 18-40 LPA), full-time employment, opportunities for growth and professional development, collaborative and dynamic work environment\n\n\n---\n\n**Would you like to modify anything before saving?**\n\nExamples:\n• Increase experience to 3 years\n• Add AWS as required skill\n• Make it Remote\n• Increase salary\n• Remove Docker\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-25T11:05:16.198072"
+      }
+    ],
+    "draft": {
+      "title": "frontend developer",
+      "company_name": "xyz tech",
+      "location": "kannur",
+      "salary_range": "Rs 6-50+ LPA (broad-market expectation), Rs 5-10 LPA (0-2 years), Rs 10-22 LPA (2-5 years), Rs 18-40 LPA (5-8 years), Rs 32-60 LPA (8-12 years), Rs 45-75+ LPA (12+ years)",
+      "experience_years": "6 year",
+      "employment_type": "full time",
+      "required_skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "jQuery",
+        "React",
+        "TypeScript",
+        "API integration",
+        "browser testing and debugging",
+        "layout aesthetics",
+        "SEO principles",
+        "Adobe Suite",
+        "Photoshop",
+        "content management systems"
+      ],
+      "generated_jd": "\n# Job Summary\n\nWe are seeking an experienced Frontend Developer to join our team at XYZ Tech in Kannur. As a Frontend Developer, you will be responsible for creating high-quality and enjoyable user experiences by building interfaces that are simple, intuitive, performant, and reliable. With 6 years of experience and a strong background in HTML, CSS, JavaScript, jQuery, React, TypeScript, API integration, browser testing and debugging, layout aesthetics, SEO principles, Adobe Suite, Photoshop, and content management systems, you will be an integral part of our team.\n\n# Responsibilities\n\nCreate high-quality and enjoyable user experiences by building interfaces that are simple, intuitive, performant, and reliable, build, test, and ship user-facing features, build and maintain reusable code and libraries, guide front-end stack, identify and select the right tools and frameworks, assist in documenting, debugging, evaluating, and unit testing projects, mentor and pair-program with junior software engineers, participate in decision-making process, stay up-to-date on the latest front-end engineering\n\n# Requirements\n\nProven work experience as a Front-end developer, hands-on experience with markup languages, experience with JavaScript, CSS, and jQuery, familiarity with browser testing and debugging, in-depth understanding of the entire web development process, understanding of layout aesthetics, knowledge of SEO principles, familiarity with software like Adobe Suite, Photoshop, and content management systems, ability to perform well in a fast-paced environment, excellent analytical and multitasking skills, BSc degree in Computer Science or relevant field\n\n# Benefits\n\nCompetitive salary (Rs 18-40 LPA), full-time employment, opportunities for growth and professional development, collaborative and dynamic work environment\n",
+      "research_data": {
+        "query": "frontend developer job description,\n    required skills, responsibilities, requirements, salary range in India",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.greatfrontend.com/blog/frontend-developer-salary-india",
+            "title": "Frontend Developer Salary in India 2026: What to Expect at Every Level | Blog",
+            "content": "| Experience | Broad-market expectation | Product company or GCC upside | What usually changes pay |\n ---  --- |\n| 0-2 years | Rs 3-7 LPA | Rs 5-10 LPA | Web foundations, React basics, TypeScript, portfolio quality, internships |\n| 2-5 years | Rs 6-14 LPA | Rs 10-22 LPA | Owning features, API integration, testing, performance awareness |\n| 5-8 years | Rs 12-24 LPA | Rs 18-40 LPA | UI architecture, design systems, accessibility, mentoring, delivery judgment |\n| 8-12 years | Rs 20-35 LPA | Rs 32-60 LPA | Leading frontend scope, cross-team decisions, performance and reliability ownership |\n| 12+ years | Rs 30-50+ LPA | Rs 45-75+ LPA | Staff, principal, lead, architect, or manager scope; company type matters heavily | [...] New questions added in Jun 2026 ->\n\nPricing Sign in / up\n\nGet full access\n\n# Frontend Developer Salary in India 2026: What to Expect at Every Level\n\nA 2026 India frontend developer salary guide using Glassdoor, PayScale, Indeed, NodeFlair, Adecco, and AmbitionBox data with caveats by level, city, and employer type.\n\nTags\n\n#career\n\nAuthor\n\nGreatFrontEnd Team\n\n9 min read\nJun 16, 2026\n\nFrontend Developer Salary in India 2026: What to Expect at Every Level\n\nIn India, a typical frontend developer salary in 2026 sits around Rs 6.4-7.5 LPA in broad self-reported datasets, but product companies, GCCs, and senior roles can pay much higher. Treat averages as a starting point, not your ceiling. [...] | NodeFlair India | Updated June 8, 2026 | Median base salary Rs 62,500 per month, or about Rs 7.5 LPA; range Rs 37,500-1,87,500 per month | Mixes verified salaries and curated job listings |\n| Adecco India Salary Guide 2026 | 2026 guide | Front-end developer bands from about Rs 5-10 LPA at 0-3 years to about Rs 40-73 LPA at 15+ years | Recruiter/employer guide, not a self-reported salary dataset |\n| AmbitionBox | Latest accessible frontend software developer result was updated in 2025 | Historical context showed roughly Rs 2-16 LPA for less than 1 year to 4 years | Treat as 2025 context unless the page refreshes with 2026 data |",
+            "score": 0.81025416,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.ambitionbox.com/profile/front-end-developer-salary",
+            "title": "Front end Developer salaries in India by 59000+ Employees (Updated 2026)",
+            "content": "Talk career.\n\n Stay Anonymous Download the app\n\nImage 49: Scan to download\n\n   59.4k Salaries\n   1.6k Interviews\n   1.2k Jobs\n\n# Front end Developer salaries in India (Updated 2026)\n\nImage 50: Filter iconAll Filters\n\nImage 51: industry-imgIndustryImage 52: arrow-down\n\nImage 53: location-imgLocationImage 54: arrow-down\n\nImage 55: tag-imgCompany TypeImage 56: arrow-down\n\nImage 57: department-imgDepartmentImage 58: arrow-down\n\nTypical Salary RangeImage 59: info\n\n₹6 L/yr-₹6.7 L/yr\n\nwith 0 - 6 years experience\n\nImage 60: confidence-img\n\nHigh ConfidenceImage 61: info\n\nImage 62: confidence-img\n\nDoes the above salary look accurate to you?\n\nYes\n\nNo\n\nNot Sure\n\nImage 63\n\nAVG. SALARY\n\nImage 64: unlock background\n\nImage 65: lock\n\nUnlock\n\nImage 66\n\nTOP 10% EARN\n\nImage 67: unlock background [...] | Location | Avg. salary |\n --- |\n| Bengaluru Front end Developer Salary 10.6k salaries | Image 420: unlock background Image 421: lock Unlock ₹6.9 L/yr - ₹7.6 L/yr |\n| Hyderabad Front end Developer Salary 6.8k salaries | Image 422: unlock background Image 423: lock Unlock ₹6.2 L/yr - ₹6.8 L/yr |\n| Pune Front end Developer Salary 5.5k salaries | Image 424: unlock background Image 425: lock Unlock ₹6.4 L/yr - ₹7 L/yr |\n| Chennai Front end Developer Salary 4.7k salaries | Image 426: unlock background Image 427: lock Unlock ₹5.8 L/yr - ₹6.4 L/yr |\n| New Delhi Front end Developer Salary 4.4k salaries | Image 428: unlock background Image 429: lock Unlock ₹5.8 L/yr - ₹6.5 L/yr | [...] Popular\n\nSalary : High to Low\n\n| Location | Avg. salary |\n --- |\n| Bengaluru Front end Developer Salary 10.6k salaries | Image 183: unlock background Image 184: lock Unlock ₹6.9 L/yr - ₹7.6 L/yr |\n| Hyderabad Front end Developer Salary 6.8k salaries | Image 185: unlock background Image 186: lock Unlock ₹6.2 L/yr - ₹6.8 L/yr |\n| Login to view exact salary Login now |\n| Pune Front end Developer Salary 5.5k salaries | Image 187: unlock background Image 188: lock Unlock ₹6.4 L/yr - ₹7 L/yr |\n| Chennai Front end Developer Salary 4.7k salaries | Image 189: unlock background Image 190: lock Unlock ₹5.8 L/yr - ₹6.4 L/yr |\n| New Delhi Front end Developer Salary 4.4k salaries | Image 191: unlock background Image 192: lock Unlock ₹5.8 L/yr - ₹6.5 L/yr |\n| View moreImage 193: view-more-arrow |",
+            "score": 0.79580134,
+            "raw_content": null
+          },
+          {
+            "url": "https://resources.workable.com/front-end-developer-job-description",
+            "title": "Front-end Developer job&nbsp;description",
+            "content": "## Responsibilities\n\n   Use markup languages like HTML to create user-friendly web pages\n   Maintain and improve website\n   Optimize applications for maximum speed\n   Design mobile-based features\n   Collaborate with back-end developers and web designers to improve usability\n   Get feedback from, and build solutions for, users and customers\n   Write functional requirement documents and guides\n   Create quality mockups and prototypes\n   Help back-end developers with coding and troubleshooting\n   Ensure high quality graphic standards and brand consistency\n   Stay up-to-date on emerging technologies\n\n## Requirements and skills [...] ## Requirements and skills\n\n   Proven work experience as a Front-end developer\n   Hands on experience with markup languages\n   Experience with JavaScript, CSS and jQuery\n   Familiarity with browser testing and debugging\n   In-depth understanding of the entire web development process (design, development and deployment)\n   Understanding of layout aesthetics\n   Knowledge of SEO principles\n   Familiarity with software like Adobe Suite, Photoshop and content management systems\n   An ability to perform well in a fast-paced environment\n   Excellent analytical and multitasking skills\n   BSc degree in Computer Science or relevant field\n\n### Post this Front-end Developer job to over 200 job boards at once. Post this job now\n\n## Frequently asked questions [...] ## Front-end Developer responsibilities include:\n\n   Using markup languages like HTML to create user-friendly web pages\n   Maintaining and improving website\n   Optimizing applications for maximum speed\n\nImage 24: front-end developer job description\n\n### Want to generate a unique job description? Generate one in seconds with AI\n\n## Job brief\n\nWe are looking for a qualified Front-end developer to join our IT team. You will be responsible for building the ‘client-side’ of our web applications. You should be able to translate our company and customer needs into functional and appealing interactive applications.",
+            "score": 0.77792513,
+            "raw_content": null
+          },
+          {
+            "url": "https://builtin.com/articles/how-write-front-end-developer-job-description",
+            "title": "Front-end developer: Job Descriptions, Duties and Compensation.",
+            "content": "Responsibilities:\n\n Create high quality and enjoyable user experiences by building interfaces that are simple, intuitive, performant and reliable.\n Build, test and ship user-facing features in modern tools like [insert your tech stack here].\n Build and maintain reusable code and libraries for future use.\n Help guide our front end stack by identifying and selecting the right tools and frameworks for the job.\n Assist in documenting, debugging, evaluating, and unit testing projects.\n Mentor and pair-program with junior software engineers and other teams.\n Participate in the decision-making process.\n Stay up to date on the latest of front end engineering.\n\nRequirements [...] Job Description\n\nWe are looking for a front-end developer to join our engineering team. You will work with a tight-knit team of engineers, designers and product managers and bring a passion for user experience as well as meticulous attention to detail in order to build intuitive and elegant user experiences. You will have the opportunity to work with the latest tools, including [list your tech stack here]. You will play a key role in guiding our tech stack and will actively mentor your fellow developers.\n\nResponsibilities: [...] Key Responsibilities:\n\n Work with Product Managers to define product requirements.\n Collaborate with UX/UI Designers to build modern interfaces.\n Design scalable client-side architecture that works with a multi-tenant cloud API.\n Ensure secure coding standards to protect the clients against various vulnerabilities.\n Build reusable code and libraries for future use.\n Optimize application for maximum speed and scalability.\n Mentor junior team members and review their code.\n\nDesired Skills:",
+            "score": 0.76888984,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.indeed.com/hire/job-description/front-end-developer",
+            "title": "Front End Developer Job Description [Updated for 2026]",
+            "content": "## 45464 1781 front end developer 11.18 web developer 5.15 software engineer 3.75 react developer 2.43 software developer 1.47 148844 116059 29000.00 125200.88 290000.00 YEARLY 729 45387 2026-05-01 2026-05-31 2026-04-01 2026-04-30 2026-06-05 Front End Developer skills and qualifications\n\nA Front End Developer should have advanced technical skills and strong interpersonal skills to be effective on the job, including:\n\n Copy this section \n\nCopied to clipboardBuild a Job Description [...] Department: IT\n\nReports to:\n\nJob Description\n\nAs a Front-End Developer, you will develop ERP updates, new tools, reports. Maintain and deploy ERP relevant IT assets.\n\nResponsibilities\n\n Develop and improve the proprietary ERP system.\n\n Create and maintain reports.\n\n ERP Server maintenance.\n\n Working with management for process updates and reports.\n\n API integration to other software platforms.\n\nRequirements\n\n Degree in Computer Science, Engineering, Information Systems, or a relevant degree or experience.\n\n Experience with HTML, CSS, JavaScript, and software integration.\n\n Experience in software version control.\n\n Good time-management skills and problem-solving skills.\n\n Great interpersonal and communication skills.\n\nNice To Have\n\n Experience with Power BI. [...] Responsibilities & Requirements\n\n   3+ years of full-time experience professionally developing software as part of an engineering team, with a computer science or engineering degree from an accredited university\n   OR 5+ years of full-time experience professionally developing software as part of an engineering team.\n   Deep knowledge of at least two of the following technologies (the more the better!):\n   HTML/CSS/JS, with jQuery\n   Solving CSS/JS multi-browser compatibility problems\n   Front-end performance optimization\n   Understanding back-end technologies and databases is a plus\n   Python + Django\n   An interest in productivity software\n\nJob Type: Full-time\n\nSalary: $140,000.00 - $160,000.00 per year\n\nBenefits: \n   401(k)\n   Health insurance\n   Life insurance\n   Parental leave",
+            "score": 0.7636429,
+            "raw_content": null
+          }
+        ],
+        "response_time": 2.09,
+        "request_id": "d666bf53-4b93-4e5e-bb22-02e04dc655a5"
+      },
+      "research_summary": "SKILLS:\nHTML, CSS, JavaScript, jQuery, React, TypeScript, API integration, browser testing and debugging, layout aesthetics, SEO principles, Adobe Suite, Photoshop, content management systems\n\nSALARY:\nRs 6-50+ LPA (broad-market expectation), Rs 5-10 LPA (0-2 years), Rs 10-22 LPA (2-5 years), Rs 18-40 LPA (5-8 years), Rs 32-60 LPA (8-12 years), Rs 45-75+ LPA (12+ years)\n\nRESPONSIBILITIES:\nCreate high-quality and enjoyable user experiences by building interfaces that are simple, intuitive, performant, and reliable, build, test, and ship user-facing features, build and maintain reusable code and libraries, guide front-end stack, identify and select the right tools and frameworks, assist in documenting, debugging, evaluating, and unit testing projects, mentor and pair-program with junior software engineers, participate in decision-making process, stay up-to-date on the latest front-end engineering\n\nREQUIREMENTS:\nProven work experience as a Front-end developer, hands-on experience with markup languages, experience with JavaScript, CSS, and jQuery, familiarity with browser testing and debugging, in-depth understanding of the entire web development process, understanding of layout aesthetics, knowledge of SEO principles, familiarity with software like Adobe Suite, Photoshop, and content management systems, ability to perform well in a fast-paced environment, excellent analytical and multitasking skills, BSc degree in Computer Science or relevant field",
+      "suggested_skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "jQuery",
+        "React",
+        "TypeScript",
+        "API integration",
+        "browser testing and debugging",
+        "layout aesthetics",
+        "SEO principles",
+        "Adobe Suite",
+        "Photoshop",
+        "content management systems"
+      ],
+      "suggested_salary": "Rs 6-50+ LPA (broad-market expectation), Rs 5-10 LPA (0-2 years), Rs 10-22 LPA (2-5 years), Rs 18-40 LPA (5-8 years), Rs 32-60 LPA (8-12 years), Rs 45-75+ LPA (12+ years)",
+      "jd_summary": "We are seeking an experienced Frontend Developer to join our team at XYZ Tech in Kannur. As a Frontend Developer, you will be responsible for creating high-quality and enjoyable user experiences by building interfaces that are simple, intuitive, performant, and reliable. With 6 years of experience and a strong background in HTML, CSS, JavaScript, jQuery, React, TypeScript, API integration, browser testing and debugging, layout aesthetics, SEO principles, Adobe Suite, Photoshop, and content management systems, you will be an integral part of our team.",
+      "jd_responsibilities": "Create high-quality and enjoyable user experiences by building interfaces that are simple, intuitive, performant, and reliable, build, test, and ship user-facing features, build and maintain reusable code and libraries, guide front-end stack, identify and select the right tools and frameworks, assist in documenting, debugging, evaluating, and unit testing projects, mentor and pair-program with junior software engineers, participate in decision-making process, stay up-to-date on the latest front-end engineering",
+      "jd_requirements": "Proven work experience as a Front-end developer, hands-on experience with markup languages, experience with JavaScript, CSS, and jQuery, familiarity with browser testing and debugging, in-depth understanding of the entire web development process, understanding of layout aesthetics, knowledge of SEO principles, familiarity with software like Adobe Suite, Photoshop, and content management systems, ability to perform well in a fast-paced environment, excellent analytical and multitasking skills, BSc degree in Computer Science or relevant field",
+      "jd_benefits": "Competitive salary (Rs 18-40 LPA), full-time employment, opportunities for growth and professional development, collaborative and dynamic work environment",
+      "jd_generated": true
+    },
+    "created_at": "2026-06-25T11:04:11.123805",
+    "updated_at": "2026-06-25T11:05:16.246688"
+  },
+  "89b51166-6191-4819-8577-1f45f4936646": {
+    "chat_id": "89b51166-6191-4819-8577-1f45f4936646",
+    "title": "QA engineer",
+    "messages": [
+      {
+        "role": "user",
+        "content": "QA engineer at Global Tech",
+        "timestamp": "2026-06-28T19:48:22.291064"
+      },
+      {
+        "role": "assistant",
+        "content": "\nI researched this role and found common skills:\n\nSelenium, Java, Python, JavaScript, API Testing, CI/CD Integration, Performance Testing, SQL\n\n\nSuggested Salary Range:\n\n₹4-15 LPA in India, with average salaries ranging from ₹3.5 LPA for entry-level to ₹50 LPA for senior-level positions\n\n\nTo generate a professional Job Description, I still need:\n\n\n• Experience Required\n• Employment Type\n\nYou can provide multiple details in one message.",
+        "timestamp": "2026-06-28T19:48:22.345951"
+      },
+      {
+        "role": "user",
+        "content": "3 year, full time",
+        "timestamp": "2026-06-28T19:48:51.850793"
+      },
+      {
+        "role": "assistant",
+        "content": "\n# Job Summary\n\nWe are seeking an experienced QA Engineer to join our team at Global Tech. As a QA Engineer, you will be responsible for ensuring the quality of our software products by designing and implementing tests, debugging, and defining corrective actions. You will work closely with our development team to deliver high-quality products and think and act on behalf of the end-user to address their needs, ability, and knowledge.\n\n# Responsibilities\n\nPerform software testing to ensure the software meets all requirements, create and run test cases, report bugs to the development team, troubleshoot issues, set up test environments, and perform other duties as assigned. Think and act on behalf of the end-user to address their needs, ability, and knowledge.\n\n# Requirements\n\nBachelor’s Degree in IT/Computer Science with a minimum of 60% marks, 3 years of experience in software testing, ability to design and implement tests, debug and define corrective actions, and work with development teams to deliver high-quality products. Proficiency in Selenium, Java, Python, JavaScript, API Testing, CI/CD Integration, Performance Testing, SQL, Git, and Agile/Scrum is required.\n\n# Benefits\n\nCompetitive salary (₹4-15 LPA), opportunities for professional growth and development, and the chance to work with a talented team of professionals in a dynamic and innovative environment.\n\n\n---\n\n**Would you like to modify anything before saving?**\n\nExamples:\n• Increase experience to 3 years\n• Add AWS as required skill\n• Make it Remote\n• Increase salary\n• Remove Docker\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-28T19:48:51.889572"
+      },
+      {
+        "role": "user",
+        "content": "location is kasaragod",
+        "timestamp": "2026-06-28T19:49:19.255441"
+      },
+      {
+        "role": "assistant",
+        "content": "# Job Summary\n\nWe are seeking an experienced QA Engineer to join our team at Global Tech. As a QA Engineer, you will be responsible for ensuring the quality of our software products by designing and implementing tests, debugging, and defining corrective actions. You will work closely with our development team to deliver high-quality products and think and act on behalf of the end-user to address their needs, ability, and knowledge.\n\n# Responsibilities\n\nPerform software testing to ensure the software meets all requirements, create and run test cases, report bugs to the development team, troubleshoot issues, set up test environments, and perform other duties as assigned. Think and act on behalf of the end-user to address their needs, ability, and knowledge.\n\n# Requirements\n\nBachelor’s Degree in IT/Computer Science with a minimum of 60% marks, 3 years of experience in software testing, ability to design and implement tests, debug and define corrective actions, and work with development teams to deliver high-quality products. Proficiency in Selenium, Java, Python, JavaScript, API Testing, CI/CD Integration, Performance Testing, SQL, Git, and Agile/Scrum is required.\n\n# Benefits\n\nCompetitive salary (₹4-15 LPA), opportunities for professional growth and development, and the chance to work with a talented team of professionals in a dynamic and innovative environment.\n\nUPDATED_FIELDS:\ntitle: UNCHANGED\ncompany_name: UNCHANGED\nlocation: Kasaragod\nexperience_years: UNCHANGED\nemployment_type: UNCHANGED\nsalary_range: UNCHANGED\nrequired_skills: UNCHANGED\n\n---\n\n**Would you like to modify anything else?**\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-28T19:49:19.285873"
+      }
+    ],
+    "draft": {
+      "title": "QA engineer",
+      "company_name": "Global Tech",
+      "location": "Kasaragod",
+      "salary_range": "₹4-15 LPA in India, with average salaries ranging from ₹3.5 LPA for entry-level to ₹50 LPA for senior-level positions",
+      "experience_years": "3 year",
+      "employment_type": "full time",
+      "required_skills": [
+        "Selenium",
+        "Java",
+        "Python",
+        "JavaScript",
+        "API Testing",
+        "CI/CD Integration",
+        "Performance Testing",
+        "SQL",
+        "Git",
+        "Agile/Scrum"
+      ],
+      "generated_jd": "# Job Summary\n\nWe are seeking an experienced QA Engineer to join our team at Global Tech. As a QA Engineer, you will be responsible for ensuring the quality of our software products by designing and implementing tests, debugging, and defining corrective actions. You will work closely with our development team to deliver high-quality products and think and act on behalf of the end-user to address their needs, ability, and knowledge.\n\n# Responsibilities\n\nPerform software testing to ensure the software meets all requirements, create and run test cases, report bugs to the development team, troubleshoot issues, set up test environments, and perform other duties as assigned. Think and act on behalf of the end-user to address their needs, ability, and knowledge.\n\n# Requirements\n\nBachelor’s Degree in IT/Computer Science with a minimum of 60% marks, 3 years of experience in software testing, ability to design and implement tests, debug and define corrective actions, and work with development teams to deliver high-quality products. Proficiency in Selenium, Java, Python, JavaScript, API Testing, CI/CD Integration, Performance Testing, SQL, Git, and Agile/Scrum is required.\n\n# Benefits\n\nCompetitive salary (₹4-15 LPA), opportunities for professional growth and development, and the chance to work with a talented team of professionals in a dynamic and innovative environment.\n\nUPDATED_FIELDS:\ntitle: UNCHANGED\ncompany_name: UNCHANGED\nlocation: Kasaragod\nexperience_years: UNCHANGED\nemployment_type: UNCHANGED\nsalary_range: UNCHANGED\nrequired_skills: UNCHANGED",
+      "research_data": {
+        "query": "QA engineer job description,\n    required skills, responsibilities, requirements, salary range in India",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.youtube.com/watch?v=9avwX6C5seE",
+            "title": "QA (Quality Assurance) Engineer Career Path | Role, Skills, Salary, Roadmap | Get Started | Uplatz",
+            "content": "A QA (Quality Assurance) Engineer is a professional responsible for planning, designing, and executing tests to ensure that software products meet quality standards and function correctly across different platforms. QA Engineers work on both manual testing and automated testing using tools like Selenium, JMeter, Postman, Cypress, Appium, Jenkins, and TestRail. Their role involves writing test cases, identifying defects, performing regression and performance testing, and collaborating closely with development teams to deliver reliable products. Salaries for QA Engineers in India typically range from ₹4-15 LPA, while global salaries can range from $60,000 to $120,000+ depending on experience, industry, and specialization. The career roadmap often starts from QA Intern or Junior Tester,",
+            "score": 0.92392945,
+            "raw_content": null
+          },
+          {
+            "url": "https://salaryinhand.in/salaries/qa-engineer",
+            "title": "QA Engineer Salary in India 2026 | Salary Calculator India",
+            "content": "\\Monthly in-hand calculated using New Tax Regime (FY 2026-27) with standard assumptions.Use our calculator for personalized calculations.\n\n## Quick In-Hand Salary Reference\n\nSee estimated take-home salary for common QA EngineerCTC packages:\n\n5LPA\n\n₹35,465/mo10LPA\n\n₹71,129/mo15LPA\n\n₹1,00,308/mo20LPA\n\n₹1,29,339/mo25LPA\n\n₹1,56,134/mo30LPA\n\n₹1,80,693/mo40LPA\n\n₹2,28,208/mo50LPA\n\n₹2,75,722/mo\n\n## Top Companies Hiring QA Engineers\n\nGoogleMicrosoftAmazonFlipkartUberAtlassianAdobeSalesforceOracleSAPInfosysTCSWiproCognizant\n\n## Key Skills Required\n\n ✓Selenium/Cypress/Playwright\n ✓Java/Python/JavaScript\n ✓API Testing (Postman, REST Assured)\n ✓CI/CD Integration\n ✓Performance Testing\n ✓SQL\n ✓Git\n ✓Agile/Scrum\n\n## Valuable Certifications [...] ## QA EngineerSalary by Experience Level\n\n| Experience | Salary Range | Average CTC | Monthly In-Hand\\ | Typical Roles |\n ---  --- \n| Fresher  0-1 years | ₹2.5 LPA - ₹5 LPA | ₹3.5 LPA | ₹24,765 | QA Engineer, Test Engineer |\n| Junior  1-3 years | ₹4 LPA - ₹9 LPA | ₹6 LPA | ₹42,598 | QA Engineer, Automation Engineer |\n| Mid-Level  3-5 years | ₹7 LPA - ₹15 LPA | ₹10 LPA | ₹71,129 | Senior QA Engineer, SDET |\n| Senior  5-8 years | ₹12 LPA - ₹25 LPA | ₹18 LPA | ₹1,18,134 | Lead QA Engineer, Senior SDET |\n| Lead/Manager  8-12 years | ₹20 LPA - ₹40 LPA | ₹28 LPA | ₹1,71,191 | QA Manager, Test Architect |\n| Director  12+ years | ₹35 LPA - ₹80 LPA | ₹50 LPA | ₹2,75,722 | Director of QA, VP Quality Engineering | [...] 💰\n\n# Salary Calculator India\n\nFY 2026-27\n\nCalculate Now\n\n# QA Engineer Salary in India 2026\n\nComplete salary guide with in-hand calculations, career growth, and negotiation tips\n\nLast Updated: June 2026| FY 2026-27\n\n## Salary Overview\n\nEntry Level\n\n₹3.5 LPA\n\n0-1 years\n\nMid Level\n\n₹10 LPA\n\n3-5 years\n\nSenior Level\n\n₹50 LPA\n\n12+ years\n\n## Overview\n\nQA Engineers ensure software quality through testing and automation. The role has evolved from manual testing to automation engineering, with modern QA Engineers writing code and building test frameworks.\n\nIn 2026, Automation Engineers and SDETs (Software Development Engineers in Test) command significantly higher salaries than manual testers. Expertise in test automation frameworks and CI/CD integration is essential.",
+            "score": 0.8877607,
+            "raw_content": null
+          },
+          {
+            "url": "https://dataresolve.com/jd-qaengineer.php",
+            "title": "Job Description - Quality Assurance(QA) Engineer",
+            "content": "logo\n\nVirtual Tour\n\nSIGN UP\n\n\n\n\")\n\nJob Description - Quality Assurance(QA) Engineer\n\n# Quality Assurance(QA) Engineer\n\nNo. of openings: 1  \n Location: Noida   \n Experience: 2-3 years\n\n## Educational Qualifications:\n\n Bachelor’s Degree (B.E./B.Tech / BCA) in IT/Computer Science (Min 60%)\n\n## Job brief\n\nThis role involves designing and implementing tests, debugging and defining corrective actions. QA Engineer role plays an important part in company's product development process.\n\n## Responsibilities [...] ## Responsibilities\n\n To perform software testing to see if the software meets all the requirements i.e it performs the functions it is supposed to in all the environments intended.\n To create and run test cases based on the input provided by the development team.\n To ensure full understanding of the issue/bug found and report the same to the development team.\n To gather logs, configuration details in case of a bug and provide the same to the development team.\n To set up test environments.\n To troubleshoot issues reported by the customers in live production environments and provide logs and configuration details to reproduce the issue to development team\n Perform other duties and projects as assigned.\n\n## Requirements",
+            "score": 0.8440111,
+            "raw_content": null
+          },
+          {
+            "url": "https://omnivoo.com/blog/qa-engineer-salary-india-2026",
+            "title": "QA Engineer Salary in India 2026: Benchmarks by Experience and City — Omnivoo",
+            "content": "Junior QA engineers write basic test scripts, execute test plans, and learn automation frameworks. Mid-level engineers own test automation for product surfaces, design test strategies, and build reusable testing utilities. Senior engineers architect test frameworks, establish quality metrics, and lead testing across multiple teams. Lead engineers and QA architects define organization-wide quality strategy, tool selection, and testing standards.\n\nThe compensation gap between pure manual testers and automation engineers is stark. Manual testers with 3-7 years of experience typically earn ₹4-8L, while automation engineers at the same experience level command ₹8-16L, a difference that reflects the higher technical bar and greater organizational impact.\n\n## Salary Variation by City Tier [...] | Experience Level | Years of Exp | Annual CTC (INR) | Annual CTC (USD) |\n ---  --- |\n| Junior QA Engineer | 0 - 3 years | ₹4,00,000 - ₹7,00,000 | $4,800 - $8,400 |\n| Mid-Level QA Engineer | 3 - 7 years | ₹8,00,000 - ₹16,00,000 | $9,600 - $19,200 |\n| Senior QA Engineer | 7 - 12 years | ₹16,00,000 - ₹28,00,000 | $19,200 - $33,500 |\n| Lead / QA Architect | 12+ years | ₹28,00,000 - ₹42,00,000 | $33,500 - $50,300 | [...] ### Security Testing\n\nApplication security testing has moved from a niche specialty to a core quality concern. QA engineers with skills in OWASP testing methodologies, penetration testing basics, API security validation, and security automation command 30-45% premiums. The intersection of quality and security engineering is one of the fastest-growing compensation areas in India’s tech market.\n\n### API and Contract Testing\n\nWith microservices architectures dominating modern systems, QA engineers who excel at API testing using tools like Postman, REST Assured, and Pact for contract testing are highly valued. This skill is especially important for backend-heavy applications where UI testing alone is insufficient. These professionals earn 20-30% above generalist automation engineers.",
+            "score": 0.7769112,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.roberthalf.com/au/en/job-details/quality-assurance-engineer",
+            "title": "Quality Assurance Engineer Job Description",
+            "content": "Because QA Engineers need to maximise the final quality of a product, they are required to be able to put themselves in the mindset of the end-user.This means Quality Assurance Engineers should be involved in each step of the software development lifecycle, working across teams and communicating with clients, in order to ensure that the end-user and the client are satisfied with the resulting product.Other essential duties and responsibilities include: Plan and coordinate testing activities Identify, report, and track bugs; monitor debugging results Design and develop automation scripts Develop testing processes and best practice procedures Work with design, dev, and product teams; liaise with client if required Stay up-to-date on latest developments in the field [...] Submit your resume or request talent now and our expert recruiters will be with you shortly.Robert Half can assist you with your quality assurance engineer staffing needs.   \n\nSalary for Quality Assurance Engineer\n\n### 90000 - 130000\n\n25th percentile\n\n90000\n\nThe candidate is new to the role or has limited experience and is building necessary skills.\n\n50th percentile\n\n110000\n\nThe candidate has moderate experience in the role, meets most requirements or has equivalent transferable skills, and may also have relevant certifications.\n\n75th percentile\n\n130000\n\nThe candidate has extensive experience and advanced skills for the role, and may also have specialised certifications. [...] # Quality Assurance Engineer\n\n## What is a QA Engineer?\n\nQuality Assurance Engineers are responsible for quality assurance of a software product. It is their job to improve the software development process and ensure each step is completed to the highest standard possible.They are required to think and act on behalf of the end-user in order to address not just their needs from the product, but their level of ability and knowledge. \n\n## Quality Assurance engineer job description",
+            "score": 0.77446437,
+            "raw_content": null
+          }
+        ],
+        "response_time": 1.45,
+        "request_id": "3c4428cb-d982-4b13-9b7d-6d6e0cd8366b"
+      },
+      "research_summary": "SKILLS:\nSelenium, Java, Python, JavaScript, API Testing, CI/CD Integration, Performance Testing, SQL, Git, Agile/Scrum\n\nSALARY:\n₹4-15 LPA in India, with average salaries ranging from ₹3.5 LPA for entry-level to ₹50 LPA for senior-level positions\n\nRESPONSIBILITIES:\nTo perform software testing to ensure the software meets all requirements, create and run test cases, report bugs to the development team, troubleshoot issues, set up test environments, and perform other duties as assigned. They are also required to think and act on behalf of the end-user to address their needs, ability, and knowledge.\n\nREQUIREMENTS:\nBachelor’s Degree in IT/Computer Science with a minimum of 60% marks, 2-3 years of experience in software testing, ability to design and implement tests, debug and define corrective actions, and work with development teams to deliver high-quality products. Junior QA engineers should have basic knowledge of test automation frameworks, while mid-level and senior engineers should have expertise in automation engineering, CI/CD integration, and performance testing.",
+      "suggested_skills": [
+        "Selenium",
+        "Java",
+        "Python",
+        "JavaScript",
+        "API Testing",
+        "CI/CD Integration",
+        "Performance Testing",
+        "SQL",
+        "Git",
+        "Agile/Scrum"
+      ],
+      "suggested_salary": "₹4-15 LPA in India, with average salaries ranging from ₹3.5 LPA for entry-level to ₹50 LPA for senior-level positions",
+      "jd_summary": "We are seeking an experienced QA Engineer to join our team at Global Tech. As a QA Engineer, you will be responsible for ensuring the quality of our software products by designing and implementing tests, debugging, and defining corrective actions. You will work closely with our development team to deliver high-quality products and think and act on behalf of the end-user to address their needs, ability, and knowledge.",
+      "jd_responsibilities": "Perform software testing to ensure the software meets all requirements, create and run test cases, report bugs to the development team, troubleshoot issues, set up test environments, and perform other duties as assigned. Think and act on behalf of the end-user to address their needs, ability, and knowledge.",
+      "jd_requirements": "Bachelor’s Degree in IT/Computer Science with a minimum of 60% marks, 3 years of experience in software testing, ability to design and implement tests, debug and define corrective actions, and work with development teams to deliver high-quality products. Proficiency in Selenium, Java, Python, JavaScript, API Testing, CI/CD Integration, Performance Testing, SQL, Git, and Agile/Scrum is required.",
+      "jd_benefits": "Competitive salary (₹4-15 LPA), opportunities for professional growth and development, and the chance to work with a talented team of professionals in a dynamic and innovative environment.",
+      "jd_generated": true
+    },
+    "created_at": "2026-06-28T19:47:06.651727",
+    "updated_at": "2026-06-28T19:49:19.312682"
+  },
+  "34a93e83-d420-43ef-af8c-e7da144ed624": {
+    "chat_id": "34a93e83-d420-43ef-af8c-e7da144ed624",
+    "title": "python engineer",
+    "messages": [
+      {
+        "role": "user",
+        "content": "python engineer in kochi",
+        "timestamp": "2026-06-29T10:53:01.917491"
+      },
+      {
+        "role": "assistant",
+        "content": "\nI researched this role and found common skills:\n\nPython programming, object-relational mapping (ORM), front-end technologies (like JavaScript and HTML5), expertise in at least one popular Python framework (like Django, Flask, or Pyramid), knowledge of database systems (SQL and NoSQL)\n\n\nSuggested Salary Range:\n\nRs 28 to 65 LPA (depending on experience and location)\n\n\nTo generate a professional Job Description, I still need:\n\n\n• Company Name\n• Experience Required\n• Employment Type\n\nYou can provide multiple details in one message.",
+        "timestamp": "2026-06-29T10:53:01.949501"
+      },
+      {
+        "role": "user",
+        "content": "IBM , 5 year, full time",
+        "timestamp": "2026-06-29T10:53:27.127757"
+      },
+      {
+        "role": "assistant",
+        "content": "\n# Job Summary\n\nWe are seeking an experienced Python Engineer to join our team at IBM in Kochi. The successful candidate will have a strong background in Python programming, expertise in popular frameworks, and experience with database systems. The role involves collaborating with cross-functional teams, designing and implementing software features, and optimizing application performance.\n\n# Responsibilities\n\nWriting efficient, reusable, and testable code in Python, collaborating with cross-functional teams to design and implement software features, debugging and resolving software defects, optimizing application performance and ensuring scalability, participating in code reviews and providing constructive feedback, documenting code and technical specifications, assisting in the development and maintenance of Python applications\n\n# Requirements\n\n5 to 10 years of experience in Python development, Bachelor's degree in Computer Science or related field, experience with AWS and REST API, experience working with frameworks like Django or Flask, strong problem-solving skills, team spirit, good communication skills, ability to work in a team and take ownership of projects, experience with software development methodologies (Agile and Scrum)\n\n# Benefits\n\nCompetitive salary (Rs 28 to 65 LPA), full-time employment, opportunity to work with a leading company like IBM, collaborative and dynamic work environment\n\n\n---\n\n**Would you like to modify anything before saving?**\n\nExamples:\n• Increase experience to 3 years\n• Add AWS as required skill\n• Make it Remote\n• Increase salary\n• Remove Docker\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-29T10:53:27.161765"
+      }
+    ],
+    "draft": {
+      "title": "python engineer",
+      "company_name": "IBM",
+      "location": "kochi",
+      "salary_range": "Rs 28 to 65 LPA (depending on experience and location)",
+      "experience_years": "5 year",
+      "employment_type": "full time",
+      "required_skills": [
+        "Python programming",
+        "object-relational mapping (ORM)",
+        "front-end technologies (like JavaScript and HTML5)",
+        "expertise in at least one popular Python framework (like Django",
+        "Flask",
+        "or Pyramid)",
+        "knowledge of database systems (SQL and NoSQL)"
+      ],
+      "generated_jd": "\n# Job Summary\n\nWe are seeking an experienced Python Engineer to join our team at IBM in Kochi. The successful candidate will have a strong background in Python programming, expertise in popular frameworks, and experience with database systems. The role involves collaborating with cross-functional teams, designing and implementing software features, and optimizing application performance.\n\n# Responsibilities\n\nWriting efficient, reusable, and testable code in Python, collaborating with cross-functional teams to design and implement software features, debugging and resolving software defects, optimizing application performance and ensuring scalability, participating in code reviews and providing constructive feedback, documenting code and technical specifications, assisting in the development and maintenance of Python applications\n\n# Requirements\n\n5 to 10 years of experience in Python development, Bachelor's degree in Computer Science or related field, experience with AWS and REST API, experience working with frameworks like Django or Flask, strong problem-solving skills, team spirit, good communication skills, ability to work in a team and take ownership of projects, experience with software development methodologies (Agile and Scrum)\n\n# Benefits\n\nCompetitive salary (Rs 28 to 65 LPA), full-time employment, opportunity to work with a leading company like IBM, collaborative and dynamic work environment\n",
+      "research_data": {
+        "query": "python engineer job description,\n    required skills, responsibilities, requirements, salary range in India",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.hire22.ai/hr-trendz/python-developer-job-description",
+            "title": "Python Developer Job Description: Roles, Skills and Salary India 2026",
+            "content": "| Role Variant | Primary Focus | Company Context | Salary Range India 2026 |\n ---  --- |\n| Backend Python Developer | APIs, microservices, scalable backend | Product companies, GCCs, fintech | Rs 28 to 65 LPA |\n| Data Python Developer | ETL, data pipelines, analytics | SaaS, AI/ML startups, GCCs | Rs 22 to 55 LPA |\n| Full-Stack Python Developer | Backend plus UI, deployment | Tech startups, SaaS, mid-size IT | Rs 28 to 45 LPA |\n| Automation Python Developer | Test scripting, RPA, DevOps | IT services, QA-heavy orgs | Rs 14 to 28 LPA |\n| AI/ML Python Developer | Model development, AI integration | AI-first product companies, GCCs | Rs 35 to 70 LPA | [...] This template is designed for hiring managers or engineering leaders at mid-size to large companies, GCCs, or funded product startups (Series B and above) looking for a senior Python Developer with deep experience in backend, data, or full-stack development.\n\nJob Title: Senior Python Developer\n\nLocation: Bangalore / Hybrid\n\nExperience: 5 to 10 years\n\nReporting to: Engineering Manager / Head of Technology\n\nDepartment: Engineering / Product Development\n\nCompensation: Rs 28 to 55 LPA fixed + 10 to 20 percent annual bonus + ESOPs (as applicable) [...] | Role | Primary Accountability | India-Specific Context |\n --- \n| Python Developer | Build, deploy, and maintain Python-based applications or systems | Must meet DPDP 2023 compliance and GCC global code review standards for backend/data work |\n| Java Developer | Develop, optimise, and maintain Java-based applications | Preferred for legacy enterprise systems, BFSI regulatory requirements, and SEBI LODR tech mandates |\n| Data Engineer | Architect, build, and maintain data pipelines and warehouses | Owns data lineage and compliance under DPDP 2023, often works closely with Python or Java developers |",
+            "score": 0.86981434,
+            "raw_content": null
+          },
+          {
+            "url": "https://in.indeed.com/hire/job-description/python-developer",
+            "title": "Python Developer Job Description [Updated 2026] - Indeed",
+            "content": "## Python Developer Salary Expectations\n\nPython developers salaries in India have increased dramatically after Data Science came into the picture. A Python developer’s average annual salary in India is ₹8,15,153. According to the years of experience, the salary ranges between ₹2 Lakhs to ₹9 Lakhs. These salaries are according to the 1.8k salaries reported to Indeed.com.\n\n## Job Description Samples For Similar Positions\n\nIf Python developer is not quite the position you are planning to recruit for, here are some other job description samples for closely related positions:\n\n Software Developer\n Front End Developer\n Web Developer\n\n## Python Developers Job description FAQs\n\n### What makes a good Python developer? [...] Job Type: Full-time  \n    \n  Benefits:\n- Health insurance\n- Provident Fund  \n    \n  Schedule:\n- Day shift  \n    \n  Ability to commute/relocate:\n- Airoli, Navi Mumbai - 400708, Maharashtra: Reliably commute or planning to relocate before starting work (Required)  \n    \n  Education:\n- Bachelor's (Preferred)  \n    \n  Experience:\n- Python: 2-4 years (Preferred)  \n    \n  Job Types: Full-time, Permanent  \n    \n  Salary: ₹400,000.00 - ₹600,000.00 per year  \n    \n  Schedule:\n- Day shift\n- Monday to Friday  \n    \n    \n    \n  Ability to commute/relocate:\n- Navi Mumbai, Maharashtra: Reliably commute or planning to relocate before starting work (Required)  \n    \n  Education:\n- Bachelor's (Preferred)  \n    \n  Experience:\n- Python: 1 year (Preferred)\n- total work: 1 year (Preferred) [...] Skills Required :  \n  \n- Work experience as a Python Developer\n- Expertise in at least one popular Python framework (like Django, Flask or Pyramid)\n- Knowledge of object-relational mapping (ORM)\n- Familiarity with front-end technologies (like JavaScript and HTML5)\n- Team spirit\n- Good problem-solving skills  \n    \n  Roles & Responsibilities :\n- Write effective, scalable code\n- Develop back-end components to improve responsiveness and overall performance.\n- Integrate user-facing elements into applications.\n- Test and debug programs.\n- Improve functionality of existing systems.\n- Implement security and data protection solutions.\n- Assess and prioritize feature requests.\n- Co-ordinate with internal teams to understand user requirements and provide technical solutions.",
+            "score": 0.72675586,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=QiJ20NDOpSc&vl=en",
+            "title": "Python Developer Salary 2026| Python Developer Jobs |Career in Python| Simplilearn",
+            "content": "it suitable for developing robotic process automation solutions across industries. So these were some job trends of Python developer in 2023. Now let's move on to the exciting part that is Python developer salary. The salary range of a Python developer can vary based on factors such as experience, skill set, specialization, company size and location. Staying up to date with industry trends and continuously enhancing one's skill can lead to a higher earning potential in this in demand field. The salary range for a Python developers in India varies based on experience in India. A Python developer with one year of experience can expect a salary ranging from 2.4 to 6 LBA. For developers with more experience such as 2 to 3 years, the salary range increases to 2.8 to 9.1 LPA. And for those with [...] range increases to 2.8 to 9.1 LPA. And for those with four years of experience, the salary range expands further to 4 to 13 lakh perom as per ambition box. These figures reflect the average salary levels for Python developers in India based on their years of experience. Based on data from Indeed, the salary of an entry-level Python developer in the United States is approximately $65,000 annually, equivalent to 30.7 per hour. For mid-level Python developers, the average salary is around $82,000 per year, that is 38.8 per hour. And experienced Python developers, on the other hand, earn an average of $114,000 per year. So, these were the Python developer salaries. Now let's understand why Python developers are paid so much. So why are Python developer paid so much? The Python developers are",
+            "score": 0.6565047,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=xZTt6a0Mqic&vl=en",
+            "title": "Python Developer Resume  | Python Developer Skill Set, Jobs, Roles  | Edureka Rewind - 3",
+            "content": "is a lot of confusion about how much a python developer actually gets paid if we talk about a python developer in United States the average salary is about ninety thousand dollars a year and the highest can even reach up to 135 000 a year as well talking about the salary of a junior or entry level python developer in India the average salary is about 500 000 rupees a year and for a senior python developer the average salary goes around 600 000 rupees a year as well and if we talk about the highest it may go up to 2 million rupees a year as well according to your skill set and your experience now with the current job market it is going to go higher with the latest developments and since python is very easy to learn it has a misconception that getting a job as a python developer is going to [...] I'm gonna read out the job description for you guys so it says we are looking for a python developer to join our engineering team and help us develop and maintain various software products then they have given the responsibilities that you're gonna handle during this job which says python developer responsibilities include writing and testing code debugging programs and integrating applications with third-party web services and to be successful in this role you should have experience using server side logic and work well in a team so this is basically a job description which a company gives you which actually you know handles all the responsibilities that you're going to consider while working on that job and ultimately you'll build highly responsive web applications that align with your [...] and there has to be certain leadership skills that you require because you will be handling a team of certain people if you are an experienced python developer so leadership actually plays a very important role there and you should have experience working with AWS and rest API as well and then you should have an experience with Frameworks like Django or flask as well where you have actually made some applications using those Frameworks and last but not least you should have a degree in BSE in computer science or engineering or any required relevant field so these are the skills that are required for any senior python developer guys and now that we are done discussing the required skills let's talk about how we can build a resume for a python developer so first of all whenever we are",
+            "score": 0.59033114,
+            "raw_content": null
+          },
+          {
+            "url": "https://arc.dev/job-descriptions/python-developer",
+            "title": "Python Developer Job Description Template - Arc.dev",
+            "content": "In this position, your responsibilities will include:\n\n Writing efficient, reusable, and testable code in Python\n Collaborating with cross-functional teams, including front-end developers, to design and implement software features\n Debugging and resolving software defects\n Optimizing application performance and ensuring scalability\n Keeping up-to-date with the latest Python developments and best practices\n Participating in code reviews and providing constructive feedback\n Documenting code and technical specifications\n\n#### Required Python developer requirements, qualifications & skills: [...] #### Responsibilities:\n\n Assisting in the development and maintenance of Python applications\n Collaborating with senior developers to design and implement software features\n Writing clean and well-documented code\n Participating in debugging and troubleshooting efforts\n Learning about software development methodologies (Agile and Scrum) through practical experience\n Contributing to code reviews and absorbing feedback\n Adhering to coding standards and best practices\n Developing a solid understanding of database systems (SQL and NoSQL)\n\n#### Required skills & experience: [...] #### Responsibilities:\n\n Architecting and developing high-quality, scalable software solutions\n Providing technical leadership and guidance to project teams\n Collaborating with stakeholders to define project requirements and objectives\n Ensuring code quality, security, and performance through rigorous testing and review\n Reviewing and optimizing existing code to enhance efficiency and maintainability\n Mentoring and coaching junior developers, fostering their growth and development\n Staying up-to-date on industry trends, emerging technologies, and best practices\n Taking ownership of projects from conception to delivery, ensuring successful outcomes\n\n#### Required skills & experience:",
+            "score": 0.5568099,
+            "raw_content": null
+          }
+        ],
+        "response_time": 1.38,
+        "request_id": "a7b3d630-0da2-4fd2-b894-c3eb88c1c90c"
+      },
+      "research_summary": "SKILLS:\nPython programming, object-relational mapping (ORM), front-end technologies (like JavaScript and HTML5), expertise in at least one popular Python framework (like Django, Flask, or Pyramid), knowledge of database systems (SQL and NoSQL)\n\nSALARY:\nRs 28 to 65 LPA (depending on experience and location)\n\nRESPONSIBILITIES:\nWriting efficient, reusable, and testable code in Python, collaborating with cross-functional teams to design and implement software features, debugging and resolving software defects, optimizing application performance and ensuring scalability, participating in code reviews and providing constructive feedback, documenting code and technical specifications, assisting in the development and maintenance of Python applications\n\nREQUIREMENTS:\n5 to 10 years of experience in Python development, Bachelor's degree in Computer Science or related field, experience with AWS and REST API, experience working with frameworks like Django or Flask, strong problem-solving skills, team spirit, good communication skills, ability to work in a team and take ownership of projects, experience with software development methodologies (Agile and Scrum)",
+      "suggested_skills": [
+        "Python programming",
+        "object-relational mapping (ORM)",
+        "front-end technologies (like JavaScript and HTML5)",
+        "expertise in at least one popular Python framework (like Django",
+        "Flask",
+        "or Pyramid)",
+        "knowledge of database systems (SQL and NoSQL)"
+      ],
+      "suggested_salary": "Rs 28 to 65 LPA (depending on experience and location)",
+      "jd_summary": "We are seeking an experienced Python Engineer to join our team at IBM in Kochi. The successful candidate will have a strong background in Python programming, expertise in popular frameworks, and experience with database systems. The role involves collaborating with cross-functional teams, designing and implementing software features, and optimizing application performance.",
+      "jd_responsibilities": "Writing efficient, reusable, and testable code in Python, collaborating with cross-functional teams to design and implement software features, debugging and resolving software defects, optimizing application performance and ensuring scalability, participating in code reviews and providing constructive feedback, documenting code and technical specifications, assisting in the development and maintenance of Python applications",
+      "jd_requirements": "5 to 10 years of experience in Python development, Bachelor's degree in Computer Science or related field, experience with AWS and REST API, experience working with frameworks like Django or Flask, strong problem-solving skills, team spirit, good communication skills, ability to work in a team and take ownership of projects, experience with software development methodologies (Agile and Scrum)",
+      "jd_benefits": "Competitive salary (Rs 28 to 65 LPA), full-time employment, opportunity to work with a leading company like IBM, collaborative and dynamic work environment",
+      "jd_generated": true
+    },
+    "created_at": "2026-06-29T10:50:08.937032",
+    "updated_at": "2026-06-29T10:53:27.215770"
+  },
+  "c716ac3e-6bf8-4c35-95a6-e6842f1c18d0": {
+    "chat_id": "c716ac3e-6bf8-4c35-95a6-e6842f1c18d0",
+    "title": "flutter developer",
+    "messages": [
+      {
+        "role": "user",
+        "content": "flutter developer in kochi",
+        "timestamp": "2026-06-29T11:34:43.188017"
+      },
+      {
+        "role": "assistant",
+        "content": "\nI researched this role and found common skills:\n\nDart programming, Flutter framework, UI design with widgets, state management, API integration, RESTful services, Firebase, version control with Git\n\n\nSuggested Salary Range:\n\n₹5 lakhs to ₹7 lakhs per annum, with a range of ₹1.5 lakhs to ₹15 lakhs per annum\n\n\nTo generate a professional Job Description, I still need:\n\n\n• Company Name\n• Experience Required\n• Employment Type\n\nYou can provide multiple details in one message.",
+        "timestamp": "2026-06-29T11:34:43.216143"
+      },
+      {
+        "role": "user",
+        "content": "IBM , 6 year, full time",
+        "timestamp": "2026-06-29T11:35:53.539440"
+      },
+      {
+        "role": "assistant",
+        "content": "\n# Job Summary\n\nWe are seeking a skilled Flutter Developer to join our team at IBM in Kochi. As a Flutter Developer, you will be responsible for creating cross-platform mobile apps using the Flutter framework. The ideal candidate will have 6 years of experience in a similar position, strong knowledge of Dart programming and Flutter framework, and experience building cross-platform apps. The salary range for this position is ₹5 lakhs to ₹7 lakhs per annum.\n\n# Responsibilities\n\nCreating cross-platform mobile apps using the Flutter framework, writing clean and efficient code, working in a team to develop and improve applications, conducting code reviews, connecting apps with external services and APIs, resolving technical issues, handling app deployment, and participating in agile development processes\n\n# Requirements\n\n6 years of experience in a similar position, strong knowledge of Dart programming and Flutter framework, experience building cross-platform apps, understanding of UI design, state management, and API integration, and a degree in a relevant field such as computer science or information technology\n\n# Benefits\n\nCompetitive salary (₹5 lakhs to ₹7 lakhs per annum), opportunity to work with a leading company (IBM), and a chance to develop your skills in a dynamic and agile environment\n\n\n---\n\n**Would you like to modify anything before saving?**\n\nExamples:\n• Increase experience to 3 years\n• Add AWS as required skill\n• Make it Remote\n• Increase salary\n• Remove Docker\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-29T11:35:53.572846"
+      },
+      {
+        "role": "user",
+        "content": "salary is 10 lpa",
+        "timestamp": "2026-06-29T11:38:07.928959"
+      },
+      {
+        "role": "assistant",
+        "content": "# Job Summary\nWe are seeking a skilled Flutter Developer to join our team at IBM in Kochi. As a Flutter Developer, you will be responsible for creating cross-platform mobile apps using the Flutter framework. The ideal candidate will have 6 years of experience in a similar position, strong knowledge of Dart programming and Flutter framework, and experience building cross-platform apps. The salary range for this position is ₹10 lakhs per annum.\n\n# Responsibilities\nCreating cross-platform mobile apps using the Flutter framework, writing clean and efficient code, working in a team to develop and improve applications, conducting code reviews, connecting apps with external services and APIs, resolving technical issues, handling app deployment, and participating in agile development processes\n\n# Requirements\n6 years of experience in a similar position, strong knowledge of Dart programming and Flutter framework, experience building cross-platform apps, understanding of UI design, state management, and API integration, and a degree in a relevant field such as computer science or information technology\n\n# Benefits\nCompetitive salary (₹10 lakhs per annum), opportunity to work with a leading company (IBM), and a chance to develop your skills in a dynamic and agile environment\n\nUPDATED_FIELDS:\ntitle: UNCHANGED\ncompany_name: UNCHANGED\nlocation: UNCHANGED\nexperience_years: UNCHANGED\nemployment_type: UNCHANGED\nsalary_range: ₹10 lakhs per annum\nrequired_skills: UNCHANGED\n\n---\n\n**Would you like to modify anything else?**\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-29T11:38:07.966700"
+      },
+      {
+        "role": "user",
+        "content": "not flutter developer change to REACT developer",
+        "timestamp": "2026-06-29T13:12:14.419350"
+      },
+      {
+        "role": "assistant",
+        "content": "# Job Summary\nWe are seeking a skilled React Developer to join our team at IBM in Kochi. As a React Developer, you will be responsible for creating cross-platform web applications using the React framework. The ideal candidate will have 6 years of experience in a similar position, strong knowledge of JavaScript programming and React framework, and experience building web applications. The salary range for this position is ₹10 lakhs per annum.\n\n# Responsibilities\nCreating cross-platform web applications using the React framework, writing clean and efficient code, working in a team to develop and improve applications, conducting code reviews, connecting apps with external services and APIs, resolving technical issues, handling app deployment, and participating in agile development processes.\n\n# Requirements\n6 years of experience in a similar position, strong knowledge of JavaScript programming and React framework, experience building web applications, understanding of UI design, state management, and API integration, and a degree in a relevant field such as computer science or information technology.\n\n# Benefits\nCompetitive salary (₹10 lakhs per annum), opportunity to work with a leading company (IBM), and a chance to develop your skills in a dynamic and agile environment.\n\nUPDATED_FIELDS:\ntitle: React Developer\ncompany_name: UNCHANGED\nlocation: UNCHANGED\nexperience_years: UNCHANGED\nemployment_type: UNCHANGED\nsalary_range: UNCHANGED\nrequired_skills: JavaScript programming, React framework, UI design, state management, API integration, RESTful services, Redux, version control with Git\n\n---\n\n**Would you like to modify anything else?**\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-29T13:12:14.451351"
+      }
+    ],
+    "draft": {
+      "title": "React Developer",
+      "company_name": "IBM",
+      "location": "kochi",
+      "salary_range": "₹10 lakhs per annum",
+      "experience_years": "6 year",
+      "employment_type": "full time",
+      "required_skills": [
+        "JavaScript programming",
+        "React framework",
+        "UI design",
+        "state management",
+        "API integration",
+        "RESTful services",
+        "Redux",
+        "version control with Git"
+      ],
+      "generated_jd": "# Job Summary\nWe are seeking a skilled React Developer to join our team at IBM in Kochi. As a React Developer, you will be responsible for creating cross-platform web applications using the React framework. The ideal candidate will have 6 years of experience in a similar position, strong knowledge of JavaScript programming and React framework, and experience building web applications. The salary range for this position is ₹10 lakhs per annum.\n\n# Responsibilities\nCreating cross-platform web applications using the React framework, writing clean and efficient code, working in a team to develop and improve applications, conducting code reviews, connecting apps with external services and APIs, resolving technical issues, handling app deployment, and participating in agile development processes.\n\n# Requirements\n6 years of experience in a similar position, strong knowledge of JavaScript programming and React framework, experience building web applications, understanding of UI design, state management, and API integration, and a degree in a relevant field such as computer science or information technology.\n\n# Benefits\nCompetitive salary (₹10 lakhs per annum), opportunity to work with a leading company (IBM), and a chance to develop your skills in a dynamic and agile environment.\n\nUPDATED_FIELDS:\ntitle: React Developer\ncompany_name: UNCHANGED\nlocation: UNCHANGED\nexperience_years: UNCHANGED\nemployment_type: UNCHANGED\nsalary_range: UNCHANGED\nrequired_skills: JavaScript programming, React framework, UI design, state management, API integration, RESTful services, Redux, version control with Git",
+      "research_data": {
+        "query": "flutter developer job description,\n    required skills, responsibilities, requirements, salary range in India",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.scaler.com/topics/flutter-developer-salary",
+            "title": "Flutter developer salary - Scaler Topics",
+            "content": "| Company | Average Base Salary(per annum) |\n --- |\n| Freelancer | ₹4.3 Lakhs |\n| Reliance Jio | ₹14.4 Lakhs |\n| Infosys | ₹6.3 Lakhs |\n| TCS | ₹4.1 Lakhs |\n| ICICI Lombard | ₹7.4 Lakhs |\n\n## Conclusion\n\n Salary for a Flutter developer varies greatly depending on the position, the region, the company, and the experience level.\n In the United States, a Flutter developer's salary starts at $70k and may go up to $200k.\n A Flutter developer's salary in India ranges from INR 1.5 lakhs to 15 lakhs.\n\n## FAQs\n\nQ: Is Flutter a high-paying job?\n\nA: People who are new to Flutter may not earn much, but it can be a well-paying job for skilled developers with experience in the technology and the ability to build high-quality mobile apps.\n\nQ: Are Flutter developers in demand? [...] Q: Are Flutter developers in demand?\n\nA: Yes, Flutter developers are in high demand in the tech industry, and the trend is expected to continue as more companies adopt Flutter to develop their mobile applications.\n\nQ: What is the lowest Flutter developer salary?\n\nA: The lowest Flutter developer salary in India ranges between INR 1.5 lakhs to INR 2 lakhs.\n\nQ: What is the highest Flutter developer salary?\n\nA: The highest Flutter developer salary in India may range between INR 12-15 lakhs, based on the developer's experience and skill set.\n\nHiring Partners:\n\nGoogleGoogleAmazonAmazonMicrosoftMicrosoftFlipkartFlipkartAdobeAdobe1200+ more [...] Data Science\n\nIITR Degree Program\n\nScaler Topics LogoScaler Topics Logo\n\nSkill Test\n\nFree Masterclass\n\nSearch for Articles, Topics\n\nExperienceScaler\n\nExperience Scaler\n\nFlutter developer salary\n\nFlutter developer salary\n\n# Flutter developer salary\n\nBy Shreyansh Sachan\n\n3 mins read\nLast updated: 15 Mar 2024\n179 views\n\nLearn via video courses\n\nTopics Covered\n\n## Overview\n\nFlutter developer salaries can vary based on factors like location, experience, and company size, but they generally offer competitive pay in the tech industry. India's median flutter developer salary ranges from INR 5 lakhs to INR 7 lakhs per annum.\n\n## Who Is a Flutter Developer?",
+            "score": 0.81665546,
+            "raw_content": null
+          },
+          {
+            "url": "https://lemon.io/job-description/flutter-developer",
+            "title": "Flutter Developer Job Description (June 2026) - Lemon.io",
+            "content": "## Job Responsibilities:\n\n Creating cross-platform mobile apps using the Flutter framework\n Writing clean, efficient, and robust Flutter code for iOS and Android\n Working in a team of other developers and designers, sharing ideas and developing cross platform mobile applications\n Improving Flutter app performance and user experience across different devices\n Conducting Flutter code reviews and providing code quality and standards compliance\n Connecting Flutter apps with external services and APIs tailored for mobile platforms\n Resolving technical issues in Flutter applications\n Handling Flutter app deployment to different stores and environments\n Being involved in Flutter-related processes of agile development\n\n## Required Skills: [...] If you’re looking for a Flutter Developer, feel free to copy and customize the Flutter Developer Job Description created by Lemon.io below. Or, skip the hassle and let us connect you with a top-tier, pre-vetted Senior Flutter Developer in just 48 hours.\n\nFlutter Developer   \njob description template\n\nCopy this template, and modify it as your own:\n\nCopy to Clipboard   View in Google Docs\n\n## Job Description:\n\nWe are looking for an experienced Flutter Developer with [ X ] years of experience in a similar position. You will be responsible for designing, developing high-quality cross-platform mobile applications and delivering robust solutions with our team of designers and developers.\n\n## Job Responsibilities: [...] ### What skills are required for a Flutter Developer?\n\nA Flutter Developer needs strong knowledge of Dart programming and experience building cross-platform apps using the Flutter framework. Key skills include UI design with widgets, state management, and API integration. Understanding RESTful services, Firebase, and version control with Git is essential, while knowledge of native iOS and Android development is a plus.\n\n### What is the job description for a Flutter Developer?",
+            "score": 0.7917732,
+            "raw_content": null
+          },
+          {
+            "url": "https://hiredigital.com/job-descriptions/flutter-developer",
+            "title": "Flutter Developer Job Description | Digital",
+            "content": "### Flutter Developer Job Description\n\nAs a Flutter Developer, you will be in charge of reviewing the software specifications and UI mockups, developing a cross-browser mobile application from scratch, and leading the application testing effort. You'll work alongside a backend developer, as well as a UI designer to ensure you create high-performing application with a a smooth user experience.\n\n### Roles and Responsibilities\n\n### Qualifications and Requirements\n\n### Skills\n\n## Looking for a Flutter Developer?\n\nSchedule a call and we'll match you with the best fit within 72 hours.\n\n### Related Resources\n\n#### Backend Developer Job Description\n\nTo make things easier for you, we’ve put together a job description template for a Backend Developer.\n\n#### UI Designer Job Description [...] Last updated on February 9, 2023\n\nBuilding a robust cross-platform mobile application requires the right set of skills to take projects from idea to execution. With the right Flutter Developer, you can take an idea and turn it into a high-quality software application.\n\n## How to Create an Effective Flutter Developer Job Listing\n\nStarting off with a concise job description is important to ensure that the Flutter Developer you find can handle the specific requirements you need. Factor in the type of functionality you want to build, as well as the types of users you're creating the application for. Identifying some of these key factors will greatly improve your chances of finding the right Flutter developer for your project. [...] To get started, here's a template that our team created for most use cases. Feel free to edit it to best suit your needs.\n\n## Flutter Developer Job Description Template\n\n### About the Company\n\nThis is where you make one of the first impressions with prospective hires. In this section, write a short, catchy paragraph about your company. Make sure to provide information about the company culture, company size, key clients, company’s mission, and goals. As well as perks, benefits, office hours, remote working possibilities, and everything else you think makes your company interesting.\n\n### Flutter Developer Job Description",
+            "score": 0.7823471,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-R1-S1901127_en",
+            "title": "Application Developer",
+            "content": "Skip to footer\n\nCareers\n\n# Application Developer\n\nPackaged Application Development Senior Analyst  | Full time | Experience: 2-5 years\n\nJob No. ATCI-R1-S1901127 | Bengaluru   | Required Skill: Flutter Software Development Kit (SDK)\n\nApply for this job [...] Project Role : Application Developer Project Role Description : Design, build and configure applications to meet business process and application requirements. Must have Skills : Flutter Software Development Kit (SDK) Good to Have Skills : Job Requirements : Key Responsibilities : You will engage in the design, construction, and configuration of applications tailored to fulfill specific business processes and application requirements. Your typical day will involve collaborating with team members to understand project needs, developing innovative solutions, and ensuring that applications are built to the highest standards of quality and functionality. You will also participate in testing and debugging processes to refine applications and enhance user experience. Technical Experience : Have [...] Project Role : Application Developer  \nProject Role Description : Design, build and configure applications to meet business process and application requirements.   \nMust have skills : Flutter Software Development Kit (SDK)  \nGood to have skills : NA  \nEducational Qualification : 15 Years fulltime education",
+            "score": 0.75809944,
+            "raw_content": null
+          },
+          {
+            "url": "https://6figr.com/in/salary/flutter--s",
+            "title": "Search Salaries. Benchmark Compensation & Careers",
+            "content": "[]( 2: 6figr.com logo6figr.com\n\n LogIn/SignUp For EmployersImage 3\n\n   6figr for Employers\n   Search Salaries\n   JobGPT🔥 Hot\n   Offers\n   Grow my Career\n       Rankings\n       Job Referrals\n       Job Switch\n\n   Negotiate Salary\n   Compare\n   Layoffs\n       Layoffs Tracker\n       Anti-Layoffs List\n\n   Trends\n   Roast my Career\n    Account \n   Profile\n   Pricing\n\nImage 4: 6figr.com6figr.com\nThe Compensation trust layer between \n\n Employees and Employers 🤝\n\n##### Navigation Links\n\n   Salaries\n   Compare Companies\n   Career Rankings\n   Evaluate My Offer\n   Auto Apply to Jobs\n   Pricing\n   Salary Verifications\n   Anti Layoff List\n   Resume Heatmap\n   Blog\n   Terms & Services\n   Privacy Policy\n\n##### For Employers\n\n   Salary Benchmarking\n   Benefits & Total Rewards\n   Talent Intelligence [...] Copyright @6figr 2016-2026. Designed in California\n\n  \n\nImage 5: 6figr.com",
+            "score": 0.049299963,
+            "raw_content": null
+          }
+        ],
+        "response_time": 2.17,
+        "request_id": "37260c3d-3b85-45b0-a257-2ae589f67804"
+      },
+      "research_summary": "SKILLS:\nDart programming, Flutter framework, UI design with widgets, state management, API integration, RESTful services, Firebase, version control with Git, native iOS and Android development\n\nSALARY:\n₹5 lakhs to ₹7 lakhs per annum, with a range of ₹1.5 lakhs to ₹15 lakhs per annum\n\nRESPONSIBILITIES:\nCreating cross-platform mobile apps using the Flutter framework, writing clean and efficient code, working in a team to develop and improve applications, conducting code reviews, connecting apps with external services and APIs, resolving technical issues, handling app deployment, and participating in agile development processes\n\nREQUIREMENTS:\n2-5 years of experience in a similar position, strong knowledge of Dart programming and Flutter framework, experience building cross-platform apps, understanding of UI design, state management, and API integration, and a degree in a relevant field such as computer science or information technology, with 15 years of full-time education",
+      "suggested_skills": [
+        "Dart programming",
+        "Flutter framework",
+        "UI design with widgets",
+        "state management",
+        "API integration",
+        "RESTful services",
+        "Firebase",
+        "version control with Git",
+        "native iOS and Android development"
+      ],
+      "suggested_salary": "₹5 lakhs to ₹7 lakhs per annum, with a range of ₹1.5 lakhs to ₹15 lakhs per annum",
+      "jd_summary": "We are seeking a skilled Flutter Developer to join our team at IBM in Kochi. As a Flutter Developer, you will be responsible for creating cross-platform mobile apps using the Flutter framework. The ideal candidate will have 6 years of experience in a similar position, strong knowledge of Dart programming and Flutter framework, and experience building cross-platform apps. The salary range for this position is ₹5 lakhs to ₹7 lakhs per annum.",
+      "jd_responsibilities": "Creating cross-platform mobile apps using the Flutter framework, writing clean and efficient code, working in a team to develop and improve applications, conducting code reviews, connecting apps with external services and APIs, resolving technical issues, handling app deployment, and participating in agile development processes",
+      "jd_requirements": "6 years of experience in a similar position, strong knowledge of Dart programming and Flutter framework, experience building cross-platform apps, understanding of UI design, state management, and API integration, and a degree in a relevant field such as computer science or information technology",
+      "jd_benefits": "Competitive salary (₹5 lakhs to ₹7 lakhs per annum), opportunity to work with a leading company (IBM), and a chance to develop your skills in a dynamic and agile environment",
+      "jd_generated": true,
+      "job_saved": true
+    },
+    "created_at": "2026-06-29T11:34:00.480608",
+    "updated_at": "2026-06-30T13:21:10.251165"
+  },
+  "548ccb88-500c-49e8-a4b5-90ed2bfa74d7": {
+    "chat_id": "548ccb88-500c-49e8-a4b5-90ed2bfa74d7",
+    "title": "Java developer",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Java developer in Trivandrum",
+        "timestamp": "2026-06-29T13:57:12.974189"
+      },
+      {
+        "role": "assistant",
+        "content": "\nI researched this role and found common skills:\n\nJava, OOP concepts, debugging skills, databases, SQL, Spring, Angular/React, REST APIs\n\n\nSuggested Salary Range:\n\n₹6 L/yr-₹6.6 L/yr (with 1 - 4 years experience), ₹20-35 LPA (mid-level), ₹35-60 LPA (senior), ₹55 LPA-1 Cr (architect+)\n\n\nTo generate a professional Job Description, I still need:\n\n\n• Company Name\n• Experience Required\n• Employment Type\n\nYou can provide multiple details in one message.",
+        "timestamp": "2026-06-29T13:57:13.000177"
+      },
+      {
+        "role": "user",
+        "content": "XYZ, 3 year, full time",
+        "timestamp": "2026-06-29T13:57:32.600191"
+      },
+      {
+        "role": "assistant",
+        "content": "\n# Job Summary\n\nWe are seeking an experienced Java Developer to join our team at XYZ in Trivandrum. As a Java Developer, you will be responsible for developing, testing, and maintaining Java applications, implementing features, and fixing bugs. You will have the opportunity to work on a wide range of projects, from designing end-to-end systems to integrating services and setting technical standards. If you have a strong background in Java and a passion for software development, we encourage you to apply.\n\n# Responsibilities\n\nDeveloping, testing, and maintaining Java applications, implementing features, fixing bugs, designing end-to-end systems, integrating services, setting technical standards, managing teams, leading and liaising, vendor management, software maintenance and optimization, project management\n\n# Requirements\n\nBachelor’s Degree or Master’s degree in Computer Science, Computer Engineering or related field, 3 years of hands-on software development experience, especially in Java, relevant skillset, certification from a top-rated java developer program (optional)\n\n# Benefits\n\nCompetitive salary (₹6 L/yr-₹6.6 L/yr), opportunities for career growth and professional development, collaborative and dynamic work environment, access to cutting-edge technologies and tools\n\n\n---\n\n**Would you like to modify anything before saving?**\n\nExamples:\n• Increase experience to 3 years\n• Add AWS as required skill\n• Make it Remote\n• Increase salary\n• Remove Docker\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-29T13:57:32.747252"
+      }
+    ],
+    "draft": {
+      "title": "Java developer",
+      "company_name": "XYZ",
+      "location": "Trivandrum",
+      "salary_range": "₹6 L/yr-₹6.6 L/yr (with 1 - 4 years experience), ₹20-35 LPA (mid-level), ₹35-60 LPA (senior), ₹55 LPA-1 Cr (architect+)",
+      "experience_years": "3 year",
+      "employment_type": "full time",
+      "required_skills": [
+        "Java",
+        "OOP concepts",
+        "debugging skills",
+        "databases",
+        "SQL",
+        "Spring",
+        "Angular/React",
+        "REST APIs",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Spring Boot",
+        "Hibernate",
+        "RESTful services",
+        "NoSQL databases"
+      ],
+      "generated_jd": "\n# Job Summary\n\nWe are seeking an experienced Java Developer to join our team at XYZ in Trivandrum. As a Java Developer, you will be responsible for developing, testing, and maintaining Java applications, implementing features, and fixing bugs. You will have the opportunity to work on a wide range of projects, from designing end-to-end systems to integrating services and setting technical standards. If you have a strong background in Java and a passion for software development, we encourage you to apply.\n\n# Responsibilities\n\nDeveloping, testing, and maintaining Java applications, implementing features, fixing bugs, designing end-to-end systems, integrating services, setting technical standards, managing teams, leading and liaising, vendor management, software maintenance and optimization, project management\n\n# Requirements\n\nBachelor’s Degree or Master’s degree in Computer Science, Computer Engineering or related field, 3 years of hands-on software development experience, especially in Java, relevant skillset, certification from a top-rated java developer program (optional)\n\n# Benefits\n\nCompetitive salary (₹6 L/yr-₹6.6 L/yr), opportunities for career growth and professional development, collaborative and dynamic work environment, access to cutting-edge technologies and tools\n",
+      "research_data": {
+        "query": "Java developer job description,\n    required skills, responsibilities, requirements, salary range in India",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.upgrad.com/blog/java-developer-salary-india-freshers-experienced",
+            "title": "Java Developer Salary [2026] – ₹4.5L to ₹45L? Shocking Truth!",
+            "content": "|  |  |  |  |\n ---  --- |\n| Job Role | Job Description | Required Skills | Average Annual Salary Range |\n| Java Software Developer | Develops, tests, and maintains Java applications. Works on implementing features and fixing bugs. | Strong knowledge of Core Java and OOP concepts, debugging skills, familiarity with databases and SQL. | INR 4L - 10L |\n| Full Stack Java Developer | Handles both frontend and backend development, building complete web applications. | Proficient in Java, HTML, CSS, JavaScript, frameworks like Spring and Angular/React, REST APIs. | INR 2.4L - 12.7L |\n| Backend Java Developer | Focuses on server-side logic, API development, and database integration. | Expertise in Java, Spring Boot, Hibernate, RESTful services, SQL and NoSQL databases. | INR 2.4L - 15L | [...] The Java developer salary in India varies by job role. Junior developers earn less, while senior developers and tech leads earn higher salaries due to increased responsibilities and leadership. Roles requiring additional skills, like working with frameworks or cloud technologies, also offer better pay.\n\nA career in Java development can lead to senior roles like team lead, architect, and technical manager. With experience and expanded skills, developers take on system design and team management. \n\nThis progression often leads to leadership positions like CTO, where technical expertise and strategic vision guide company technology. Starting as a Java developer can be the foundation for reaching top tech executive roles.\n\nAlso Read:Management Skills Required to Become a Successful Manager [...] ## What is the Java Developer Salary in India?\n\nJava developers in India are responsible for creating and maintaining applications using the Java programming language. They work on projects ranging from simple web apps to complex enterprise systems.\n\nThe Java developer salary in India varies with experience. The Java developer salary for freshers is between INR 4L to INR 10L per year, reflecting entry-level positions in the industry. Meanwhile, the Java developer salary for experienced professionals ranges between INR 4.7L to INR 27L+ per year, depending on their skills and job roles.",
+            "score": 0.8939131,
+            "raw_content": null
+          },
+          {
+            "url": "https://codegnan.com/java-developer-salary-in-india",
+            "title": "Java Developer Salary in India (Updated 2026) - Codegnan",
+            "content": "Senior Java Developer / SDE-II: Rs 14 to Rs 22 LPA. Involves system design ownership, cross-team coordination, and mentoring. This is often where developers at GCCs and product companies see significant salary jumps.\n\nJava Tech Lead: Rs 20 to Rs 35 LPA. Technical leadership, architecture input, code reviews, and team management responsibilities.\n\nFull Stack Java Developer: Rs 7 to Rs 25 LPA depending on experience. Developers combining Java backend expertise with frontend skills in React or Angular command a premium, especially at startups and product companies.\n\nJava Architect / Solutions Architect: Rs 25 to Rs 55 LPA+. Responsible for end-to-end architectural vision, cloud infrastructure, and R&D direction.\n\n## Java Developer Salary by Company Type [...] ### Lead Java Developer / Technical Lead (8 to 12 Years)\n\nAt this stage, developers transition from individual contribution to engineering leadership. They manage teams, design end-to-end systems, integrate services, and set technical standards across the organization. Salaries for this role range from Rs 22 LPA to Rs 35 LPA at most companies, and can exceed Rs 40 LPA at top GCCs and fintech companies.\n\nPayScale’s data for senior Java developers in India shows an average total compensation of approximately Rs 15.59 LPA in 2026, which accounts for bonuses and variable components on top of base salary.\n\n### Java Architect / Principal Engineer (12+ Years) [...] | City | Salary Range (LPA) |\n --- |\n| Bengaluru | Rs 4 to Rs 33 LPA |\n| Hyderabad | Rs 3.5 to Rs 28 LPA |\n| Mumbai | Rs 4 to Rs 28 LPA |\n| Pune | Rs 3.5 to Rs 26 LPA |\n| Ahmedabad | Rs 3 to Rs 20 LPA |\n\n## Java Developer Salary by Job Role\n\nThe Java ecosystem supports a range of specialized roles, each with a different compensation profile. Here is how the numbers look across the most common positions:\n\nJunior Java Developer: Rs 3.5 to Rs 7 LPA. These roles focus on writing clean code, debugging, and working under senior supervision on well-defined tasks.\n\nJava Software Engineer / SDE-I: Rs 6 to Rs 12 LPA. Developers at this level work on feature implementation and begin contributing to design discussions.",
+            "score": 0.8338803,
+            "raw_content": null
+          },
+          {
+            "url": "https://omnivoo.com/blog/java-developer-salary-india-2026",
+            "title": "Java Developer Salary in India 2026: City-Wise & Experience-Wise Breakdown — Omnivoo",
+            "content": "Java is the largest backend stack in India by a wide margin. Indian enterprises, banks, GCCs, and product companies have decades of production Java investment, and that footprint continues to grow rather than shrink in 2026. The myth that “Java is being replaced” does not match what hiring data shows. Indian fintechs, ecommerce platforms, banking systems, and core enterprise infrastructure are still built and maintained predominantly in Java and increasingly in Kotlin, with Spring Boot dominating the framework layer. Entry-level Java developers earn ₹5-10 LPA, mid-level engineers (5-8 years) command ₹20-35 LPA, and senior Java engineers and architects cross ₹55 LPA, with the upper end reaching ₹1 Cr at top GCCs and fintech companies. [...] | Experience | Years | Annual CTC (INR) | Annual CTC (USD) | Typical Title |\n ---  --- \n| Entry-Level | 0-2 yrs | ₹5,00,000 - ₹10,00,000 | $6,000 - $12,000 | Java Developer, Software Engineer I |\n| Junior to Mid | 2-5 yrs | ₹10,00,000 - ₹20,00,000 | $12,000 - $24,000 | Senior Java Developer, SDE-2 |\n| Mid-Senior | 5-8 yrs | ₹20,00,000 - ₹35,00,000 | $24,000 - $41,900 | Lead Java Developer, SDE-3 |\n| Senior | 8-12 yrs | ₹35,00,000 - ₹60,00,000 | $41,900 - $71,800 | Tech Lead, Principal Java Engineer |\n| Architect+ | 12+ yrs | ₹55,00,000 - ₹1,00,00,000 | $65,800 - $1,19,800 | Java Architect, Distinguished Engineer | [...] ## Key takeaways\n\n Entry-level Java developers earn ₹5-10 LPA; mid-level (5-8 yrs) command ₹20-35 LPA in 2026\n Senior Java/Spring engineers with microservices and JVM-tuning depth reach ₹55 LPA-1 Cr at GCCs and fintechs\n Java is the most populous backend stack in India; supply is deep, but senior microservices/Spring talent is scarce\n Bengaluru, Hyderabad, and Pune are the strongest Java markets; Mumbai pays premium for fintech Java\n Premium specializations: Spring at scale, JVM performance, Kafka/event-driven, Kotlin migration, Java + AI",
+            "score": 0.7946564,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.ambitionbox.com/profile/java-developer-salary",
+            "title": "Java Developer salaries in India by 58000+ Employees (Updated 2026)",
+            "content": "Maven 2.5k jobs available Image 258: redirect-logoJSP 1.5k jobs available Image 259: redirect-logo\n\nJava Spring Boot 234 jobs available Image 260: redirect-logo\n\n2.1k Java Developer jobs demanding these skills Image 261: arrow-logo\n\nFrequently Asked Questions (FAQS) about Java Developer Salaries\n\nWhat is the salary of a Java Developer in India?\n\nThe salary of a Java Developer in India varies based on experience, location, company & Industry. The average salary for a Java Developer is ₹6.3 Lakhs per year (₹52.8k per month) with 1 year of experience. Top companies and specialized roles may offer higher compensation. [...] Talk career.\n\n Stay Anonymous Download the app\n\nImage 49: Scan to download\n\n   58.2k Salaries\n   2.9k Interviews\n   2.2k Jobs\n\n# Java Developer salaries in India (Updated 2026)\n\nImage 50: Filter iconAll Filters\n\nImage 51: industry-imgIndustryImage 52: arrow-down\n\nImage 53: location-imgLocationImage 54: arrow-down\n\nImage 55: tag-imgCompany TypeImage 56: arrow-down\n\nImage 57: department-imgDepartmentImage 58: arrow-down\n\nTypical Salary RangeImage 59: info\n\n₹6 L/yr-₹6.6 L/yr\n\nwith 1 - 4 years experience\n\nImage 60: confidence-img\n\nHigh ConfidenceImage 61: info\n\nImage 62: confidence-img\n\nDoes the above salary look accurate to you?\n\nYes\n\nNo\n\nNot Sure\n\nImage 63\n\nAVG. SALARY\n\nImage 64: unlock background\n\nImage 65: lock\n\nUnlock\n\nImage 66\n\nTOP 10% EARN\n\nImage 67: unlock background\n\nImage 68: lock [...] Java Developer Salary in Chennai₹6.7 Lakhs per year\nJava Developer Salary in Mumbai₹6.7 Lakhs per year\nJava Developer Salary in Bengaluru₹6.7 Lakhs per year\nJava Developer Salary in Hyderabad₹6.6 Lakhs per year\nJava Developer Salary in Gurugram₹6.6 Lakhs per year\n\n Salary expectations for Java Developer may vary based on job roles, experience, and specific employer requirements.\n\nHow does experience affect salaries of a Java Developer in India?\n\nExperience significantly impacts a Java Developer salary in India. Salaries increase with experience, as Java Developer take on more complex tasks, responsibilities, and leadership roles. Java Developer salary at different experience level are as follows:",
+            "score": 0.7900289,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.simplilearn.com/java-developer-job-description-article",
+            "title": "Java Developer Job Description: Role and Responsibilities",
+            "content": "### Deployment\n\nIn this phase, fully functional code is transferred to a live environment\n\nOther Java developer responsibilities include Software maintenance and optimization, project management, leading and liaising, and vendor management.\n\n## Java Developer Skills\n\nJava Developers need an extensive range of skills, from in-depth knowledge of the basics to a thorough understanding of the current developments. Experts in Java are also expected to know how the development process works and how to transition between the environments where the code runs.\n\nA well-rounded Java Developer has proficiency in Java full stack developer skills and Java backend developer skills.\n\nSome of the Java Developer's key skills include:\n\nOther required skills of java developer include the basic knowledge of: [...] According to Indeed, an entry-level Java developer having less than one year of experience can expect to earn ₹583,835 annually, and a Java Developer with 1-4 years of experience earns an annual average salary of ₹682,657. Mid-level developers having 5-9 years of experience can be paid nearly ₹872,366 in a year, while Senior Java Developers can earn an average total compensation of ₹1,396,371 yearly.\n\nAnd finally, Java Developers in London, UK can earn a yearly average of £55,728.\n\nBear in mind that any given Java Developer salary depends on several factors like educational qualification, location, relevant experience, and skillset.\n\n## Your Java Developer Career Map [...] ## Educational Requirements\n\nQualified professionals from various backgrounds can develop a java developer skillset to become successful Java developers. Bachelor’s Degree or Master’s degree in Computer Science, Computer Engineering or related field is preferred by many employers. Hands-on software development experience, especially in Java, will boost your chances of bagging a high-paying Java developer job.\n\nIf you are an experienced full stack Java Developer looking for a challenging position where you can learn more and improve your skillset, consider a certification from a top-rated java developer program.\n\n## Java Developer Job Salaries",
+            "score": 0.767638,
+            "raw_content": null
+          }
+        ],
+        "response_time": 3.55,
+        "request_id": "6c35162f-9241-470c-b534-0bac1b46d236"
+      },
+      "research_summary": "SKILLS:\nJava, OOP concepts, debugging skills, databases, SQL, Spring, Angular/React, REST APIs, HTML, CSS, JavaScript, Spring Boot, Hibernate, RESTful services, NoSQL databases\n\nSALARY:\n₹6 L/yr-₹6.6 L/yr (with 1 - 4 years experience), ₹20-35 LPA (mid-level), ₹35-60 LPA (senior), ₹55 LPA-1 Cr (architect+)\n\nRESPONSIBILITIES:\nDeveloping, testing, and maintaining Java applications, implementing features, fixing bugs, designing end-to-end systems, integrating services, setting technical standards, managing teams, leading and liaising, vendor management, software maintenance and optimization, project management\n\nREQUIREMENTS:\nBachelor’s Degree or Master’s degree in Computer Science, Computer Engineering or related field, hands-on software development experience, especially in Java, relevant experience, skillset, certification from a top-rated java developer program (optional)",
+      "suggested_skills": [
+        "Java",
+        "OOP concepts",
+        "debugging skills",
+        "databases",
+        "SQL",
+        "Spring",
+        "Angular/React",
+        "REST APIs",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Spring Boot",
+        "Hibernate",
+        "RESTful services",
+        "NoSQL databases"
+      ],
+      "suggested_salary": "₹6 L/yr-₹6.6 L/yr (with 1 - 4 years experience), ₹20-35 LPA (mid-level), ₹35-60 LPA (senior), ₹55 LPA-1 Cr (architect+)",
+      "jd_summary": "We are seeking an experienced Java Developer to join our team at XYZ in Trivandrum. As a Java Developer, you will be responsible for developing, testing, and maintaining Java applications, implementing features, and fixing bugs. You will have the opportunity to work on a wide range of projects, from designing end-to-end systems to integrating services and setting technical standards. If you have a strong background in Java and a passion for software development, we encourage you to apply.",
+      "jd_responsibilities": "Developing, testing, and maintaining Java applications, implementing features, fixing bugs, designing end-to-end systems, integrating services, setting technical standards, managing teams, leading and liaising, vendor management, software maintenance and optimization, project management",
+      "jd_requirements": "Bachelor’s Degree or Master’s degree in Computer Science, Computer Engineering or related field, 3 years of hands-on software development experience, especially in Java, relevant skillset, certification from a top-rated java developer program (optional)",
+      "jd_benefits": "Competitive salary (₹6 L/yr-₹6.6 L/yr), opportunities for career growth and professional development, collaborative and dynamic work environment, access to cutting-edge technologies and tools",
+      "jd_generated": true,
+      "job_saved": true
+    },
+    "created_at": "2026-06-29T13:56:12.525146",
+    "updated_at": "2026-06-29T13:57:36.936941"
+  },
+  "4fa36eb7-1147-4ed0-b82e-c68f93ebcbbf": {
+    "chat_id": "4fa36eb7-1147-4ed0-b82e-c68f93ebcbbf",
+    "title": "New Job",
+    "messages": [],
+    "draft": {
+      "title": "",
+      "company_name": "",
+      "location": "",
+      "salary_range": "",
+      "experience_years": "",
+      "employment_type": "",
+      "required_skills": [],
+      "generated_jd": "",
+      "research_data": {},
+      "research_summary": "",
+      "suggested_skills": [],
+      "suggested_salary": "",
+      "jd_summary": "",
+      "jd_responsibilities": "",
+      "jd_requirements": "",
+      "jd_benefits": "",
+      "jd_generated": false,
+      "job_saved": false
+    },
+    "created_at": "2026-06-29T13:58:07.637779",
+    "updated_at": "2026-06-29T13:58:07.637779"
+  },
+  "1b07b43e-0a8a-429d-9677-4042b270c6dc": {
+    "chat_id": "1b07b43e-0a8a-429d-9677-4042b270c6dc",
+    "title": "dot net developer",
+    "messages": [
+      {
+        "role": "user",
+        "content": "dot net developer in kochi",
+        "timestamp": "2026-06-30T13:13:59.592991"
+      },
+      {
+        "role": "assistant",
+        "content": "\nI researched this role and found common skills:\n\nC#, ASP.NET, SQL Server, Azure, HTML5/CSS3, REST, RPC, Agile methodologies\n\n\nSuggested Salary Range:\n\n₹5.7 Lakhs to ₹6.3 Lakhs per year (average), ₹50,000 to ₹70,000 per month, ₹25,000 to ₹40,000 per month for freshers, up to ₹2,00,000 per month for experienced developers in top-tier companies\n\n\nTo generate a professional Job Description, I still need:\n\n\n• Company Name\n• Experience Required\n• Employment Type\n\nYou can provide multiple details in one message.",
+        "timestamp": "2026-06-30T13:13:59.752790"
+      },
+      {
+        "role": "user",
+        "content": "Super dash , 3 year experience, full time",
+        "timestamp": "2026-06-30T13:14:55.894579"
+      },
+      {
+        "role": "assistant",
+        "content": "\nI researched this role and found common skills:\n\nC#, ASP.NET, SQL Server, Azure, HTML5/CSS3, REST, RPC, Agile methodologies\n\n\nSuggested Salary Range:\n\n₹5.7 Lakhs to ₹6.3 Lakhs per year (average), ₹50,000 to ₹70,000 per month, ₹25,000 to ₹40,000 per month for freshers, up to ₹2,00,000 per month for experienced developers in top-tier companies\n\n\nTo generate a professional Job Description, I still need:\n\n\n• Company Name\n\nYou can provide multiple details in one message.",
+        "timestamp": "2026-06-30T13:14:55.937377"
+      },
+      {
+        "role": "user",
+        "content": "super dash tech",
+        "timestamp": "2026-06-30T13:15:11.247471"
+      },
+      {
+        "role": "assistant",
+        "content": "\n# Job Summary\n\nWe are seeking an experienced .NET Developer to join our team at Super Dash Tech in Kochi. As a .NET Developer, you will be responsible for designing, coding, and debugging software applications using C#, ASP.NET, SQL Server, Azure, and other relevant technologies. You will work collaboratively with cross-functional teams to develop scalable and maintainable code, test and deploy applications, and troubleshoot and resolve software defects. The ideal candidate will have a strong foundation in .NET framework, experience with Agile methodologies, and excellent troubleshooting and communication skills. The salary range for this position is ₹5.7 Lakhs to ₹6.3 Lakhs per year.\n\n# Responsibilities\n\nCollaborating with cross-functional teams, designing, coding, and debugging software applications, developing scalable and maintainable code, testing and deploying applications, troubleshooting and resolving software defects, participating in code reviews, developing documentation, leading and contributing to complex software projects, providing technical guidance and mentorship, architecting scalable and efficient applications, performance optimization and code refactoring\n\n# Requirements\n\nProven experience as a .NET Developer or Application Developer, familiarity with the ASP.NET framework, SQL Server, and design/architectural patterns, knowledge of at least one of the .NET languages, familiarity with architecture styles/APIs, understanding of Agile methodologies, excellent troubleshooting and communication skills, attention to detail, BSc/BA in Computer Science, Engineering or a related field, commercial experience using Kafka, experience with NoSQL like ElasticSearch, experience with Azure, experience with Web Forms, Web API\n\n# Benefits\n\nCompetitive salary (₹5.7 Lakhs to ₹6.3 Lakhs per year), opportunities for career growth and professional development, collaborative and dynamic work environment, access to cutting-edge technologies and tools, flexible working hours, and a comprehensive benefits package\n\n\n---\n\n**Would you like to modify anything before saving?**\n\nExamples:\n• Increase experience to 3 years\n• Add AWS as required skill\n• Make it Remote\n• Increase salary\n• Remove Docker\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-30T13:15:11.282677"
+      }
+    ],
+    "draft": {
+      "title": "dot net developer",
+      "company_name": "super dash tech",
+      "location": "kochi",
+      "salary_range": "₹5.7 Lakhs to ₹6.3 Lakhs per year (average), ₹50,000 to ₹70,000 per month, ₹25,000 to ₹40,000 per month for freshers, up to ₹2,00,000 per month for experienced developers in top-tier companies",
+      "experience_years": "3 year",
+      "employment_type": "full time",
+      "required_skills": [
+        "C#",
+        "ASP.NET",
+        "SQL Server",
+        "Azure",
+        "HTML5/CSS3",
+        "REST",
+        "RPC",
+        "Agile methodologies",
+        ".NET framework",
+        "Kafka",
+        "NoSQL",
+        "ElasticSearch"
+      ],
+      "generated_jd": "\n# Job Summary\n\nWe are seeking an experienced .NET Developer to join our team at Super Dash Tech in Kochi. As a .NET Developer, you will be responsible for designing, coding, and debugging software applications using C#, ASP.NET, SQL Server, Azure, and other relevant technologies. You will work collaboratively with cross-functional teams to develop scalable and maintainable code, test and deploy applications, and troubleshoot and resolve software defects. The ideal candidate will have a strong foundation in .NET framework, experience with Agile methodologies, and excellent troubleshooting and communication skills. The salary range for this position is ₹5.7 Lakhs to ₹6.3 Lakhs per year.\n\n# Responsibilities\n\nCollaborating with cross-functional teams, designing, coding, and debugging software applications, developing scalable and maintainable code, testing and deploying applications, troubleshooting and resolving software defects, participating in code reviews, developing documentation, leading and contributing to complex software projects, providing technical guidance and mentorship, architecting scalable and efficient applications, performance optimization and code refactoring\n\n# Requirements\n\nProven experience as a .NET Developer or Application Developer, familiarity with the ASP.NET framework, SQL Server, and design/architectural patterns, knowledge of at least one of the .NET languages, familiarity with architecture styles/APIs, understanding of Agile methodologies, excellent troubleshooting and communication skills, attention to detail, BSc/BA in Computer Science, Engineering or a related field, commercial experience using Kafka, experience with NoSQL like ElasticSearch, experience with Azure, experience with Web Forms, Web API\n\n# Benefits\n\nCompetitive salary (₹5.7 Lakhs to ₹6.3 Lakhs per year), opportunities for career growth and professional development, collaborative and dynamic work environment, access to cutting-edge technologies and tools, flexible working hours, and a comprehensive benefits package\n",
+      "research_data": {
+        "query": "dot net developer job description,\n    required skills, responsibilities, requirements, salary range in India",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.ambitionbox.com/profile/dot-net-developer-salary",
+            "title": "DOT NET Developer salaries in India by 17000+ Employees (Updated 2026)",
+            "content": "WCF 1.1k jobs available Image 268: redirect-logoWeb API 989 jobs available Image 269: redirect-logo\n\nImage 270: next\n\n1.7k DOT NET Developer jobs demanding these skills Image 271: arrow-logo\n\nFrequently Asked Questions (FAQS) about DOT NET Developer Salaries\n\nWhat is the salary of a DOT NET Developer in India?\n\nThe salary of a DOT NET Developer in India varies based on experience, location, company & Industry. On average, DOT NET Developer salaries ranges from ₹5.7 Lakhs to ₹6.3 Lakhs per year. Top companies and specialized roles may offer higher compensation. [...] Talk career.\n\n Stay Anonymous Download the app\n\nImage 49: Scan to download\n\n   17.1k Salaries\n   871 Interviews\n   1.8k Jobs\n\n# DOT NET Developer salaries in India (Updated 2026)\n\nImage 50: Filter iconAll Filters\n\nImage 51: industry-imgIndustryImage 52: arrow-down\n\nImage 53: location-imgLocationImage 54: arrow-down\n\nImage 55: tag-imgCompany TypeImage 56: arrow-down\n\nImage 57: department-imgDepartmentImage 58: arrow-down\n\nTypical Salary RangeImage 59: info\n\n₹5.7 L/yr-₹6.3 L/yr\n\nwith 1 - 6 years experience\n\nImage 60: confidence-img\n\nHigh ConfidenceImage 61: info\n\nImage 62: confidence-img\n\nDoes the above salary look accurate to you?\n\nYes\n\nNo\n\nNot Sure\n\nImage 63\n\nAVG. SALARY\n\nImage 64: unlock background\n\nImage 65: lock\n\nUnlock\n\nImage 66\n\nTOP 10% EARN\n\nImage 67: unlock background [...] Experience significantly impacts a DOT NET Developer salary in India. Salaries increase with experience, as DOT NET Developer take on more complex tasks, responsibilities, and leadership roles. DOT NET Developer salary at different experience level are as follows: \n\n| Experience | Average Salary Range |\n --- |\n| 1 - 3 yrs | ₹3.7 Lakhs to ₹4.1 Lakhs per year |\n| 3 - 6 yrs | ₹6.2 Lakhs to ₹6.8 Lakhs per year |\n| 6 - 9 yrs | ₹7.5 Lakhs to ₹11.2 Lakhs per year |\n and so on. \n\n## Tell us how to improve this page.\n\nSubmit Feedback\n\nHome\n\n>\n\nSalaries\n\n>\n\nDOT NET Developer Salary\n\nPopular Tools",
+            "score": 0.8302782,
+            "raw_content": null
+          },
+          {
+            "url": "https://internshala.com/blog/net-developer-salary-in-india",
+            "title": "Net Developer Salary in India",
+            "content": "1. Master In-Demand Skills & Technologies: To secure a high salary as a .NET developer in India, it is necessary to master in-demand skills and technologies. Skills such as ASP.NET, C#, and familiarity with cloud platforms like Azure can increase your ability to earn higher salaries. Additionally, soft skills such as effective communication, problem-solving skills, and teamwork are equally important. Developers who can demonstrate both hard and soft skills are often seen as more valuable assets to their companies, which can lead to better salary offers. [...] Toggle\n\n## Average Net Developer Salary in India\n\nThe average salary of a .Net developer in India per month usually falls between ₹50,000 to ₹70,000. For freshers, the starting salary of a .NET developer in India can range from ₹25,000 to ₹40,000. The highest salary for a .NET developer in India may reach up to ₹2,00,000 per month for experienced developers in top-tier companies.\n\nIt’s important to note that salaries are subjective and can be influenced by multiple factors including:\n\n1. Professional experience\n2. Educational qualifications\n3. Technical and soft skills\n4. Geographical location\n5. Company size\n\n### 1. Net Developer Salary in India: Experience-wise [...] ### 1. Net Developer Salary in India: Experience-wise\n\nExperience is one of the most important determinants of salary for .NET developers. Entry-level positions often offer lower salaries as fresh graduates usually have limited practical experience. Meanwhile, interns may receive monthly stipends ranging from ₹10,000 to ₹15,000. Many companies actively hire .NET developers with different levels of expertise, and salaries increase as developers gain experience over the years. For instance, a .NET developer salary with 1 year of experience in India can be around ₹3 LPA, while a .NET developer salary with 15 years of experience in India can be as high as ₹24 LPA.\n\nThe following table summarizes the expected salaries based on years of experience:",
+            "score": 0.7443038,
+            "raw_content": null
+          },
+          {
+            "url": "https://arc.dev/job-descriptions/dotnet-developer",
+            "title": "Net Developer Job Description Template - Arc",
+            "content": "Job title: To immediately convey the role, start with a clear, accurate job title, such as “.NET developer.”\n Job overview: Provide a brief overview of the role, highlighting the significance of the .NET developer position within your organization.\n Responsibilities: Provide details regarding the specific responsibilities and duties of the role, such as designing, coding, debugging, and collaborating with teams.\n Required skills: Clearly list the skills and qualifications expected from candidates, including proficiency in relevant technologies, including C# and ASP.NET.\n Experience: Specify the level of experience you're seeking — whether it's for a junior or senior .NET developer role. [...] Here are some of your potential responsibilities:\n\n Collaborating with cross-functional teams to understand project requirements\n Designing, coding, and debugging software applications using the .NET framework\n Developing scalable and maintainable code that adheres to coding standards\n Testing and deploying applications while ensuring high performance and security\n Troubleshooting and resolving software defects and issues\n Collaborating with other developers to enhance application features\n Keeping up-to-date with industry trends and best practices in .NET development\n Participating in code reviews, and providing constructive feedback\n Developing documentation throughout the software development lifecycle (SDLC)\n\n#### Required .NET developer requirements, qualifications & skills [...] #### About the role:\n\nAs a Senior .NET Developer at [Your Company Name], you will lead and contribute to complex software projects, leveraging your extensive .NET development experience and expertise.\n\n#### Responsibilities:\n\n Leading the design and development of software solutions\n Providing technical guidance and mentorship to the team\n Architecting scalable and efficient applications\n Performance optimization and code refactoring\n Evaluating and implementing emerging technologies\n Collaborating with stakeholders to define project requirements\n Ensuring code quality through reviews and best practices\n Troubleshooting complex technical issues\n\n#### Required skills & experience:",
+            "score": 0.6947383,
+            "raw_content": null
+          },
+          {
+            "url": "https://resources.workable.com/net-developer-job-description",
+            "title": ".net Developer Job Description [+2024 TEMPLATE]",
+            "content": "## Responsibilities\n\n Participate in requirements analysis\n Collaborate with internal teams to produce software design and architecture\n Write clean, scalable code using .NET programming languages\n Test and deploy applications and systems\n Revise, update, refactor and debug code\n Improve existing software\n Develop documentation throughout the software development life cycle (SDLC)\n Serve as an expert on applications and provide technical support\n\n## Requirements and skills [...] ## .NET Developer responsibilities include:\n\n Producing code using .NET languages (C#, VB .NET)\n Upgrading, configuring and debugging existing systems\n Providing technical support for web, desktop or mobile applications\n\n### Want to generate a unique job description?\n\nGenerate one in seconds with AI\n\n## Job brief\n\nWe are seeking a skilled .NET developer to join our team and contribute to the development of software using the .NET framework. In this role, you will be responsible for creating applications from the ground up, configuring existing systems, and providing user support. [...] ## Requirements and skills\n\n Proven experience as a .NET Developer or Application Developer\n Familiarity with the ASP.NET framework, SQL Server and design/architectural patterns (e.g. Model-View-Controller (MVC))\n Knowledge of at least one of the .NET languages (e.g. C#, Visual Basic .NET) and HTML5/CSS3\n Familiarity with architecture styles/APIs (REST, RPC)\n Understanding of Agile methodologies\n Excellent troubleshooting and communication skills\n Attention to detail\n BSc/BA in Computer Science, Engineering or a related field\n\n### Post this .Net Developer job to over 200 job boards at once.\n\nPost this job now\n\n## Frequently asked questions",
+            "score": 0.6693348,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.lafosse.com/job-description/dot-net-developer-job-description",
+            "title": "Dot Net Developer Job Description - La Fosse",
+            "content": "## Main Navigation\n\n#### Menu\n\nDownload AI whitepaper\n\nAsk our AI workforce council\n\n  \nBenchmark salaries and contract rates\n\n  \nDownload AI whitepaper\n\n  \nAbout us\n\n  \nMeet the team\n\n  \nBenchmark salaries and contract rates\n\nIn the press\n\nCulture at La Fosse\n\nLife at La Fosse\n\nThe Women at Work Blueprint\n\nApply to be a mentor or mentee\n\nCharity Application to support\n\nBecome a Pro Bono advisor\n\nCharity Application to support\n\nBecome a Pro Bono advisor\n\n# Example Dot Net Developer Job Descriptions\n\nJob Descriptions Past roles on La Fosse. NB - These roles are expired and for examples of job descriptions for informational purposes and guidance only.\n\n## .NET Developer\n\n### Technical requirements\n\n## .NET Developer\n\n### Technical requirements:\n\n## ​C#/.Net Software Engineer [...] This role will fall Inside of IR35\n\n### Technical requirements:\n\n## .NET Developer\n\n### Technical requirements:\n\n## Latest Dot Net Developer Jobs\n\n### Salesforce Business Analyst – Lead-to-Order\n\n£450 - 550 per day + Outside IR35\n\nSenior Business Analyst (Salesforce) | 6-Month Contract | Hybrid working – Staines We are seeking an experienced Senior Business...\n\n### .NET Developer – £500-550/day (Outside IR35)\n\n£500 - 550 per day\n\n.NET Developer – Contract – £500-550/day (Outside IR35) (.NET, C#, SQL, Azure (Repos, Pipelines, Blob), Web Forms, Web API,...\n\n##### About [...] ### Technical requirements:\n\n## ​C#/.Net Software Engineer\n\n### Required Experience:\n\n### Desirable skills and experience:\n\n## ​.NET Developer\n\nThis person will be tasked with continuing the ongoing digital transformation piece and working closely alongside the existing development team and reporting directly into the VP of Engineering.\n\nThis will be predominantly a backend role with commercial experience using Kafka required, specifically Kafka into NoSQL like ElasticSearch.\n\nThe role will be remote at the moment, but candidates based in/around London will be preferred as although flexible working is encouraged in the business, it would be better if people are able to come in a couple of days a week in the future to allow for a cohesive environment.\n\nThis role will fall Inside of IR35",
+            "score": 0.51618147,
+            "raw_content": null
+          }
+        ],
+        "response_time": 2.6,
+        "request_id": "6dff4b92-2769-4ac9-987d-eff3f62da031"
+      },
+      "research_summary": "SKILLS:\nC#, ASP.NET, SQL Server, Azure, HTML5/CSS3, REST, RPC, Agile methodologies, .NET framework, Kafka, NoSQL, ElasticSearch\n\nSALARY:\n₹5.7 Lakhs to ₹6.3 Lakhs per year (average), ₹50,000 to ₹70,000 per month, ₹25,000 to ₹40,000 per month for freshers, up to ₹2,00,000 per month for experienced developers in top-tier companies\n\nRESPONSIBILITIES:\nCollaborating with cross-functional teams, designing, coding, and debugging software applications, developing scalable and maintainable code, testing and deploying applications, troubleshooting and resolving software defects, participating in code reviews, developing documentation, leading and contributing to complex software projects, providing technical guidance and mentorship, architecting scalable and efficient applications, performance optimization and code refactoring\n\nREQUIREMENTS:\nProven experience as a .NET Developer or Application Developer, familiarity with the ASP.NET framework, SQL Server, and design/architectural patterns, knowledge of at least one of the .NET languages, familiarity with architecture styles/APIs, understanding of Agile methodologies, excellent troubleshooting and communication skills, attention to detail, BSc/BA in Computer Science, Engineering or a related field, commercial experience using Kafka, experience with NoSQL like ElasticSearch, experience with Azure, experience with Web Forms, Web API",
+      "suggested_skills": [
+        "C#",
+        "ASP.NET",
+        "SQL Server",
+        "Azure",
+        "HTML5/CSS3",
+        "REST",
+        "RPC",
+        "Agile methodologies",
+        ".NET framework",
+        "Kafka",
+        "NoSQL",
+        "ElasticSearch"
+      ],
+      "suggested_salary": "₹5.7 Lakhs to ₹6.3 Lakhs per year (average), ₹50,000 to ₹70,000 per month, ₹25,000 to ₹40,000 per month for freshers, up to ₹2,00,000 per month for experienced developers in top-tier companies",
+      "jd_summary": "We are seeking an experienced .NET Developer to join our team at Super Dash Tech in Kochi. As a .NET Developer, you will be responsible for designing, coding, and debugging software applications using C#, ASP.NET, SQL Server, Azure, and other relevant technologies. You will work collaboratively with cross-functional teams to develop scalable and maintainable code, test and deploy applications, and troubleshoot and resolve software defects. The ideal candidate will have a strong foundation in .NET framework, experience with Agile methodologies, and excellent troubleshooting and communication skills. The salary range for this position is ₹5.7 Lakhs to ₹6.3 Lakhs per year.",
+      "jd_responsibilities": "Collaborating with cross-functional teams, designing, coding, and debugging software applications, developing scalable and maintainable code, testing and deploying applications, troubleshooting and resolving software defects, participating in code reviews, developing documentation, leading and contributing to complex software projects, providing technical guidance and mentorship, architecting scalable and efficient applications, performance optimization and code refactoring",
+      "jd_requirements": "Proven experience as a .NET Developer or Application Developer, familiarity with the ASP.NET framework, SQL Server, and design/architectural patterns, knowledge of at least one of the .NET languages, familiarity with architecture styles/APIs, understanding of Agile methodologies, excellent troubleshooting and communication skills, attention to detail, BSc/BA in Computer Science, Engineering or a related field, commercial experience using Kafka, experience with NoSQL like ElasticSearch, experience with Azure, experience with Web Forms, Web API",
+      "jd_benefits": "Competitive salary (₹5.7 Lakhs to ₹6.3 Lakhs per year), opportunities for career growth and professional development, collaborative and dynamic work environment, access to cutting-edge technologies and tools, flexible working hours, and a comprehensive benefits package",
+      "jd_generated": true,
+      "job_saved": true
+    },
+    "created_at": "2026-06-30T13:13:28.783918",
+    "updated_at": "2026-06-30T13:15:25.063515"
+  },
+  "28587369-8826-4c71-870e-a5d1b756eeab": {
+    "chat_id": "28587369-8826-4c71-870e-a5d1b756eeab",
+    "title": "odoo developer",
+    "messages": [
+      {
+        "role": "user",
+        "content": "odoo developer in banglore",
+        "timestamp": "2026-06-30T13:56:22.106655"
+      },
+      {
+        "role": "assistant",
+        "content": "\nI researched this role and found common skills:\n\nObject-oriented programming language, Several programming languages, Web Framework, Passion for development, Quick & Autonomous learner, Read & Written English, HTML5, CSS3\n\n\nSuggested Salary Range:\n\n₹20,000.00/month (for intern), attractive salary package (for full-time position)\n\n\nTo generate a professional Job Description, I still need:\n\n\n• Company Name\n• Experience Required\n• Employment Type\n\nYou can provide multiple details in one message.",
+        "timestamp": "2026-06-30T13:56:22.147760"
+      },
+      {
+        "role": "user",
+        "content": "Pixel Tech, 6 year experience, full time",
+        "timestamp": "2026-06-30T13:57:14.835298"
+      },
+      {
+        "role": "assistant",
+        "content": "\n# Job Summary\n\nWe are seeking an experienced Odoo Developer to join our team at Pixel Tech in Bangalore. As an Odoo Developer, you will be responsible for developing and improving apps, working on frameworks or existing apps, and producing clean code. You will also have the opportunity to coach small distributed dev teams. If you have a passion for development, are a quick and autonomous learner, and have experience with object-oriented programming languages, web frameworks, and technologies such as HTML5, CSS3, JavaScript, Python, and Linux, we encourage you to apply.\n\n# Responsibilities\n\nDevelop and improve Apps, Work on framework or existing apps, Be responsible of what you develop, Framework and/or front-end, Develop Quality Apps, Coach small distributed dev teams, Produce clean code\n\n# Requirements\n\nBE in IT & CS, MCA, MSC IT, B.Tech, Minimum 6 years of experience as Web/ Fullstack Developer, Bachelor's degree in computer science, Information Systems, Business Administration, or a related field, Proven experience, Knowledge of software development, object-oriented programming, design patterns, and testing\n\n# Benefits\n\nAttractive salary package, ₹20,000.00/month (for intern), opportunities for growth and development in a dynamic and innovative company\n\n\n---\n\n**Would you like to modify anything before saving?**\n\nExamples:\n• Increase experience to 3 years\n• Add AWS as required skill\n• Make it Remote\n• Increase salary\n• Remove Docker\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-30T13:57:14.881817"
+      }
+    ],
+    "draft": {
+      "title": "odoo developer",
+      "company_name": "Pixel Tech",
+      "location": "banglore",
+      "salary_range": "₹20,000.00/month (for intern), attractive salary package (for full-time position)",
+      "experience_years": "6",
+      "employment_type": "full time",
+      "required_skills": [
+        "Object-oriented programming language",
+        "Several programming languages",
+        "Web Framework",
+        "Passion for development",
+        "Quick & Autonomous learner",
+        "Read & Written English",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Python",
+        "Linux",
+        "GitHub"
+      ],
+      "generated_jd": "\n# Job Summary\n\nWe are seeking an experienced Odoo Developer to join our team at Pixel Tech in Bangalore. As an Odoo Developer, you will be responsible for developing and improving apps, working on frameworks or existing apps, and producing clean code. You will also have the opportunity to coach small distributed dev teams. If you have a passion for development, are a quick and autonomous learner, and have experience with object-oriented programming languages, web frameworks, and technologies such as HTML5, CSS3, JavaScript, Python, and Linux, we encourage you to apply.\n\n# Responsibilities\n\nDevelop and improve Apps, Work on framework or existing apps, Be responsible of what you develop, Framework and/or front-end, Develop Quality Apps, Coach small distributed dev teams, Produce clean code\n\n# Requirements\n\nBE in IT & CS, MCA, MSC IT, B.Tech, Minimum 6 years of experience as Web/ Fullstack Developer, Bachelor's degree in computer science, Information Systems, Business Administration, or a related field, Proven experience, Knowledge of software development, object-oriented programming, design patterns, and testing\n\n# Benefits\n\nAttractive salary package, ₹20,000.00/month (for intern), opportunities for growth and development in a dynamic and innovative company\n",
+      "research_data": {
+        "query": "odoo developer job description,\n    required skills, responsibilities, requirements, salary range in India",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.odoo.com/jobs/software-developer-intern-20-000-00-month-stipend-685",
+            "title": "Odoo Software Developer Job for Fresher in Gandhinagar",
+            "content": "###### Product Complexity\n\n###### Personal Evolution\n\n###### Autonomy\n\n###### Focus on Quality\n\n###### Responsibilities\n\n Develop and improve Apps\n Work on framework or existing apps\n Be responsible of what you develop\n Framework and/or front-end\n\n###### Must Have\n\n One of the following :  \n  BE in IT & CS, MCA, MSC IT, B.Tech\n Several programming languages\n Object-oriented programming language\n Passion for development\n Available 6 months full time, 5 days per week\n Read & Written English\n\n###### Nice to have\n\n Contributions to Open Source projects\n Unix/Linux Platform\n Python, JavaScript\n HTML5 and CSS3\n Linux, GitHub\n\n## Why should you say 'YES' to this Internship Opportunity? [...] Collaborate\n\n  + Github\n  + Forum\n  + Events\n  + Translations\n  + Become a Partner\n  + Services for Partners\n  + Register your Accounting Firm\n  + Referral Program\n\n  Get Services\n\n  + Find a Partner\n  + Find an Accountant\n  + Meet an advisor\n  + Implementation Services\n  + Customer References\n  + Support\n  + Upgrades\n\n  Github Youtube Twitter Linkedin Instagram Facebook  Spotify\n\n  +1 (650) 691-3277691-3277)\n\n  Get a demo\n Pricing\n Help\n\n# Software Developer Intern (₹20,000.00/month stipend)\n\nResearch & Development\n\n401 & 402, 4th Floor, IT Tower 3, InfoCity, Gandhinagar 382007, Gujarat GJ, India\n\nApply\n\nAre you looking for an internship in your last year of study for minimum 4 months? Are you ready to learn fast and work with professionals ? [...] Productivity\n\n  + Discuss\n  + Artificial Intelligence\n  + IoT\n  + VoIP\n  + Knowledge\n  + WhatsApp\n\n   Third party apps Odoo Studio Odoo Cloud Platform\n Industries\n\n  Retail\n\n  + Book Store\n  + Clothing Store\n  + Furniture Store\n  + Grocery Store\n  + Hardware Store\n  + Toy Store\n\n  Food & Hospitality\n\n  + Bar and Pub\n  + Restaurant\n  + Fast Food\n  + Guest House\n  + Beverage Distributor\n  + Hotel\n\n  Real Estate\n\n  + Real Estate Agency\n  + Architecture Firm\n  + Construction\n  + Property Management\n  + Gardening\n  + Property Owner Association\n\n  Consulting\n\n  + Accounting Firm\n  + Odoo Partner\n  + Marketing Agency\n  + Law firm\n  + Talent Acquisition\n  + Audit & Certification\n\n  Manufacturing\n\n  + Textile\n  + Metal\n  + Furnitures\n  + Food\n  + Brewery\n  + Corporate Gifts\n\n  Health & Fitness",
+            "score": 0.64746445,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.odoo.com/jobs/fullstack-developer-698",
+            "title": "Fullstack Developer | Odoo",
+            "content": "After 3 weeks of initial training (both functional & technical), we'll present you teams looking for new members and you'll choose the one you prefer.\n\n#### Product Modernity\n\n#### Personal Evolution\n\n#### Autonomy\n\n#### Code Quality\n\n#### Customer Relationship\n\nComing from abroad? Great relocation package with 1 month free accommodation and much more!\n\n###### Responsibilities\n\n Develop Quality Apps\n Coach small distributed dev teams\n Be responsible of what you develop\n Produce clean code\n\n###### Must Have\n\n Several programming languages like Web Framework\n Object-oriented programming language\n Passion for development\n Quick & Autonomous learner\n Read & Written English\n     Minimum 1 years of experience as Web/ Fullstack         Developer\n\n###### Nice to Have [...] > What  I  really  like  about  my  job is  that you gain a lot of experience in multiple fields in a short  time:  you can be an app dev, a framework dev, work in security, develop a SAAS (odooSH), do DevOps/infrastructure management, work on our internal tools  or even  analyze and improve performance.\n\nPrécédent\n\nSuivant\n\n## What we offer.\n\n##### Compensation & Perks\n\nA full-time position  \n with an attractive salary package.\n\nConfigurator\n\n##### Exchange Program\n\nApply to a similar position   \nin a subsidiary of Odoo.\n\nOur offices\n\n##### Sponsored Events\n\nAfterwork, BBQ, several team buildings, LAN parties, etc...\n\nPictures\n\n##### Trainings\n\n12 days / year, including 6 of your choice,  \n for personal development.\n\n##### Sport Activity [...] ## What's great in the job?\n\n Flexible working hours.\n A complete technical and functional Odoo training\n Nice working atmosphere in a young and passionate team.\n A pleasant and friendly working environment located in a Gandhinagar.\n Great experience in state-of-the-art web technologies and agile development\n Opportunity to join a popular open source project\n No waste of time on enterprise processes, few constraints, real responsibilities\n No solution architect, no business analyst, no Gantt chart, etc\n\n> A lot of what we do is opensource, I think it's really really cool to get paid to write public code and contribute to the development community.",
+            "score": 0.63723457,
+            "raw_content": null
+          },
+          {
+            "url": "https://career.cisin.com/job/senior-odoo-developers-jobs",
+            "title": "Senior Odoo Developers Job Overview - Career at CIS",
+            "content": "Senior Odoo Developer design complex modules, integrate systems, and optimize workflows. This role involves managing projects, mentoring junior developers, and",
+            "score": 0.6010557,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.facebook.com/odoo/posts/we-are-hiring-experienced-min-1-year-odoo-developers-at-our-india-officeif-creat/10157952114203963",
+            "title": "We are hiring experienced (min 1 year) Odoo developers at our ...",
+            "content": "Qualifications: • Bachelor's degree in computer science, Information Systems, Business Administration, or a related field. ... Proven experience",
+            "score": 0.5393963,
+            "raw_content": null
+          },
+          {
+            "url": "https://metana.io/blog/solidity-developer-job-description",
+            "title": "Solidity Developer Job Description: Responsibilities, Salary & Requirements",
+            "content": "Location plays a critical role, and tech hubs such as San Francisco and New York City generally offer higher salaries. However, the increased cost of living must be considered to determine a developer’s actual take-home pay.\n\nExperience is another important factor, and senior developers with several years of experience will often earn more than entry-level developers. In addition to experience, education, expertise, and skills such as smart contract development and blockchain architecture may also impact a developer’s salary. [...] If you want to be a Solidity developer, you need experience with software development. This includes knowing about object-oriented programming, design patterns, and testing. Solidity developers should be able to spot and fix problems in creative ways, while keeping security and efficiency in mind. They should be able to talk effectively with both technical and non-technical people.\n\nSmart contracts are used to handle sensitive data and transactions, so a Solidity developer needs to pay close attention to detail. They need to think critically to analyze the security and efficiency of the code. Also, they need to work well with others, as Solidity developers often work in teams. [...] ### Explore our methodology & what technologies we teach\n\n## You are downloading 2026 updated AI Software Engineering Bootcamp syllabus!\n\nDownload the syllabus to discover our AI Software Engineering Bootcamp curriculum, including key modules, project-based learning details, skill outcomes, and career support. Get a clear path to becoming a top developer.\n\n## AI Software Engineering Syllabus Download\n\n\"\\\" indicates required fields\n\nAdding {{itemName}} to cart\n\nAdded {{itemName}} to cart",
+            "score": 0.13983068,
+            "raw_content": null
+          }
+        ],
+        "response_time": 6.62,
+        "request_id": "10c44e67-9b53-4a6d-91c2-a302c1ea4b1d"
+      },
+      "research_summary": "Based on the provided market research, here's the information in the requested format:\n\nSKILLS:\nObject-oriented programming language, Several programming languages, Web Framework, Passion for development, Quick & Autonomous learner, Read & Written English, HTML5, CSS3, JavaScript, Python, Linux, GitHub\n\nSALARY:\n₹20,000.00/month (for intern), attractive salary package (for full-time position)\n\nRESPONSIBILITIES:\nDevelop and improve Apps, Work on framework or existing apps, Be responsible of what you develop, Framework and/or front-end, Develop Quality Apps, Coach small distributed dev teams, Produce clean code\n\nREQUIREMENTS:\nBE in IT & CS, MCA, MSC IT, B.Tech, Minimum 1 years of experience as Web/ Fullstack Developer, Bachelor's degree in computer science, Information Systems, Business Administration, or a related field, Proven experience, Knowledge of software development, object-oriented programming, design patterns, and testing.",
+      "suggested_skills": [
+        "Object-oriented programming language",
+        "Several programming languages",
+        "Web Framework",
+        "Passion for development",
+        "Quick & Autonomous learner",
+        "Read & Written English",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Python",
+        "Linux",
+        "GitHub"
+      ],
+      "suggested_salary": "₹20,000.00/month (for intern), attractive salary package (for full-time position)",
+      "jd_summary": "We are seeking an experienced Odoo Developer to join our team at Pixel Tech in Bangalore. As an Odoo Developer, you will be responsible for developing and improving apps, working on frameworks or existing apps, and producing clean code. You will also have the opportunity to coach small distributed dev teams. If you have a passion for development, are a quick and autonomous learner, and have experience with object-oriented programming languages, web frameworks, and technologies such as HTML5, CSS3, JavaScript, Python, and Linux, we encourage you to apply.",
+      "jd_responsibilities": "Develop and improve Apps, Work on framework or existing apps, Be responsible of what you develop, Framework and/or front-end, Develop Quality Apps, Coach small distributed dev teams, Produce clean code",
+      "jd_requirements": "BE in IT & CS, MCA, MSC IT, B.Tech, Minimum 6 years of experience as Web/ Fullstack Developer, Bachelor's degree in computer science, Information Systems, Business Administration, or a related field, Proven experience, Knowledge of software development, object-oriented programming, design patterns, and testing",
+      "jd_benefits": "Attractive salary package, ₹20,000.00/month (for intern), opportunities for growth and development in a dynamic and innovative company",
+      "jd_generated": true,
+      "job_saved": true
+    },
+    "created_at": "2026-06-30T13:54:49.927190",
+    "updated_at": "2026-06-30T13:57:37.063156"
+  },
+  "c8575f16-6b6f-4ff3-80ac-345068982ac5": {
+    "chat_id": "c8575f16-6b6f-4ff3-80ac-345068982ac5",
+    "title": "java developer",
+    "messages": [
+      {
+        "role": "user",
+        "content": "java developer in kochi",
+        "timestamp": "2026-06-30T15:22:45.087799"
+      },
+      {
+        "role": "assistant",
+        "content": "\nI researched this role and found common skills:\n\nCore Java, REST APIs, database knowledge, version control tools, OOP concepts, debugging skills, familiarity with databases and SQL, Spring Boot\n\n\nSuggested Salary Range:\n\nINR 4L - 10L (entry-level), INR 6.3 Lakhs per year (average), INR 20-35 LPA (mid-level), INR 55 LPA-1 Cr (senior)\n\n\nTo generate a professional Job Description, I still need:\n\n\n• Company Name\n• Experience Required\n• Employment Type\n\nYou can provide multiple details in one message.",
+        "timestamp": "2026-06-30T15:22:45.116796"
+      },
+      {
+        "role": "user",
+        "content": "cisco Business, 5 year, full time",
+        "timestamp": "2026-06-30T15:23:10.704257"
+      },
+      {
+        "role": "assistant",
+        "content": "\n# Job Summary\n\nWe are seeking an experienced Java Developer to join our team at Cisco in Kochi. The successful candidate will have 5 years of experience in designing and developing high-performance and reliable applications using Core Java, REST APIs, database knowledge, version control tools, OOP concepts, debugging skills, familiarity with databases and SQL, Spring Boot, Hibernate, and RESTful services. The average salary for this role is INR 6.3 Lakhs per year.\n\n# Responsibilities\n\nDesigning and developing high-performance and reliable applications, collaborating with cross-functional teams to deliver innovative solutions, developing, testing, and maintaining Java applications, implementing features and fixing bugs, working on server-side logic, API development, and database integration\n\n# Requirements\n\nStrong knowledge of Java, experience with Java frameworks and technologies, problem-solving skills, teamwork, and communication skills, ability to work on complex tasks and responsibilities, 5 years of experience\n\n# Benefits\n\nCompetitive salary (INR 4L - 10L entry-level, INR 6.3 Lakhs per year average), opportunities for career growth and professional development, collaborative and dynamic work environment\n\n\n---\n\n**Would you like to modify anything before saving?**\n\nExamples:\n• Increase experience to 3 years\n• Add AWS as required skill\n• Make it Remote\n• Increase salary\n• Remove Docker\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-30T15:23:10.891973"
+      }
+    ],
+    "draft": {
+      "title": "java developer",
+      "company_name": "cisco",
+      "location": "kochi",
+      "salary_range": "INR 4L - 10L (entry-level), INR 6.3 Lakhs per year (average), INR 20-35 LPA (mid-level), INR 55 LPA-1 Cr (senior)",
+      "experience_years": "5 year",
+      "employment_type": "full time",
+      "required_skills": [
+        "Core Java",
+        "REST APIs",
+        "database knowledge",
+        "version control tools",
+        "OOP concepts",
+        "debugging skills",
+        "familiarity with databases and SQL",
+        "Spring Boot",
+        "Hibernate",
+        "RESTful services"
+      ],
+      "generated_jd": "\n# Job Summary\n\nWe are seeking an experienced Java Developer to join our team at Cisco in Kochi. The successful candidate will have 5 years of experience in designing and developing high-performance and reliable applications using Core Java, REST APIs, database knowledge, version control tools, OOP concepts, debugging skills, familiarity with databases and SQL, Spring Boot, Hibernate, and RESTful services. The average salary for this role is INR 6.3 Lakhs per year.\n\n# Responsibilities\n\nDesigning and developing high-performance and reliable applications, collaborating with cross-functional teams to deliver innovative solutions, developing, testing, and maintaining Java applications, implementing features and fixing bugs, working on server-side logic, API development, and database integration\n\n# Requirements\n\nStrong knowledge of Java, experience with Java frameworks and technologies, problem-solving skills, teamwork, and communication skills, ability to work on complex tasks and responsibilities, 5 years of experience\n\n# Benefits\n\nCompetitive salary (INR 4L - 10L entry-level, INR 6.3 Lakhs per year average), opportunities for career growth and professional development, collaborative and dynamic work environment\n",
+      "research_data": {
+        "query": "java developer job description,\n    required skills, responsibilities, requirements, salary range in India",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.upgrad.com/blog/java-developer-salary-india-freshers-experienced",
+            "title": "Java Developer Salary [2026] – ₹4.5L to ₹45L? Shocking Truth!",
+            "content": "|  |  |  |  |\n ---  --- |\n| Job Role | Job Description | Required Skills | Average Annual Salary Range |\n| Java Software Developer | Develops, tests, and maintains Java applications. Works on implementing features and fixing bugs. | Strong knowledge of Core Java and OOP concepts, debugging skills, familiarity with databases and SQL. | INR 4L - 10L |\n| Full Stack Java Developer | Handles both frontend and backend development, building complete web applications. | Proficient in Java, HTML, CSS, JavaScript, frameworks like Spring and Angular/React, REST APIs. | INR 2.4L - 12.7L |\n| Backend Java Developer | Focuses on server-side logic, API development, and database integration. | Expertise in Java, Spring Boot, Hibernate, RESTful services, SQL and NoSQL databases. | INR 2.4L - 15L | [...] The Java developer salary in India varies by job role. Junior developers earn less, while senior developers and tech leads earn higher salaries due to increased responsibilities and leadership. Roles requiring additional skills, like working with frameworks or cloud technologies, also offer better pay.\n\nA career in Java development can lead to senior roles like team lead, architect, and technical manager. With experience and expanded skills, developers take on system design and team management. \n\nThis progression often leads to leadership positions like CTO, where technical expertise and strategic vision guide company technology. Starting as a Java developer can be the foundation for reaching top tech executive roles.\n\nAlso Read:Management Skills Required to Become a Successful Manager [...] ## What is the Java Developer Salary in India?\n\nJava developers in India are responsible for creating and maintaining applications using the Java programming language. They work on projects ranging from simple web apps to complex enterprise systems.\n\nThe Java developer salary in India varies with experience. The Java developer salary for freshers is between INR 4L to INR 10L per year, reflecting entry-level positions in the industry. Meanwhile, the Java developer salary for experienced professionals ranges between INR 4.7L to INR 27L+ per year, depending on their skills and job roles.",
+            "score": 0.8900749,
+            "raw_content": null
+          },
+          {
+            "url": "https://internshala.com/blog/employer-java-developer-job-description",
+            "title": "Java Developer Job Description (with Template) | Internshala",
+            "content": "1. Salary: The salary is the most significant expense you need to consider when hiring a Java developer. On average, Java developers draw a salary of 6 LPA. For freshers and interns, the salary ranges from ₹3 LPA to ₹5 LPA, whereas mid-level Java developers earn ₹6 LPA – ₹12 LPA. Your budget should be up to ₹25 LPA if you’re hiring a senior developer. When you write your Java developer JD (job description), clearly mention the salary range and experience level. It ensures that only relevant candidates apply, saving both time and effort. [...] | About the Company:  ABC Tech is a global technology company leading the way in digital transformation. We believe in delivering cutting-edge programs and solutions. Our commitment to customer satisfaction is evident in the products and services we provide. We have been delivering holistic services across various industries, including 50 of the Fortune 500 and 650 companies.   Job Title: Java Developer   Job Description:  We are looking for a skilled and motivated Java developer to join our team. The ideal candidate should have experience in developing applications using Java. They will be responsible for designing and developing high-performance and reliable applications. The candidate will also collaborate with cross-functional teams to deliver innovative solutions and meet business [...] 3. List required Skills: In your JD for a Java developer, specify the essential technical and soft skills applicants must possess. The technical skills can include Core Java, REST APIs, database knowledge, version control tools, etc. Also, ensure you include soft skills such as teamwork, problem-solving, and communication in your job description.\n4. Assess Problem-Solving in Interviews: Before the interview, use online coding tests to evaluate the candidate’s technical aptitude, such as writing efficient code, debugging, and solving real-world problems. In interviews, don’t just ask theory questions. Give the candidates small coding tasks or real-world problems to solve so you can see how they approach problem-solving.",
+            "score": 0.7933146,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.ambitionbox.com/profile/java-developer-salary",
+            "title": "Java Developer salaries in India by 58000+ Employees (Updated 2026)",
+            "content": "Maven 2.5k jobs available Image 258: redirect-logoJSP 1.5k jobs available Image 259: redirect-logo\n\nJava Spring Boot 234 jobs available Image 260: redirect-logo\n\n2.1k Java Developer jobs demanding these skills Image 261: arrow-logo\n\nFrequently Asked Questions (FAQS) about Java Developer Salaries\n\nWhat is the salary of a Java Developer in India?\n\nThe salary of a Java Developer in India varies based on experience, location, company & Industry. The average salary for a Java Developer is ₹6.3 Lakhs per year (₹52.8k per month) with 1 year of experience. Top companies and specialized roles may offer higher compensation. [...] Talk career.\n\n Stay Anonymous Download the app\n\nImage 49: Scan to download\n\n   58.2k Salaries\n   2.9k Interviews\n   2.2k Jobs\n\n# Java Developer salaries in India (Updated 2026)\n\nImage 50: Filter iconAll Filters\n\nImage 51: industry-imgIndustryImage 52: arrow-down\n\nImage 53: location-imgLocationImage 54: arrow-down\n\nImage 55: tag-imgCompany TypeImage 56: arrow-down\n\nImage 57: department-imgDepartmentImage 58: arrow-down\n\nTypical Salary RangeImage 59: info\n\n₹6 L/yr-₹6.6 L/yr\n\nwith 1 - 4 years experience\n\nImage 60: confidence-img\n\nHigh ConfidenceImage 61: info\n\nImage 62: confidence-img\n\nDoes the above salary look accurate to you?\n\nYes\n\nNo\n\nNot Sure\n\nImage 63\n\nAVG. SALARY\n\nImage 64: unlock background\n\nImage 65: lock\n\nUnlock\n\nImage 66\n\nTOP 10% EARN\n\nImage 67: unlock background\n\nImage 68: lock [...] Java Developer Salary in Chennai₹6.7 Lakhs per year\nJava Developer Salary in Mumbai₹6.7 Lakhs per year\nJava Developer Salary in Bengaluru₹6.7 Lakhs per year\nJava Developer Salary in Hyderabad₹6.6 Lakhs per year\nJava Developer Salary in Gurugram₹6.6 Lakhs per year\n\n Salary expectations for Java Developer may vary based on job roles, experience, and specific employer requirements.\n\nHow does experience affect salaries of a Java Developer in India?\n\nExperience significantly impacts a Java Developer salary in India. Salaries increase with experience, as Java Developer take on more complex tasks, responsibilities, and leadership roles. Java Developer salary at different experience level are as follows:",
+            "score": 0.78866494,
+            "raw_content": null
+          },
+          {
+            "url": "https://omnivoo.com/blog/java-developer-salary-india-2026",
+            "title": "Java Developer Salary in India 2026: City-Wise & Experience-Wise Breakdown — Omnivoo",
+            "content": "Java is the largest backend stack in India by a wide margin. Indian enterprises, banks, GCCs, and product companies have decades of production Java investment, and that footprint continues to grow rather than shrink in 2026. The myth that “Java is being replaced” does not match what hiring data shows. Indian fintechs, ecommerce platforms, banking systems, and core enterprise infrastructure are still built and maintained predominantly in Java and increasingly in Kotlin, with Spring Boot dominating the framework layer. Entry-level Java developers earn ₹5-10 LPA, mid-level engineers (5-8 years) command ₹20-35 LPA, and senior Java engineers and architects cross ₹55 LPA, with the upper end reaching ₹1 Cr at top GCCs and fintech companies. [...] | Experience | Years | Annual CTC (INR) | Annual CTC (USD) | Typical Title |\n ---  --- \n| Entry-Level | 0-2 yrs | ₹5,00,000 - ₹10,00,000 | $6,000 - $12,000 | Java Developer, Software Engineer I |\n| Junior to Mid | 2-5 yrs | ₹10,00,000 - ₹20,00,000 | $12,000 - $24,000 | Senior Java Developer, SDE-2 |\n| Mid-Senior | 5-8 yrs | ₹20,00,000 - ₹35,00,000 | $24,000 - $41,900 | Lead Java Developer, SDE-3 |\n| Senior | 8-12 yrs | ₹35,00,000 - ₹60,00,000 | $41,900 - $71,800 | Tech Lead, Principal Java Engineer |\n| Architect+ | 12+ yrs | ₹55,00,000 - ₹1,00,00,000 | $65,800 - $1,19,800 | Java Architect, Distinguished Engineer | [...] ## Key takeaways\n\n Entry-level Java developers earn ₹5-10 LPA; mid-level (5-8 yrs) command ₹20-35 LPA in 2026\n Senior Java/Spring engineers with microservices and JVM-tuning depth reach ₹55 LPA-1 Cr at GCCs and fintechs\n Java is the most populous backend stack in India; supply is deep, but senior microservices/Spring talent is scarce\n Bengaluru, Hyderabad, and Pune are the strongest Java markets; Mumbai pays premium for fintech Java\n Premium specializations: Spring at scale, JVM performance, Kafka/event-driven, Kotlin migration, Java + AI",
+            "score": 0.78650844,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.interviewbit.com/blog/java-developer",
+            "title": "Java Developer - Salary, Skills, and Resume - InterviewBit",
+            "content": "India\n\n| City | Salary |\n --- |\n| Bengaluru | ₹ 7,84,282/year |\n| Gurgaon (NCR) | ₹ 6,82,285/year |\n| Hyderabad | ₹ 6,57,851/year |\n| Pune | ₹ 6,33,101/year |\n| Chennai | ₹ 6,18,883/year |\n| Mumbai | ₹ 5,98,289/year |\n\nUnited States\n\n| City | Salary |\n --- |\n| New York | $119,407 per year |\n| Chicago | $102,264 per year |\n| Dallas | $96,988 per year |\n| Austin | $95,471 per year |\n| San Jose | $90,206 per year |\n\nWith years of experience as a java developer, the compensation sees a fruitful increase. As an experienced developer, you not only get a higher payout but an opportunity as a product and a team lead.\n\nNew management roles also come with the responsibility which helps you transition to stronghold positions within the firm.\n\n### Salary Based On Roles (Global) [...] According to surveys, more and more organizations are turning to Java as the language of preference to help modernize their applications. By 2024, the demand for Java Developers is expected to grow up to 19%.\n\nThe median salary for Indian-based Java Developers is over Rs. 4.5 LPA and goes up depending on career level, experience, and location. These facts make the role of a java developer a lucrative one with long-term benefits.\n\n35\n\n0\n\n0\n\n0\n\nShare 35\n\nTweet 0\n\nPin it 0\n\nShare 0\n\n java developer\n java developer resume\n java developer salary\n java developer skills\n\nShare\n\nShare\n\nShare\n\nTweet\n\n##### Previous Post\n\nandroid developer salary in india\n\n## Android Developer Salary in India – For Freshers & Experienced\n\nMay 15, 2023\n\n##### Next Post\n\nDevOps Engineer\n\n Job Roles",
+            "score": 0.76194656,
+            "raw_content": null
+          }
+        ],
+        "response_time": 2.03,
+        "request_id": "e3c5984b-6c41-4711-8272-2a122def1668"
+      },
+      "research_summary": "SKILLS:\nCore Java, REST APIs, database knowledge, version control tools, OOP concepts, debugging skills, familiarity with databases and SQL, Spring Boot, Hibernate, RESTful services\n\nSALARY:\nINR 4L - 10L (entry-level), INR 6.3 Lakhs per year (average), INR 20-35 LPA (mid-level), INR 55 LPA-1 Cr (senior)\n\nRESPONSIBILITIES:\nDesigning and developing high-performance and reliable applications, collaborating with cross-functional teams to deliver innovative solutions, developing, testing, and maintaining Java applications, implementing features and fixing bugs, working on server-side logic, API development, and database integration\n\nREQUIREMENTS:\n1-4 years of experience, strong knowledge of Java, experience with Java frameworks and technologies, problem-solving skills, teamwork, and communication skills, ability to work on complex tasks and responsibilities, leadership roles and experience in managing teams and projects.",
+      "suggested_skills": [
+        "Core Java",
+        "REST APIs",
+        "database knowledge",
+        "version control tools",
+        "OOP concepts",
+        "debugging skills",
+        "familiarity with databases and SQL",
+        "Spring Boot",
+        "Hibernate",
+        "RESTful services"
+      ],
+      "suggested_salary": "INR 4L - 10L (entry-level), INR 6.3 Lakhs per year (average), INR 20-35 LPA (mid-level), INR 55 LPA-1 Cr (senior)",
+      "jd_summary": "We are seeking an experienced Java Developer to join our team at Cisco in Kochi. The successful candidate will have 5 years of experience in designing and developing high-performance and reliable applications using Core Java, REST APIs, database knowledge, version control tools, OOP concepts, debugging skills, familiarity with databases and SQL, Spring Boot, Hibernate, and RESTful services. The average salary for this role is INR 6.3 Lakhs per year.",
+      "jd_responsibilities": "Designing and developing high-performance and reliable applications, collaborating with cross-functional teams to deliver innovative solutions, developing, testing, and maintaining Java applications, implementing features and fixing bugs, working on server-side logic, API development, and database integration",
+      "jd_requirements": "Strong knowledge of Java, experience with Java frameworks and technologies, problem-solving skills, teamwork, and communication skills, ability to work on complex tasks and responsibilities, 5 years of experience",
+      "jd_benefits": "Competitive salary (INR 4L - 10L entry-level, INR 6.3 Lakhs per year average), opportunities for career growth and professional development, collaborative and dynamic work environment",
+      "jd_generated": true,
+      "job_saved": true,
+      "job_id": "c0865ada-14ae-4fb9-811b-532859826e1d",
+      "questions_generated": true
+    },
+    "created_at": "2026-06-30T15:22:14.367313",
+    "updated_at": "2026-06-30T15:23:24.288580"
+  },
+  "b23b1104-62a4-4e69-8e3a-61653a5f8127": {
+    "chat_id": "b23b1104-62a4-4e69-8e3a-61653a5f8127",
+    "title": "Technical lead",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Technical lead in hyderabad with 5 year experience",
+        "timestamp": "2026-06-30T15:42:31.949010"
+      },
+      {
+        "role": "assistant",
+        "content": "\nI researched this role and found common skills:\n\nExcellent technical expertise, Strong analytical and debugging skills, Strong communication skills, Ability to multitask and work under pressure, Good leadership skills, Knowledge of latest technologies and industry trends\n\n\nSuggested Salary Range:\n\n₹19.8 Lakhs to ₹21.9 Lakhs per year, with average salary ranging from ₹1,000,000 to ₹2,000,000 per year\n\n\nTo generate a professional Job Description, I still need:\n\n\n• Company Name\n• Employment Type\n\nYou can provide multiple details in one message.",
+        "timestamp": "2026-06-30T15:42:32.126553"
+      },
+      {
+        "role": "user",
+        "content": "Google, full time",
+        "timestamp": "2026-06-30T15:43:06.116197"
+      },
+      {
+        "role": "assistant",
+        "content": "\n# Job Summary\n\nWe are seeking an experienced Technical Lead to join our team at Google in Hyderabad. As a Technical Lead, you will oversee daily technical operations, assist in training new employees, and coordinate with the software development team. You will analyze project briefs and requirements, prepare and present progress reports, and develop and assign work schedules. The ideal candidate will have excellent technical expertise, strong analytical and debugging skills, and good leadership skills. The salary range for this position is ₹19.8 Lakhs to ₹21.9 Lakhs per year, with average salary ranging from ₹1,000,000 to ₹2,000,000 per year.\n\n# Responsibilities\n\nOverseeing daily technical operations, assisting in training new employees, coordinating with the software development team, analyzing project briefs and requirements, preparing and presenting progress reports, developing and assigning work schedules, liaising with the engineering team, reviewing ongoing operations, and rectifying issues, communicating with clients to ascertain their needs, checking and updating systems and software, conducting periodic security checks and audits\n\n# Requirements\n\nBachelor’s degree in Engineering, Computer Science or a related field, 5+ years of experience as a Software Engineer, Software Developer or similar role, certification in Project Management Professional is desirable, strong technical expertise, analytical and debugging skills, communication skills, ability to multitask and work under pressure, good leadership skills, knowledge of latest technologies and industry trends\n\n# Benefits\n\nCompetitive salary range of ₹19.8 Lakhs to ₹21.9 Lakhs per year, opportunity to work with a leading company like Google, collaborative and dynamic work environment, professional growth and development opportunities, access to latest technologies and industry trends\n\n\n---\n\n**Would you like to modify anything before saving?**\n\nExamples:\n• Increase experience to 3 years\n• Add AWS as required skill\n• Make it Remote\n• Increase salary\n• Remove Docker\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-06-30T15:43:06.157734"
+      }
+    ],
+    "draft": {
+      "title": "Technical lead",
+      "company_name": "Google",
+      "location": "hyderabad",
+      "salary_range": "₹19.8 Lakhs to ₹21.9 Lakhs per year, with average salary ranging from ₹1,000,000 to ₹2,000,000 per year",
+      "experience_years": "5",
+      "employment_type": "full time",
+      "required_skills": [
+        "Excellent technical expertise",
+        "Strong analytical and debugging skills",
+        "Strong communication skills",
+        "Ability to multitask and work under pressure",
+        "Good leadership skills",
+        "Knowledge of latest technologies and industry trends"
+      ],
+      "generated_jd": "\n# Job Summary\n\nWe are seeking an experienced Technical Lead to join our team at Google in Hyderabad. As a Technical Lead, you will oversee daily technical operations, assist in training new employees, and coordinate with the software development team. You will analyze project briefs and requirements, prepare and present progress reports, and develop and assign work schedules. The ideal candidate will have excellent technical expertise, strong analytical and debugging skills, and good leadership skills. The salary range for this position is ₹19.8 Lakhs to ₹21.9 Lakhs per year, with average salary ranging from ₹1,000,000 to ₹2,000,000 per year.\n\n# Responsibilities\n\nOverseeing daily technical operations, assisting in training new employees, coordinating with the software development team, analyzing project briefs and requirements, preparing and presenting progress reports, developing and assigning work schedules, liaising with the engineering team, reviewing ongoing operations, and rectifying issues, communicating with clients to ascertain their needs, checking and updating systems and software, conducting periodic security checks and audits\n\n# Requirements\n\nBachelor’s degree in Engineering, Computer Science or a related field, 5+ years of experience as a Software Engineer, Software Developer or similar role, certification in Project Management Professional is desirable, strong technical expertise, analytical and debugging skills, communication skills, ability to multitask and work under pressure, good leadership skills, knowledge of latest technologies and industry trends\n\n# Benefits\n\nCompetitive salary range of ₹19.8 Lakhs to ₹21.9 Lakhs per year, opportunity to work with a leading company like Google, collaborative and dynamic work environment, professional growth and development opportunities, access to latest technologies and industry trends\n",
+      "research_data": {
+        "query": "Technical lead job description,\n    required skills, responsibilities, requirements, salary range in India",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.recrew.ai/salary-guides/technical-lead-salary-in-india",
+            "title": "Technical Lead Salary in India 2026 | Full Breakdown",
+            "content": "Salary Calculator\n\n# What is the Technical Lead AI/ML Engineer AI Research Engineer Applied AI Engineer Data Engineer Data Scientist Deep Learning Engineer Engineering Manager Frontend Engineer Full Stack Engineer NLP Engineer Platform and DevOps Engineer Product Manager Prompt Engineer Senior Backend Engineer Software Engineer Technical Lead salary in India?\n\n## Technical Lead Salary Range in India; 2026 Breakdown\n\nTechnical Leads own architecture decisions, drive code quality standards, and mentor engineers while remaining hands-on with delivery. In 2026, the Indian market ranges from ₹14 LPA for Tech Leads at IT services firms to ₹1.2 Cr at FAANG. The national median sits around ₹25 LPA, but the services-to-product gap at this level is one of the widest in all of engineering. [...] At IT services firms, Tech Lead is typically a delivery and people-management role. At product companies, it's often a senior IC role with ownership of architecture and minimal direct reports. GCCs tend to split it explicitly: Tech Lead (IC) and Engineering Manager (people).\n\nYes, but only at FAANG-tier companies and primarily through equity. Base salaries for Tech Leads rarely cross ₹55-60 LPA. Total comp of ₹1 Cr+ requires positions at Google, Microsoft, or Amazon India with significant RSU vesting, typically at 10-12+ years of experience. [...] Chart showing Technical Lead pay in India 2026. Most earn around ₹25L per year, with top earners making ₹90L or more.\n\n## Technical Lead Salary by Experience Level in India\n\nThe Tech Lead title is applied inconsistently across companies; it maps to 6-10 years in IT services, but 5-8 years at product companies. The sharpest compensation jump happens when engineers transition from senior IC roles into architecture-owning lead positions. The gap between services and product companies widens with seniority.",
+            "score": 0.88372874,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.ambitionbox.com/profile/technical-lead-salary",
+            "title": "Technical Lead salaries in India by 2.1 Lakh+ Employees (Updated 2026)",
+            "content": "Team Management 16.2k jobs available Image 265: redirect-logoMicroservices 9.9k jobs available Image 266: redirect-logo\n\nAngular 8k jobs available Image 267: redirect-logoC# 7.2k jobs available Image 268: redirect-logo\n\nTechnical Leadership 3.8k jobs available Image 269: redirect-logo\n\n1.8k Technical Lead jobs demanding these skills Image 270: arrow-logo\n\nFrequently Asked Questions (FAQS) about Technical Lead Salaries\n\nWhat is the salary of a Technical Lead in India?\n\nThe salary of a Technical Lead in India varies based on experience, location, company & Industry. On average, Technical Lead salaries ranges from ₹19.8 Lakhs to ₹21.9 Lakhs per year. Top companies and specialized roles may offer higher compensation. [...] Talk career.\n\n Stay Anonymous Download the app\n\nImage 49: Scan to download\n\n   2.1L Salaries\n   1.8k Interviews\n   1.8k Jobs\n\n# Technical Lead salaries in India (Updated 2026)\n\nImage 50: Filter iconAll Filters\n\nImage 51: industry-imgIndustryImage 52: arrow-down\n\nImage 53: location-imgLocationImage 54: arrow-down\n\nImage 55: tag-imgCompany TypeImage 56: arrow-down\n\nImage 57: department-imgDepartmentImage 58: arrow-down\n\nTypical Salary RangeImage 59: info\n\n₹19.8 L/yr-₹21.9 L/yr\n\nwith 6 - 13 years experience\n\nImage 60: confidence-img\n\nHigh ConfidenceImage 61: info\n\nImage 62: confidence-img\n\nDoes the above salary look accurate to you?\n\nYes\n\nNo\n\nNot Sure\n\nImage 63\n\nAVG. SALARY\n\nImage 64: unlock background\n\nImage 65: lock\n\nUnlock\n\nImage 66\n\nTOP 10% EARN\n\nImage 67: unlock background [...] Technical Lead Salary in Gurugram₹19.8 Lakhs to ₹21.9 Lakhs per year\nTechnical Lead Salary in Bengaluru₹19.7 Lakhs to ₹21.8 Lakhs per year\nTechnical Lead Salary in Mumbai₹19.5 Lakhs to ₹21.6 Lakhs per year\nTechnical Lead Salary in Noida₹19.4 Lakhs to ₹21.4 Lakhs per year\nTechnical Lead Salary in Pune₹19 Lakhs to ₹21 Lakhs per year\n\n Salary expectations for Technical Lead may vary based on job roles, experience, and specific employer requirements.\n\nHow does experience affect salaries of a Technical Lead in India?\n\nExperience significantly impacts a Technical Lead salary in India. Salaries increase with experience, as Technical Lead take on more complex tasks, responsibilities, and leadership roles. Technical Lead salary at different experience level are as follows:",
+            "score": 0.8646883,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.randstad.in/job-seeker/job-profiles/technical-lead",
+            "title": "Working as a technical lead: your tasks, salary, and career opportunities | Randstad india",
+            "content": "A team lead is a management position that involves providing guidance and direction to a group of individuals to achieve results. Most team leads work in the manufacturing and technology industry as project leaders. A tech lead supervises the technical team and gives directions on designing consumer software or building technical infrastructure in an organisation.\n\n### what is a technical lead's salary?\n\nOn average, a technical lead in India earns ₹1M and ₹2M per year. While some tech leads make as little as ₹700,000, others make up to ₹3M annually, depending on their education, certification level and sector.\n\n### is a technical lead a developer? [...] Would working as a technical lead suit your technological skills? Then read on to discover the competencies and qualifications you need to thrive in a technical lead role.\n\n## average salary of a technical lead\n\nThe average salary of a technical lead varies between ₹1,000,000 and ₹2,000,000 per year, depending on sector and specialisms. Entry-level roles start at around ₹700,000 annually, while experienced technical leads take home as much as ₹3,000,000 a year.\n\nA salary increase is generally tied to your experience level. Technical leads with over five years of experience earn higher salaries and receive additional benefits. [...] ### technical lead tasks\n\nWhile specific jobs vary from industry to industry, the job entails supervising technical staff, delegating work and hiring and training employees. You create a vision and guide team members to make it a reality. Technical leads regularly evaluate their team's progress and make changes to streamline processes. For instance, you develop risk mitigation processes and conduct security audits to identify application weaknesses.\n\nYou are also responsible for checking and updating applications within an organisation and supervising system modifications. You create reports and presentations concerning new technology that would benefit the company.",
+            "score": 0.81097376,
+            "raw_content": null
+          },
+          {
+            "url": "https://resources.jobsoid.com/job-descriptions/it-and-development/technical-lead",
+            "title": "Technical Lead Job Description - Jobsoid",
+            "content": "Apply right away if you have the qualities to be an effective tech lead!\n\n### Responsibilities\n\nOverseeing daily technical operations\n\nAssisting in training new employees and reviewing the high performing team\n\nCoordinating with the software development team in addressing technical debt\n\nAnalyzing project briefs, requirements and deliverables\n\nPreparing and presenting progress reports\n\nDeveloping and assigning work schedules/tasks\n\nLiaising with the engineering team for project completion\n\nReviewing ongoing operations and rectifying any issues\n\nCoordinating with the Engineering Manager and the Software Engineer\n\nScheduling training sessions for new employees and the technical staff\n\nNotifying any technical problems to the engineer responsible [...] Communicating with the clients to ascertain their needs\n\nChecking and updating systems and software on a regular basis\n\nConducting periodic security checks/audits\n\nUsing good quality code to avoid monetary damage\n\nUnderstanding project requirements and developing detailed structure\n\nImplementing best practices and coding standards\n\n### Requirements\n\nBachelor’s degree in Engineering, Computer Science or any related field\n\n5+ years of experience as a Software Engineer, Software Developer or similar role\n\nA certification in Project Management Professional is desirable\n\nExcellent technical expertise\n\nStrong analytical and debugging skills\n\nStrong communication skills\n\nAbility to multitask and work under pressure\n\nGood leadership skills\n\nKnowledge of latest technologies and industry trends [...] Jobsoid Logo\n\n# Technical Lead Job Description Template\n\nTechnical Lead Job Description - Image\n\n### Job Overview\n\nWe are looking for an efficient Technical Lead to be a part of our IT firm. As a good tech lead, will be responsible for smooth functioning of all technical operations. Besides, you will be identifying the project requirements and developing design structure. You will be coordinating with the Project Manager in reviewing timelines and deliverables.\n\nThe tech lead role also requires you to analyze ongoing projects and write progress reports on the same. Furthermore, you will be responsible for leading the team members and overseeing their performance. You will be conducting security audits and system modifications along with the development team.",
+            "score": 0.7283819,
+            "raw_content": null
+          },
+          {
+            "url": "https://business.linkedin.com/en-in/talent-solutions/resources/talent-acquisition/job-descriptions/technical-lead",
+            "title": "Technical Lead Job Description Template | LinkedIn Talent Solutions",
+            "content": "Technical leads work in the software development industry, overseeing technical aspects of projects and leading teams to successful outcomes. They are responsible for the technical direction of projects, mentoring team members and ensuring product quality and timely delivery.  \n   \n The primary objective of a technical lead is to lead the software development team in creating and maintaining software applications and systems. They must ensure that the software developed meets the highest quality standards and is delivered on time. They also make sure that the team is working efficiently and that all tasks are completed on time. [...] ## Job Description: Template\n\nWe are looking for a diligent technical lead to join us at [Company X].  \n   \n As a technical lead, you will play a pivotal role in guiding the technical direction of projects and ensuring the successful delivery of high-quality software solutions. The ideal candidate is an innovative professional with a passion for leading tech teams and driving technical excellence. They also have a demonstrable track record in software development, system design and team leadership.  \n   \n If you have strong technical skills and leadership abilities, we invite you to apply for this role. We offer competitive compensation, a collaborative work environment and opportunities for professional growth.\n\n## Objectives of this role\n\n## Your tasks [...] Technical leads also analyse client requirements and collaborate with cross-functional teams. They are responsible for ensuring the successful execution of software projects, meeting client expectations and driving innovation in software development.  \n   \n Note that a technical lead is only responsible for leading a software development team and ensuring the quality of the software developed. In contrast, a software developer is responsible for coding and developing those software applications.",
+            "score": 0.63316137,
+            "raw_content": null
+          }
+        ],
+        "response_time": 3.2,
+        "request_id": "b66fba3a-addc-4eb1-8555-3ce76ca3ede4"
+      },
+      "research_summary": "SKILLS:\nExcellent technical expertise, Strong analytical and debugging skills, Strong communication skills, Ability to multitask and work under pressure, Good leadership skills, Knowledge of latest technologies and industry trends\n\nSALARY:\n₹19.8 Lakhs to ₹21.9 Lakhs per year, with average salary ranging from ₹1,000,000 to ₹2,000,000 per year\n\nRESPONSIBILITIES:\nOverseeing daily technical operations, assisting in training new employees, coordinating with the software development team, analyzing project briefs and requirements, preparing and presenting progress reports, developing and assigning work schedules, liaising with the engineering team, reviewing ongoing operations, and rectifying issues, communicating with clients to ascertain their needs, checking and updating systems and software, conducting periodic security checks and audits\n\nREQUIREMENTS:\nBachelor’s degree in Engineering, Computer Science or a related field, 5+ years of experience as a Software Engineer, Software Developer or similar role, certification in Project Management Professional is desirable, strong technical expertise, analytical and debugging skills, communication skills, ability to multitask and work under pressure, good leadership skills, knowledge of latest technologies and industry trends",
+      "suggested_skills": [
+        "Excellent technical expertise",
+        "Strong analytical and debugging skills",
+        "Strong communication skills",
+        "Ability to multitask and work under pressure",
+        "Good leadership skills",
+        "Knowledge of latest technologies and industry trends"
+      ],
+      "suggested_salary": "₹19.8 Lakhs to ₹21.9 Lakhs per year, with average salary ranging from ₹1,000,000 to ₹2,000,000 per year",
+      "jd_summary": "We are seeking an experienced Technical Lead to join our team at Google in Hyderabad. As a Technical Lead, you will oversee daily technical operations, assist in training new employees, and coordinate with the software development team. You will analyze project briefs and requirements, prepare and present progress reports, and develop and assign work schedules. The ideal candidate will have excellent technical expertise, strong analytical and debugging skills, and good leadership skills. The salary range for this position is ₹19.8 Lakhs to ₹21.9 Lakhs per year, with average salary ranging from ₹1,000,000 to ₹2,000,000 per year.",
+      "jd_responsibilities": "Overseeing daily technical operations, assisting in training new employees, coordinating with the software development team, analyzing project briefs and requirements, preparing and presenting progress reports, developing and assigning work schedules, liaising with the engineering team, reviewing ongoing operations, and rectifying issues, communicating with clients to ascertain their needs, checking and updating systems and software, conducting periodic security checks and audits",
+      "jd_requirements": "Bachelor’s degree in Engineering, Computer Science or a related field, 5+ years of experience as a Software Engineer, Software Developer or similar role, certification in Project Management Professional is desirable, strong technical expertise, analytical and debugging skills, communication skills, ability to multitask and work under pressure, good leadership skills, knowledge of latest technologies and industry trends",
+      "jd_benefits": "Competitive salary range of ₹19.8 Lakhs to ₹21.9 Lakhs per year, opportunity to work with a leading company like Google, collaborative and dynamic work environment, professional growth and development opportunities, access to latest technologies and industry trends",
+      "jd_generated": true,
+      "job_saved": true,
+      "job_id": "218ad5c5-e326-4bde-8e63-24bf798de6fa",
+      "questions_generated": true
+    },
+    "created_at": "2026-06-30T15:26:07.754124",
+    "updated_at": "2026-06-30T15:43:16.999173"
+  },
+  "66f86ac2-fd98-496f-aef8-c688df3a7634": {
+    "chat_id": "66f86ac2-fd98-496f-aef8-c688df3a7634",
+    "title": "New Job",
+    "messages": [],
+    "draft": {
+      "title": "",
+      "company_name": "",
+      "location": "",
+      "salary_range": "",
+      "experience_years": "",
+      "employment_type": "",
+      "required_skills": [],
+      "generated_jd": "",
+      "research_data": {},
+      "research_summary": "",
+      "suggested_skills": [],
+      "suggested_salary": "",
+      "jd_summary": "",
+      "jd_responsibilities": "",
+      "jd_requirements": "",
+      "jd_benefits": "",
+      "jd_generated": false,
+      "job_saved": false,
+      "job_id": null
+    },
+    "created_at": "2026-06-30T15:44:48.538867",
+    "updated_at": "2026-06-30T15:44:48.538867"
+  },
+  "0c6e18dd-23ef-4e8b-8e4f-9efd1ceb8a20": {
+    "chat_id": "0c6e18dd-23ef-4e8b-8e4f-9efd1ceb8a20",
+    "title": "New Job",
+    "messages": [],
+    "draft": {
+      "title": "",
+      "company_name": "",
+      "location": "",
+      "salary_range": "",
+      "experience_years": "",
+      "employment_type": "",
+      "required_skills": [],
+      "generated_jd": "",
+      "research_data": {},
+      "research_summary": "",
+      "suggested_skills": [],
+      "suggested_salary": "",
+      "jd_summary": "",
+      "jd_responsibilities": "",
+      "jd_requirements": "",
+      "jd_benefits": "",
+      "jd_generated": false,
+      "job_saved": false,
+      "job_id": null
+    },
+    "created_at": "2026-06-30T15:45:04.353835",
+    "updated_at": "2026-06-30T15:45:04.353835"
+  },
+  "1dc1deb6-f214-4055-8c00-767ddcb7f0fc": {
+    "chat_id": "1dc1deb6-f214-4055-8c00-767ddcb7f0fc",
+    "title": "New Job",
+    "messages": [],
+    "draft": {
+      "title": "",
+      "company_name": "",
+      "location": "",
+      "salary_range": "",
+      "experience_years": "",
+      "employment_type": "",
+      "required_skills": [],
+      "generated_jd": "",
+      "research_data": {},
+      "research_summary": "",
+      "suggested_skills": [],
+      "suggested_salary": "",
+      "jd_summary": "",
+      "jd_responsibilities": "",
+      "jd_requirements": "",
+      "jd_benefits": "",
+      "jd_generated": false,
+      "job_saved": false,
+      "job_id": null
+    },
+    "created_at": "2026-06-30T15:50:06.506412",
+    "updated_at": "2026-06-30T15:50:06.506412"
+  }
+}
