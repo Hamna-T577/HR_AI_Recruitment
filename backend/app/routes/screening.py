@@ -157,7 +157,7 @@ def assistant(body: AssistantRequest):
     updated_questions = apply_operations(
         body.job_id,
         operations
-    )
+    )  
 
  
     return {
