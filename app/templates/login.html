@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Login</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/auth.css">
+
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-header">
+
+        <div class="logo">
+            AI
+        </div>
+
+        <h1>Welcome Back</h1>
+
+        <p>
+            Sign in to AI Recruitment Assistant
+        </p>
+
+    </div>
+
+    <form
+        action="/login"
+        method="post"
+        class="auth-form"
+    >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            required
+        >
+
+        <input
+            type="password"
+            name="password"
+            placeholder="Password"
+            required
+        >
+
+        <button
+            class="auth-btn"
+            type="submit"
+        >
+            Login
+        </button>
+
+    </form>
+
+    <div class="auth-footer">
+
+        Don't have an account?
+
+        <a href="/register">
+            Register
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

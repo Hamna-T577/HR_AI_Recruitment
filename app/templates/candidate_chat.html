@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Recruitment Assistant</title>
+    <link rel="stylesheet" href="/static/css/style.css?v=2">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>🤖 AI Recruiter</h2>
+        <button class="new-chat">+ New Chat</button>
+
+        <div class="sidebar-menu">
+            <div class="menu-item active">💬 Chat</div>
+            <div class="menu-item">📄 My Applications</div>
+            <div class="menu-item">👤 Profile</div>
+            <div class="menu-item">⚙ Settings</div>
+        </div>
+
+        <button class="logout-btn">🚪 Logout</button>
+    </div>
+
+    <div class="main">
+        <div class="welcome">
+            <h1 id="welcomeTitle">AI Recruitment Assistant</h1>
+            <p>Ask me anything about this role, then apply whenever you're ready.</p>
+        </div>
+
+        <div id="messages"></div>
+
+        <div id="uploadSection" class="upload-card" style="display:none;">
+            <h3>📄 Resume Required</h3>
+            <p>Please upload your resume to continue your application.</p>
+            <div class="upload-row">
+                <label for="fileInput" class="upload-box">📎 Choose Resume</label>
+                <input type="file" id="fileInput" hidden>
+                <span id="fileName"></span>
+                <button type="button" id="uploadBtn">Upload</button>
+            </div>
+        </div>
+
+        <div id="suggestions" class="suggestions-bar"></div>
+
+        <form id="chatForm" class="bottom">
+            <input id="message" type="text" placeholder="Ask about salary, skills, benefits..." autocomplete="off">
+            <button id="sendBtn" type="submit">➜</button>
+        </form>
+    </div>
+
+    <script src="/static/js/chat.js?v=202"></script>
+</body>
+</html>
