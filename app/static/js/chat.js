@@ -189,6 +189,10 @@ window.addEventListener("DOMContentLoaded", async () => {
     try {
         const response = await fetch("/chat/greeting");
         const data = await response.json();
+        if (data.redirect) {
+    window.location.href = data.redirect;
+    return;
+}
 
         if (data.session_id) currentSessionId = data.session_id;
 
@@ -222,17 +226,17 @@ chatForm.addEventListener("submit", (e) => {
     sendChatMessage();
 });
 
+// Logout
+const logoutBtn = document.querySelector(".logout-btn");
 
-// Select the logout button
-const logoutBtn = document.querySelector('.logout-btn');
-
-// Add a click event to trigger the redirect
 if (logoutBtn) {
-    logoutBtn.addEventListener('click', () => {
-        // If you need to clear a session on the backend first, you can do a fetch call here:
-        // await fetch('/logout', { method: 'POST' });
+    logoutBtn.addEventListener("click", async () => {
 
-        // Redirect to your login page
-        window.location.href = '/login'; // Update this to match your actual login route (e.g., 'login.html')
+        // Call the backend logout route
+        await fetch("/logout");
+
+        // Then go to login page
+        window.location.href = "/login";
+
     });
 }

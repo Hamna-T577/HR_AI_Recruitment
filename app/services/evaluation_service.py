@@ -51,19 +51,52 @@ SCREENING QUESTIONS AND ANSWERS
 ==========================
 
 {qa_text}
-
 ==========================
 INSTRUCTIONS
 ==========================
 
-1. Compare the candidate's answers with the job requirements.
-2. Consider: Technical skills, Required experience, Confidence, Completeness, Communication.
-3. Give a score from 0 to 100.
-4. Explain briefly why you gave that score.
-5. Return ONLY valid JSON.
+Evaluate each answer strictly.
+
+Scoring Guidelines:
+
+90-100:
+Excellent. Complete, technically correct, demonstrates strong experience.
+
+70-89:
+Good. Mostly correct, minor gaps.
+
+40-69:
+Partial understanding. Missing important details.
+
+10-39:
+Poor answers. Mostly incorrect, vague, or unrelated.
+
+0-9:
+Completely meaningless answers such as:
+"abc"
+"xyz"
+"11"
+"w"
+"..."
+"asdf"
+single words
+random keyboard typing
+empty answers
+"I don't know"
+"No idea"
+
+If most answers are meaningless, the final score MUST be between 0 and 5.
+
+Do NOT give average scores to nonsense answers.
+
+Return ONLY valid JSON.
 
 Example:
-{{"score":82,"reason":"Candidate has strong Python knowledge but lacks Docker experience."}}
+
+{{
+    "score": 3,
+    "reason": "Most answers were meaningless and did not demonstrate any relevant technical knowledge."
+}}
 """
 
         response = self.client.chat.completions.create(
@@ -80,7 +113,7 @@ Example:
 
         try:
             result = json.loads(result)
-            THRESHOLD = 20
+            THRESHOLD = 70
             result["passed"] = result["score"] >= THRESHOLD
             return result
         except Exception:

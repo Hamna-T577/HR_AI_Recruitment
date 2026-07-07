@@ -64,9 +64,22 @@ async def register_page(request: Request):
     )
 
 
+
+
+
 # Chat Page
+
+
+
+
+from fastapi.responses import RedirectResponse
+from app.services import candidate_service
+
 @app.get("/chat")
 async def chat_page(request: Request):
+
+    if "user_email" not in request.session:
+        return RedirectResponse("/login", status_code=303)
 
     return templates.TemplateResponse(
         request=request,

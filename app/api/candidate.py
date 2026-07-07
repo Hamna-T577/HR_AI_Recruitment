@@ -30,21 +30,14 @@ def _is_apply_intent(message: str) -> bool:
 # Apply Link Entry Point
 # ============================================================
 from fastapi.responses import RedirectResponse
-
 @router.get("/apply/{job_token}")
-async def apply(job_token: str, request: Request):
+def open_job(job_token: str, request: Request):
 
-    # Save which job the candidate wants
+    # Save the job token
+    request.session.pop("user_email", None)
+    request.session.pop("chat_session_id", None)           # Remove previous login
     request.session["job_token"] = job_token
 
-    # Clear previous chat session
-    request.session.pop("chat_session_id", None)
-
-    # Already logged in?
-    if request.session.get("user_email"):
-        return RedirectResponse("/chat", status_code=303)
-
-    # Otherwise login first
     return RedirectResponse("/login", status_code=303)
 
 # ============================================================
@@ -53,6 +46,11 @@ async def apply(job_token: str, request: Request):
 @router.get("/chat/greeting")
 
 def get_greeting(request: Request):
+    if "user_email" not in request.session:
+
+        return {
+            "message": ""
+        }
 
     token = request.session.get("job_token")
     email = request.session.get("user_email")
@@ -69,6 +67,14 @@ def get_greeting(request: Request):
         return {"message": "", "history": [], "session_id": None, "show_upload": False}
     print("JOB FROM TOKEN :", job["title"])
     session = get_or_create_session(job["id"], email)
+
+    if session.phase == "APPLICATION_COMPLETE":
+        request.session.pop("job_token", None)
+        request.session.pop("chat_session_id", None)
+
+        return {
+            "redirect": "/"
+        }
     print("SESSION HISTORY")
     print(session.ctx["history"])   
     request.session["chat_session_id"] = session.session_id
