@@ -85,20 +85,17 @@ def get_or_create_session(job_id: str, user_email: str):
         .execute()
     )
 
-    print("RESULT")
-    print(result.data)
+    
 
     if result.data:
 
         row = result.data[0]
 
-        print("SELECTED ROW")
-        print(row)
+        
 
         ctx = _parse_context(row["context_snapshot"])
 
-        print("CONTEXT")
-        print(ctx)
+        
 
         return SessionState(row["id"], row, ctx)
 

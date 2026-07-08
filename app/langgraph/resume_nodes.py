@@ -34,8 +34,7 @@ def parse_resume_node(state):
 def extract_candidate_node(state):
     candidate = llm.extract_candidate_data(state["resume_text"])
 
-    print("TYPE:", type(candidate))
-    print("VALUE:", candidate)
+    print("[INFO] Resume parsed successfully")
 
     state["candidate"] = candidate
     return state

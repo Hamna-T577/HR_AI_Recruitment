@@ -1,5 +1,5 @@
 import re
-
+from app.services.ats_service import ATSService
 from fastapi import APIRouter, UploadFile, File, Request
 from fastapi.responses import RedirectResponse
 from pydantic import BaseModel
@@ -13,7 +13,7 @@ from app.langgraph.graph import graph
 router = APIRouter()
 candidate_service = CandidateService()
 evaluation_service = EvaluationService()
-
+ats_service = ATSService()
 APPLY_PHRASES = {
     "apply", "i am interested", "i'm interested", "im interested", "interested",
     "interest", "yes", "yes please", "sure", "continue", "ready", "start",
@@ -61,8 +61,7 @@ def get_greeting(request: Request):
     job = candidate_service.get_job_by_token(token)
    
 
-    print("FULL JOB OBJECT")
-    print(job)
+    print(f"[INFO] Job Loaded: {job['title']}")
     if not job:
         return {"message": "", "history": [], "session_id": None, "show_upload": False}
     print("JOB FROM TOKEN :", job["title"])
@@ -75,8 +74,7 @@ def get_greeting(request: Request):
         return {
             "redirect": "/"
         }
-    print("SESSION HISTORY")
-    print(session.ctx["history"])   
+    print("[INFO] Existing session loaded")   
     request.session["chat_session_id"] = session.session_id
     print("SESSION JOB ID :", session.job_id)
     greeting = ""
@@ -90,12 +88,11 @@ def get_greeting(request: Request):
             f"Whenever you're ready, just say **\"Apply\"** to begin."
         )
         print("GREETING ABOUT TO SAVE")
-        print(greeting)
+        
         session.add_message("bot", greeting)
         session.save()
         print("=" * 50)
-        print("GREETING:", greeting)
-        print("HISTORY:", session.ctx.get("history"))
+        print("[INFO] Greeting sent")
         print("=" * 50)
     return {
         "message": greeting,
@@ -418,6 +415,41 @@ def _save_final_application(session: SessionState):
             resume_data,
             resume_data.get("raw_text", "")
         )
+
+
+        # -----------------------------------
+# Calculate ATS Score
+# -----------------------------------
+
+    job = candidate_service.get_job_details(session.job_id)
+
+    evaluation_score = session.ctx.get("evaluation_score", 0)
+
+    resume_data.update({
+    "total_experience_years": merged["total_experience_years"],
+    "current_company": merged["current_company"],
+    "notice_period_days": merged["notice_period_days"],
+    "expected_salary": merged["expected_salary"],
+    })
+
+    ats = ats_service.calculate_ats_score(
+        candidate=resume_data,
+        job=job,
+        evaluation_score=evaluation_score
+    )
+
+    candidate_service.save_candidate_score(
+        candidate_id,
+        ats
+    )
+    print("=" * 50)
+    print("Updating ATS Score")
+    # print("Candidate ID:", candidate["id"])
+    print("ATS Score:", ats["total_score"])
+    candidate_service.update_candidate_ats_score(
+        candidate_id,
+        ats["total_score"]
+    )
 
     session.phase = "APPLICATION_COMPLETE"
     session.save()

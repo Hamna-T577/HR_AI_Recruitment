@@ -91,6 +91,7 @@ class CandidateService:
             requirements,
             required_skills,
             experience_years,
+            education_requirement,
             location,
             salary_range,
             employment_type,
@@ -188,6 +189,57 @@ class CandidateService:
 
         return None
 
+
+
+
+    # -----------------------------------
+# Save ATS Score Breakdown
+# -----------------------------------
+    def save_candidate_score(self, candidate_id, ats):
+
+        return (
+            supabase
+            .table("candidate_scores")
+            .insert(
+                {
+                    "candidate_id": candidate_id,
+                    "skills_score": ats["skills_score"],
+                    "experience_score": ats["experience_score"],
+                    "education_score": ats["education_score"],
+                    "screening_score": ats["screening_score"],
+                    "total_score": ats["total_score"],
+                    "score_breakdown": ats["breakdown"]
+                }
+            )
+            .execute()
+        )
+
+
+# -----------------------------------
+# Update ATS Score in candidates table
+# -----------------------------------
+    def update_candidate_ats_score(self, candidate_id, score):
+
+        print("=" * 50)
+        print("Updating ATS Score")
+        print("Candidate ID:", candidate_id)
+        print("Score:", score)
+
+        response = (
+            supabase
+            .table("candidates")
+            .update(
+                {
+                    "ats_score": score
+                }
+            )
+            .eq("id", candidate_id)
+            .execute()
+        )
+
+
+
+        return response
     # -----------------------------------
     # Check Duplicate Application (NEW)
     # -----------------------------------
