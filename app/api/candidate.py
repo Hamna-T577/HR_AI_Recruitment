@@ -9,6 +9,7 @@ from app.services.evaluation_service import EvaluationService
 from app.services.chat_state import get_or_create_session, load_session, SessionState
 from app.langgraph.resume_graph import resume_graph
 from app.langgraph.graph import graph
+from app.services.notification_service import notification_service
 
 router = APIRouter()
 candidate_service = CandidateService()
@@ -450,6 +451,18 @@ def _save_final_application(session: SessionState):
         candidate_id,
         ats["total_score"]
     )
+    notification_service.notify_hr(
+    saved_candidate["name"],
+    ats["total_score"]
+    )
+
+    notification_service.notify_candidate(
+        saved_candidate["email"],
+        saved_candidate["name"],
+        "Under Review"
+    )
+
+
 
     session.phase = "APPLICATION_COMPLETE"
     session.save()
