@@ -1,0 +1,257 @@
+# 01 — Project Overview
+
+## Purpose
+
+The Candidate Module is the candidate-facing component of the AI Recruitment Platform. It enables job applicants to interact with an AI Recruitment Assistant, understand the selected job, upload their resume, automatically extract resume information using AI, calculate an ATS score, complete any missing application details through conversation, submit the application, and receive email notifications regarding the application status.
+
+The entire application process is conversational, reducing manual form filling while providing a smooth and intelligent recruitment experience.
+
+---
+
+# Problem Statement
+
+Traditional recruitment systems require candidates to manually complete lengthy application forms, repeatedly entering information that already exists in their resume.
+
+This module solves that problem by allowing candidates to:
+
+- Chat with an AI assistant about the selected job.
+- Upload their resume only once.
+- Automatically extract personal and professional details using AI.
+- Ask follow-up questions regarding the job description.
+- Automatically calculate ATS compatibility.
+- Submit applications with minimal manual input.
+- Receive instant email notifications regarding their application.
+
+The objective is to make the application process faster, simpler, and more intelligent.
+
+---
+
+# Why AI Is Used
+
+Artificial Intelligence plays a central role throughout the candidate journey.
+
+### 1. Resume Parsing
+
+The uploaded resume is converted into plain text and processed by an LLM hosted on Groq.
+
+The model extracts structured candidate information including:
+
+- Name
+- Email
+- Phone
+- Skills
+- Education
+- Experience
+- Projects
+- Certifications
+
+instead of relying on rule-based parsing.
+
+---
+
+### 2. Resume Information Extraction
+
+Rather than storing unstructured resume text, the AI converts resume contents into structured JSON.
+
+This allows:
+
+- ATS scoring
+- Candidate profile creation
+- Missing field detection
+- Better recruiter search
+
+---
+
+### 3. Job Question Answering
+
+Candidates can ask questions like:
+
+- What is the salary?
+- What are the responsibilities?
+- Is remote work allowed?
+- What skills are required?
+
+Instead of searching through the entire job description, an LLM answers using only the selected job's information.
+
+This prevents unrelated recommendations and keeps the conversation focused.
+
+---
+
+### 4. ATS Score Calculation
+
+After parsing the resume, the system compares the candidate profile against the selected job.
+
+The ATS score is calculated using factors such as:
+
+- Required skills
+- Experience
+- Education
+- Evaluation score
+- Resume completeness
+
+This helps recruiters quickly evaluate applicants.
+
+---
+
+### 5. Missing Information Collection
+
+If required information is missing from the resume, the AI identifies the missing fields and asks only for those details during the conversation.
+
+Example:
+
+Resume missing notice period.
+
+Assistant asks:
+
+"Please enter your notice period."
+
+instead of asking the candidate to complete another application form.
+
+---
+
+# Business Goal
+
+Reduce the effort required for candidates to complete job applications while improving the quality of candidate data available to recruiters.
+
+The module automates resume processing, ATS scoring, candidate profile generation, and communication, allowing recruiters to focus on qualified applicants instead of manual data entry.
+
+---
+
+# Target Users
+
+The module is designed for job applicants applying to a specific job opening through the recruitment platform.
+
+Candidates can:
+
+- Read job information
+- Ask questions
+- Upload resumes
+- Complete missing information
+- Submit applications
+- Receive email notifications
+
+---
+
+# Project Objectives
+
+The Candidate Module currently implements the following objectives:
+
+1. AI-powered candidate chatbot.
+2. Resume upload through chat.
+3. Automatic PDF resume parsing.
+4. LLM-based resume information extraction.
+5. Candidate profile generation.
+6. Missing field identification.
+7. Conversational completion of missing details.
+8. ATS score calculation.
+9. Candidate application submission.
+10. Email notification to HR.
+11. Email notification to candidate.
+12. Resume storage.
+13. Candidate profile storage in Supabase.
+
+---
+
+# Current Scope
+
+The current implementation supports:
+
+- One selected job per candidate session.
+- Resume upload in PDF format.
+- AI resume parsing using Groq.
+- Candidate profile storage.
+- ATS score calculation.
+- Candidate score storage.
+- Resume path storage.
+- Candidate-HR email notifications.
+- Job-specific chatbot.
+- Session-based application workflow.
+
+---
+
+# Future Scope
+
+The module can be extended to support:
+
+- Multiple resume versions.
+- Resume re-upload after submission.
+- AI interview scheduling.
+- Resume improvement suggestions.
+- Candidate dashboard.
+- Interview status tracking.
+- Offer letter notifications.
+- SendGrid-based email delivery.
+- Background email queue.
+- Resume ranking among applicants.
+- Multi-language chatbot.
+- Resume OCR for scanned documents.
+
+---
+
+# Technology Stack
+
+| Layer | Technology |
+|--------|------------|
+| Backend Framework | FastAPI |
+| AI Workflow | LangGraph |
+| LLM | Groq (llama-3.3-70b-versatile) |
+| Resume Parsing | PDF Parser + Groq |
+| Database | Supabase PostgreSQL |
+| Storage | Local Resume Storage |
+| ATS Engine | Custom Python Service |
+| Email Service | Gmail SMTP (Current) |
+| Future Email Service | SendGrid |
+| Frontend | HTML, CSS, JavaScript |
+| Session Management | FastAPI SessionMiddleware |
+
+---
+
+# High-Level Workflow
+
+```
+Candidate opens Apply Link
+            │
+            ▼
+AI Recruitment Chatbot Starts
+            │
+            ▼
+Candidate asks job-related questions
+            │
+            ▼
+Candidate uploads resume
+            │
+            ▼
+Resume stored locally
+            │
+            ▼
+Resume text extracted
+            │
+            ▼
+Groq LLM extracts structured candidate information
+            │
+            ▼
+Candidate profile saved
+            │
+            ▼
+Missing fields detected
+            │
+            ▼
+Candidate provides missing information
+            │
+            ▼
+ATS Score calculated
+            │
+            ▼
+Application saved in Supabase
+            │
+            ▼
+Candidate Profile stored
+            │
+            ▼
+HR Notification Email Sent
+            │
+            ▼
+Candidate Confirmation Email Sent
+```
+
+See **03_Project_Workflow.md** for the detailed execution flow of every stage.

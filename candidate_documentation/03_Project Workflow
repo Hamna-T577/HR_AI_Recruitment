@@ -1,0 +1,470 @@
+# 03 — Project Workflow
+
+## Overview
+
+The Candidate Module manages the complete candidate-side recruitment workflow. It allows a candidate to open a job application through a unique application link, chat with an AI Recruitment Assistant, upload a resume, automatically extract resume information, calculate an ATS score, save candidate details into the database, and notify both the HR team and the candidate through email.
+
+Unlike a traditional application form where candidates manually fill every field, this module combines AI-powered resume parsing, conversational data collection, ATS evaluation, and automatic notification into a single workflow.
+
+---
+
+# Complete Workflow
+
+```
+Candidate opens Apply Link
+        │
+        ▼
+Candidate Login / Registration
+        │
+        ▼
+Candidate Dashboard
+        │
+        ▼
+Candidate opens AI Chat
+        │
+        ▼
+AI answers questions about the selected job
+        │
+        ▼
+AI requests Resume Upload
+        │
+        ▼
+Resume stored locally
+        │
+        ▼
+Resume text extracted
+        │
+        ▼
+Groq LLM extracts candidate information
+        │
+        ▼
+Missing information identified
+        │
+        ▼
+AI asks candidate only for missing fields
+        │
+        ▼
+Candidate provides remaining information
+        │
+        ▼
+Candidate data merged
+        │
+        ▼
+Candidate record saved
+        │
+        ▼
+Candidate Profile saved
+        │
+        ▼
+ATS Score calculated
+        │
+        ▼
+ATS Score stored
+        │
+        ▼
+HR Notification Email
+        │
+        ▼
+Candidate Confirmation Email
+        │
+        ▼
+Application Completed
+```
+
+---
+
+# Step 1 — Candidate Opens Application
+
+The HR Module publishes every job with a unique application link.
+
+Example:
+
+```
+http://localhost:8000/apply/<job_id>
+```
+
+When the candidate opens the link:
+
+- Job information is loaded
+- Chat session starts
+- Candidate session is created
+- Candidate can ask questions before applying
+
+The candidate never needs to search for jobs because one application link always belongs to one specific job.
+
+---
+
+# Step 2 — Login / Registration
+
+Before starting the application process the candidate must authenticate.
+
+Available pages:
+
+```
+/login
+/register
+```
+
+Authentication stores the candidate session.
+
+After successful login the candidate is redirected to
+
+```
+/chat
+```
+
+---
+
+# Step 3 — AI Recruitment Chat
+
+The chat interface is the primary interaction point.
+
+The candidate can ask questions such as
+
+```
+What is the salary?
+
+Where is the job located?
+
+Is remote work available?
+
+What skills are required?
+
+How much experience is needed?
+```
+
+Instead of hardcoded answers, the AI generates responses using only the selected job description.
+
+The chatbot never recommends another job because the candidate is already inside a specific application.
+
+---
+
+# Step 4 — Resume Upload
+
+Once the candidate decides to apply, the AI requests a resume upload.
+
+Supported file types
+
+```
+PDF
+DOCX
+```
+
+The uploaded resume is stored locally inside
+
+```
+app/uploads/
+```
+
+instead of cloud storage.
+
+Every uploaded file is associated with the current chat session.
+
+---
+
+# Step 5 — Resume Parsing
+
+The uploaded resume is processed automatically.
+
+ParserService extracts the complete resume text.
+
+Extracted text includes
+
+- Personal Information
+- Skills
+- Education
+- Experience
+- Certifications
+- Projects
+
+The extracted text is stored temporarily for AI processing.
+
+---
+
+# Step 6 — AI Candidate Extraction
+
+The extracted resume text is sent to Groq LLM.
+
+Model Used
+
+```
+llama-3.3-70b-versatile
+```
+
+The AI converts unstructured resume text into structured JSON.
+
+Example output
+
+```json
+{
+    "name": "John Doe",
+    "email": "john@gmail.com",
+    "phone": "9999999999",
+    "skills": [
+        "Python",
+        "FastAPI",
+        "SQL"
+    ],
+    "education": [...],
+    "experience": [...],
+    "projects": [...]
+}
+```
+
+This removes the need for manual resume reading.
+
+---
+
+# Step 7 — Missing Information Detection
+
+Not every resume contains complete information.
+
+CandidateService checks whether important fields exist.
+
+Examples
+
+```
+Expected Salary
+
+Notice Period
+
+Current Company
+
+Experience
+
+Location
+```
+
+If something is missing, the AI asks only for those missing fields.
+
+Example
+
+```
+Please enter your expected salary.
+```
+
+instead of asking the candidate to complete the entire application form.
+
+---
+
+# Step 8 — Candidate Completes Missing Details
+
+The candidate provides the requested information through the chat interface.
+
+Every response updates the candidate state.
+
+Example
+
+```
+Expected Salary
+
+↓
+
+45000
+```
+
+The conversation continues until every required field is available.
+
+---
+
+# Step 9 — Save Candidate
+
+After collecting all required information,
+
+CandidateService saves
+
+```
+Candidate
+
+↓
+
+Candidates Table
+```
+
+Information stored includes
+
+- Name
+- Email
+- Phone
+- Location
+- Experience
+- Current Company
+- Expected Salary
+- Notice Period
+- Job ID
+- Chat Session ID
+
+This creates the main candidate record.
+
+---
+
+# Step 10 — Save Candidate Profile
+
+Additional resume information is stored separately.
+
+Candidate Profile contains
+
+```
+Skills
+
+Education
+
+Experience
+
+Projects
+
+Certifications
+
+Raw Resume Text
+
+Parse Status
+```
+
+This allows detailed resume analysis without duplicating candidate information.
+
+---
+
+# Step 11 — ATS Score Calculation
+
+After the profile is saved,
+
+ATS Service compares
+
+```
+Candidate Resume
+
+↓
+
+Selected Job Description
+```
+
+The ATS engine evaluates
+
+- Skills Match
+- Experience Match
+- Education Match
+- Required Technologies
+- AI Evaluation Score
+
+The final ATS score is calculated.
+
+Example
+
+```
+82.5 / 100
+```
+
+The score is saved in the Candidates table.
+
+---
+
+# Step 12 — HR Notification
+
+After successful application,
+
+NotificationService sends an email to HR.
+
+The email contains
+
+- Candidate Name
+- ATS Score
+- Current Status
+
+This informs HR immediately when a new candidate applies.
+
+---
+
+# Step 13 — Candidate Notification
+
+A second email is automatically sent to the candidate.
+
+The email confirms
+
+```
+Application Received
+
+Status
+
+Under Review
+```
+
+The candidate receives confirmation without requiring HR intervention.
+
+---
+
+# Step 14 — Application Complete
+
+After all operations succeed
+
+- Candidate saved
+- Candidate Profile saved
+- ATS calculated
+- Notifications sent
+
+the session status becomes
+
+```
+APPLICATION_COMPLETE
+```
+
+The candidate can continue chatting, but the application process is finished.
+
+---
+
+# Error Handling
+
+The workflow includes multiple validation stages.
+
+Examples include
+
+### Resume Upload
+
+- Missing file
+- Unsupported format
+
+### Resume Parsing
+
+- Corrupted PDF
+- Empty document
+
+### AI Extraction
+
+- Invalid LLM response
+- Missing required JSON fields
+
+### Database
+
+- Candidate save failure
+- Duplicate candidate
+- Foreign key validation
+
+### Notifications
+
+- SMTP authentication failure
+- Invalid email address
+- Email delivery failure
+
+Errors are logged in the backend and do not terminate the entire workflow whenever recovery is possible.
+
+---
+
+# Workflow Summary
+
+| Stage | Service Responsible |
+|---------|--------------------|
+| Candidate Authentication | Auth API |
+| Job Chat | LangGraph |
+| Resume Upload | Resume Service |
+| Resume Parsing | Parser Service |
+| Candidate Extraction | Groq LLM |
+| Missing Field Detection | Candidate Service |
+| Candidate Save | Candidate Service |
+| Candidate Profile Save | Candidate Service |
+| ATS Calculation | ATS Service |
+| HR Notification | Notification Service |
+| Candidate Notification | Notification Service |
+| Session Completion | Candidate Session Manager |
+
+---
+
+This workflow represents the complete end-to-end candidate journey from opening a job application to successfully submitting an AI-assisted application.
