@@ -1,30 +1,42 @@
+import time
+
+from app.core.logger import logger
 from app.services.llm_service import llm
 
 from app.schemas.question_edit_schema import (
     QuestionEditResponse
 )
 
-
 structured_llm = llm.with_structured_output(
     QuestionEditResponse
 )
 
 
-def edit_questions(
-        job,
-        questions,
-        hr_prompt
-):
+def edit_questions(job, questions, hr_prompt):
     """
-    AI Agent responsible for editing
-    screening questions.
+    AI Agent responsible for editing screening questions.
     """
 
-    formatted_questions = ""
+    start_time = time.time()
 
-    for q in questions:
+    logger.info("=" * 80)
+    logger.info("AI AGENT: Question Editor")
+    logger.info("Starting question editing workflow...")
 
-        formatted_questions += f"""
+    logger.info(
+        "Job: %s | Existing Questions: %d",
+        job.get("title"),
+        len(questions)
+    )
+
+    logger.info("HR Prompt: %s", hr_prompt)
+
+    try:
+
+        formatted_questions = ""
+
+        for q in questions:
+            formatted_questions += f"""
 Question {q['question_order']}
 
 Question:
@@ -36,8 +48,9 @@ Type:
 -----------------------
 """
 
+        logger.info("Prompt prepared successfully.")
 
-    prompt = f"""
+        prompt = f"""
 You are an expert HR Recruitment Assistant.
 
 Your task is NOT to rewrite everything.
@@ -59,11 +72,9 @@ Current Screening Questions
 
 {formatted_questions}
 
-
 HR Request
 
 {hr_prompt}
-
 
 Rules
 
@@ -112,6 +123,35 @@ question_type
 Return structured output only.
 """
 
-    result = structured_llm.invoke(prompt)
+        # Optional (development only)
+        # logger.debug(prompt)
 
-    return result.operations
+        logger.info("Invoking LLM...")
+
+        result = structured_llm.invoke(prompt)
+
+        logger.info(
+            "LLM returned %d operation(s).",
+            len(result.operations)
+        )
+
+        for operation in result.operations:
+            logger.info(
+                "Action=%s | Question Order=%s",
+                operation.action,
+                getattr(operation, "question_order", None)
+            )
+
+        execution_time = round(time.time() - start_time, 2)
+
+        logger.info(
+            "Question Editor completed successfully in %.2f sec.",
+            execution_time
+        )
+        logger.info("=" * 80)
+
+        return result.operations
+
+    except Exception:
+        logger.exception("Question Editor Agent failed.")
+        raise

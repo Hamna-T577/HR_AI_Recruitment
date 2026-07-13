@@ -147,9 +147,7 @@ if "editing_question_id" not in st.session_state:
 if "loading" not in st.session_state:
     st.session_state.loading = False
 
-# ============================================================
-# NEW: Session state for AI HR Copilot
-# ============================================================
+# Session state for AI HR Copilot
 if "assistant_prompt" not in st.session_state:
     st.session_state.assistant_prompt = ""
 
@@ -161,6 +159,13 @@ if "ai_history" not in st.session_state:
 
 if "selected_suggestion" not in st.session_state:
     st.session_state.selected_suggestion = ""
+
+# Session state for publish workflow
+if "published" not in st.session_state:
+    st.session_state.published = False
+
+if "apply_link" not in st.session_state:
+    st.session_state.apply_link = ""
 
 
 def fetch_chats_list():
@@ -191,11 +196,15 @@ def create_new_chat():
             st.session_state.editing_question_id = None
             st.session_state.loading = False
             
-            # NEW: Reset AI HR Copilot state
+            # Reset AI HR Copilot state
             st.session_state.assistant_prompt = ""
             st.session_state.assistant_loading = False
             st.session_state.ai_history = []
             st.session_state.selected_suggestion = ""
+            
+            # Reset publish state
+            st.session_state.published = False
+            st.session_state.apply_link = ""
             
             # Add welcome message
             welcome_message = """Hi 👋
@@ -237,11 +246,15 @@ def load_chat(chat_id: str):
             st.session_state.editing_question_id = None
             st.session_state.loading = False
             
-            # NEW: Reset AI HR Copilot state when loading a chat
+            # Reset AI HR Copilot state when loading a chat
             st.session_state.assistant_prompt = ""
             st.session_state.assistant_loading = False
             st.session_state.ai_history = []
             st.session_state.selected_suggestion = ""
+            
+            # Reset publish state when loading a chat
+            st.session_state.published = False
+            st.session_state.apply_link = ""
             
             # Fetch questions if job exists
             if st.session_state.job_id:
@@ -322,6 +335,23 @@ def save_job():
         return False, f"❌ Connection error: {str(e)}", None
     except Exception as e:
         return False, f"❌ Error: {str(e)}", None
+
+
+def publish_job(job_id):
+    """Publish a job and get the apply link."""
+    try:
+        response = requests.post(
+            f"{API_URL}/jobs/{job_id}/publish",
+            timeout=30
+        )
+
+        if response.status_code == 200:
+            return True, response.json()
+
+        return False, response.json()
+
+    except Exception as e:
+        return False, str(e)
 
 
 # API helper functions for screening questions
@@ -460,9 +490,7 @@ def move_question(index: int, direction: str):
         return False
 
 
-# ============================================================
-# NEW: AI HR Copilot API function
-# ============================================================
+# AI HR Copilot API function
 
 def call_ai_assistant(job_id: str, prompt: str):
     """Call the AI HR Copilot API to modify screening questions."""
@@ -518,9 +546,7 @@ def generate_ai_response_message(operations: list, prompt: str):
     return "Questions updated successfully."
 
 
-# ============================================================
-# NEW: AI HR Copilot UI Component
-# ============================================================
+# AI HR Copilot UI Component
 
 def render_ai_hr_copilot():
     """Render the AI HR Copilot interface."""
@@ -535,37 +561,7 @@ def render_ai_hr_copilot():
     </div>
     """, unsafe_allow_html=True)
     
-    # Suggested prompts section
-    # st.markdown("**💡 Quick Actions**")
     
-    # suggestions = [
-    #     "Change question 2",
-    #     "Add behavioural question",
-    #     "Delete question 4",
-    #     "Generate coding questions",
-    #     "Make questions easier",
-    #     "Replace Java with Python",
-    #     "Remove duplicate questions",
-    #     "Make questions suitable for freshers",
-    #     "Reduce to 5 questions"
-    # ]
-    
-    # Create suggestion buttons in columns
-    # cols = st.columns(3)
-    # for idx, suggestion in enumerate(suggestions):
-    #     col_idx = idx % 3
-    #     with cols[col_idx]:
-    #         if st.button(
-    #             f"✨ {suggestion}",
-    #             key=f"suggestion_{idx}",
-    #             use_container_width=True
-    #         ):
-    #             st.session_state.selected_suggestion = suggestion
-    #             st.rerun()
-    
-    # st.markdown("")
-    
-    # Text area for AI prompt
     placeholder_text = """Examples:
 
 • Change question 2 to "What is your current CTC?"
@@ -658,12 +654,11 @@ def render_ai_hr_copilot():
         st.rerun()
     
     # Display conversation history
-    # Display conversation history
     if st.session_state.ai_history:
         st.markdown("---")
         st.markdown("**📝 Conversation History**")
     
-    # Use a container with custom styling
+        # Use a container with custom styling
         history_container = st.container()
     
         with history_container:
@@ -704,7 +699,7 @@ def render_ai_hr_copilot():
                     unsafe_allow_html=True
                 )
     
-    # Clear history button
+        # Clear history button
         if st.button("🗑️ Clear History", key="clear_ai_history"):
             st.session_state.ai_history = []
             st.rerun()
@@ -751,9 +746,7 @@ def render_screening_questions():
     with st.expander("➕ Add Question Manually"):
         render_add_question_form()
     
-    # ============================================================
-    # NEW: Render AI HR Copilot below the questions
-    # ============================================================
+    # Render AI HR Copilot below the questions
     render_ai_hr_copilot()
 
 
@@ -972,6 +965,84 @@ if st.session_state.job_saved:
     
     # Display screening questions management UI (includes AI HR Copilot)
     render_screening_questions()
+    
+    # ============================================================
+    # PUBLISH JOB SECTION
+    # ============================================================
+    st.markdown("---")
+    
+    # Show publish UI only if not yet published
+    if not st.session_state.published:
+        
+        st.subheader("🚀 Publish Job")
+        
+        st.info("Once published, candidates can apply using the generated link.")
+        
+        if st.button(
+            "Publish Job",
+            type="primary",
+            use_container_width=True
+        ):
+            with st.spinner("Publishing Job..."):
+                success, data = publish_job(st.session_state.job_id)
+
+            if success:
+                st.session_state.published = True
+                st.session_state.apply_link = data.get("apply_link", "")
+                st.rerun()
+            else:
+                error_msg = data.get("detail", str(data)) if isinstance(data, dict) else str(data)
+                st.error(f"❌ Failed to publish: {error_msg}")
+    
+    # Show publish success card
+    if st.session_state.published:
+        
+        st.markdown("""
+        <div style="
+            border: 2px solid #4CAF50;
+            border-radius: 12px;
+            padding: 25px;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            margin: 20px 0;
+        ">
+            <h3 style="color: #2e7d32; margin-bottom: 15px; text-align: center;">
+                🎉 Job Published Successfully!
+            </h3>
+            <div style="
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-bottom: 15px;
+            ">
+                <span style="
+                    background-color: #4CAF50;
+                    color: white;
+                    padding: 5px 15px;
+                    border-radius: 20px;
+                    font-weight: bold;
+                ">🟢 Published</span>
+            </div>
+        </div>
+        """, unsafe_allow_html=True)
+        
+        st.markdown("**📋 Application Link**")
+        st.code(st.session_state.apply_link)
+        
+        col1, col2 = st.columns(2)
+        
+        with col1:
+            st.markdown(
+                f'<a href="{st.session_state.apply_link}" target="_blank">'
+                f'<button style="width: 100%; padding: 10px; background-color: #2196F3; '
+                f'color: white; border: none; border-radius: 8px; cursor: pointer; '
+                f'font-size: 14px;">🔗 Open Apply Link</button></a>',
+                unsafe_allow_html=True
+            )
+        
+        with col2:
+            if st.button("📋 Copy Link", use_container_width=True):
+                st.write(f"Link copied: {st.session_state.apply_link}")
+                st.toast("Link copied to clipboard!", icon="✅")
     
     st.markdown("---")
 

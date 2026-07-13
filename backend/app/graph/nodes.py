@@ -2,7 +2,8 @@ from app.services.llm_service import llm
 from app.agents.job_extraction import extract_job_info
 from app.agents.research_agent import research_job
 from app.schemas.jd_schema import JDOutput
-
+import time
+from app.core.logger import logger
 REQUIRED_FIELDS = [
     "company_name",
     "experience_years",
@@ -17,8 +18,14 @@ def collect_info(state):
     )
     if extracted.title:
         state["title"] = extracted.title
-    print("EXTRACTED DATA:")
-    print(extracted.model_dump())
+    
+
+    start_time = time.time()
+
+    logger.info("=" * 80)
+    logger.info("LANGGRAPH NODE: collect_info")
+    logger.info("Extracting job information from user message...")
+    logger.info("User Message: %s", state["current_message"])
 
     for field in extracted.model_dump():
 
@@ -35,7 +42,11 @@ def collect_info(state):
             continue
 
         state[field] = value
+    logger.info("Extracted Fields:")
 
+    for key, value in extracted.model_dump().items():
+        if value:
+            logger.info("%s = %s", key, value)
     print("STATE AFTER EXTRACTION:")
     print(state)
 
@@ -50,7 +61,10 @@ def search_job_data(state):
     if not state.get("title"):
         return state
 
-    print("RUNNING RESEARCH FOR:", state["title"])
+    logger.info("=" * 80)
+    logger.info("LANGGRAPH NODE: search_job_data")
+    logger.info("Running market research...")
+    logger.info("Job Title: %s", state["title"])
 
     result = research_job(
         state["title"]
@@ -65,9 +79,9 @@ def search_job_data(state):
         snippets.append(
             item.get("content", "")
         )
-
+    logger.info("Calling Research Agent...")
     research_text = "\n".join(snippets)
-
+    logger.info("Research completed.")                                                                                                                                                                           
     prompt = f"""
 You are an HR research assistant.
 
@@ -134,7 +148,7 @@ text
 
         print("Research parsing error:", e)
 
-    return state
+    return state  
 
 
 def generate_jd(state):
@@ -142,7 +156,7 @@ def generate_jd(state):
     prompt = f"""
 You are a professional HR recruitment assistant.
 
-Generate a complete job description.
+Generate a complete, ATS-friendly Job Description.
 
 Title:
 {state.get("title","")}
@@ -163,8 +177,32 @@ Skills:
 {", ".join(state.get("required_skills", []))}
 
 Market Research:
-
 {state.get("research_summary", "")}
+
+Generate:
+- A professional job summary
+- Responsibilities
+- Technical requirements (DO NOT include education here)
+- Benefits
+
+Also identify the minimum educational qualification required for this role.
+
+Examples of education:
+- B.Tech
+- B.E
+- BCA
+- MCA
+- M.Tech
+- Bachelor's Degree
+- Master's Degree
+- Diploma
+
+Rules:
+1. Return education ONLY in the education_requirement field.
+2. Do NOT include educational qualifications inside the requirements field.
+3. If multiple qualifications are acceptable, return all of them.
+4. If the research doesn't explicitly mention education, infer the most common qualification for the role.
+5. Return education as a JSON array.
 
 Return ONLY valid JSON:
 
@@ -172,22 +210,22 @@ Return ONLY valid JSON:
     "summary": "",
     "responsibilities": "",
     "requirements": "",
-    "benefits": ""
+    "benefits": "",
+    "education_requirement": []
 }}
 """
 
-    structured_llm = llm.with_structured_output(
-        JDOutput
-    )
+    structured_llm = llm.with_structured_output(JDOutput)
 
     jd = structured_llm.invoke(prompt)
-
-    # Store parsed JD components in state for later saving
+    print("JD education:", jd.education_requirement)
+    # Store parsed JD components in state
     state["jd_summary"] = jd.summary
     state["jd_responsibilities"] = jd.responsibilities
     state["jd_requirements"] = jd.requirements
     state["jd_benefits"] = jd.benefits
-
+    state["education_requirement"] = jd.education_requirement
+    print("STATE education:", state["education_requirement"])
     state["generated_jd"] = f"""
 # Job Summary
 
@@ -201,12 +239,15 @@ Return ONLY valid JSON:
 
 {jd.requirements}
 
+# Education
+
+{", ".join(jd.education_requirement)}
+
 # Benefits
 
 {jd.benefits}
 """
 
-  
     state["reply"] = state["generated_jd"] + """
 
 ---
@@ -219,15 +260,14 @@ Examples:
 • Make it Remote
 • Increase salary
 • Remove Docker
+• Change education to MCA
 
 If everything looks good, click **Submit Job**.
 """
 
-    # Mark that JD has been generated (for modification mode)
     state["jd_generated"] = True
 
     return state
-
 
 def check_missing_fields(state):
 

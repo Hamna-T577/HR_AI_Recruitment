@@ -1,0 +1,523 @@
+/* ===========================================================
+   Talent Pool
+=========================================================== */
+
+.talentpool-search-card,
+.candidate-card,
+.candidate-modal {
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.08);
+}
+
+.talentpool-search-card{
+    padding:24px;
+    margin-bottom:25px;
+}
+
+.search-header h2{
+    margin:0;
+    color:#1e293b;
+}
+
+.search-header p{
+    margin-top:8px;
+    color:#64748b;
+    font-size:14px;
+}
+
+/* ===========================================================
+   Search Grid
+=========================================================== */
+
+.search-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:18px;
+    margin-top:22px;
+}
+
+.search-field{
+    display:flex;
+    flex-direction:column;
+}
+
+.search-field label{
+    font-weight:600;
+    color:#334155;
+    margin-bottom:8px;
+}
+
+.search-field input,
+.search-field select{
+
+    height:45px;
+    border:1px solid #dbe4ee;
+    border-radius:8px;
+    padding:0 12px;
+    font-size:14px;
+    outline:none;
+    transition:.2s;
+}
+
+.search-field input:focus,
+.search-field select:focus{
+
+    border-color:#2563eb;
+    box-shadow:0 0 0 3px rgba(37,99,235,.12);
+
+}
+
+/* ===========================================================
+   Buttons
+=========================================================== */
+
+.search-actions{
+    display:flex;
+    gap:15px;
+    margin-top:25px;
+}
+
+.btn-primary{
+
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    padding:12px 24px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.25s;
+}
+
+.btn-primary:hover{
+
+    background:#1d4ed8;
+
+}
+
+.btn-secondary{
+
+    background:white;
+    border:1px solid #d0d7e2;
+    border-radius:8px;
+    padding:12px 24px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.btn-secondary:hover{
+
+    background:#f8fafc;
+
+}
+
+/* ===========================================================
+   Candidate Grid
+=========================================================== */
+
+.talentpool-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(380px,1fr));
+    gap:22px;
+    margin-top:20px;
+
+}
+
+.candidate-card{
+
+    padding:22px;
+
+}
+
+/* ===========================================================
+   Header
+=========================================================== */
+
+.candidate-card-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    margin-bottom:18px;
+
+}
+
+.candidate-card-header h3{
+
+    margin:0;
+    color:#1e293b;
+
+}
+
+.candidate-email{
+
+    color:#64748b;
+    margin-top:6px;
+    font-size:14px;
+
+}
+
+.pipeline-badge{
+
+    color:white;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:600;
+
+}
+
+/* ===========================================================
+   Score Row
+=========================================================== */
+
+.candidate-score-row{
+
+    display:flex;
+    gap:10px;
+    margin-bottom:22px;
+    flex-wrap:wrap;
+
+}
+
+/* ===========================================================
+   Details
+=========================================================== */
+
+.candidate-details{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+    margin-bottom:22px;
+
+}
+
+.candidate-details strong{
+
+    color:#334155;
+    display:block;
+    margin-bottom:5px;
+
+}
+
+.candidate-details p{
+
+    margin:0;
+    color:#64748b;
+
+}
+
+/* ===========================================================
+   Skills
+=========================================================== */
+
+.section-title{
+
+    margin-top:18px;
+    margin-bottom:10px;
+    color:#334155;
+    font-size:15px;
+
+}
+
+.skills-container,
+.chip-container{
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+
+}
+
+.skill-chip{
+
+    background:#e0ecff;
+    color:#1d4ed8;
+    padding:6px 12px;
+    border-radius:30px;
+    font-size:13px;
+
+}
+
+.matched-chip{
+
+    background:#dcfce7;
+    color:#166534;
+    padding:6px 12px;
+    border-radius:30px;
+    font-size:13px;
+
+}
+
+.resume-summary{
+
+    color:#475569;
+    line-height:1.6;
+
+}
+
+/* ===========================================================
+   Footer
+=========================================================== */
+
+.candidate-actions{
+
+    display:flex;
+    gap:12px;
+    margin-top:24px;
+
+}
+
+/* ===========================================================
+   Empty
+=========================================================== */
+
+.talentpool-empty{
+
+    padding:40px;
+    text-align:center;
+    color:#64748b;
+    background:white;
+    border-radius:12px;
+    border:1px dashed #cbd5e1;
+
+}
+
+.talentpool-error{
+
+    margin-top:20px;
+    background:#fee2e2;
+    color:#b91c1c;
+    padding:14px;
+    border-radius:10px;
+
+}
+
+/* ===========================================================
+   Pagination
+=========================================================== */
+
+.talentpool-pagination{
+
+    margin-top:35px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+
+}
+
+/* ===========================================================
+   Modal
+=========================================================== */
+
+.modal-overlay{
+
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+
+}
+
+.candidate-modal{
+
+    width:90%;
+    max-width:1100px;
+    max-height:90vh;
+    overflow-y:auto;
+    padding:30px;
+
+}
+
+.candidate-modal-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    margin-bottom:30px;
+
+}
+
+.close-btn{
+
+    border:none;
+    background:none;
+    cursor:pointer;
+    font-size:26px;
+    color:#64748b;
+
+}
+
+.profile-grid{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+
+}
+
+.profile-section{
+
+    margin-bottom:28px;
+
+}
+
+.profile-section h3{
+
+    color:#1e293b;
+    margin-bottom:16px;
+    border-bottom:1px solid #e5e7eb;
+    padding-bottom:8px;
+
+}
+
+.timeline-card{
+
+    border-left:4px solid #2563eb;
+    padding-left:18px;
+    margin-bottom:20px;
+
+}
+
+.timeline-card h4{
+
+    margin:0 0 8px;
+
+}
+
+.resume-box{
+
+    background:#f8fafc;
+    border-radius:8px;
+    padding:18px;
+    line-height:1.7;
+    color:#475569;
+
+}
+
+.modal-footer{
+
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+    margin-top:30px;
+
+}
+
+/* ===========================================================
+   Responsive
+=========================================================== */
+
+@media(max-width:900px){
+
+    .candidate-details{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .profile-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .candidate-modal{
+
+        width:96%;
+        padding:20px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .talentpool-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .search-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .candidate-card-header{
+
+        flex-direction:column;
+        gap:15px;
+
+    }
+
+    .candidate-actions{
+
+        flex-direction:column;
+
+    }
+
+    .search-actions{
+
+        flex-direction:column;
+
+    }
+
+}
+
+
+/* Textarea styling for adding notes */
+.note-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical; /* Allows the user to only drag vertically */
+  box-sizing: border-box;
+  background-color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.note-textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Enhancing timeline-card for notes, experience, education */
+.timeline-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.timeline-card h4 {
+  margin: 0 0 4px 0;
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.timeline-card small {
+  color: #64748b;
+  font-size: 12px;
+  display: block;
+}
+
+.timeline-card p {
+  margin: 0;
+  color: #334155;
+  line-height: 1.5;
+}

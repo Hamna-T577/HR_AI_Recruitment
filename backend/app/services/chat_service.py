@@ -41,7 +41,6 @@ def _save_chats(chats: Dict):
 
 
 def get_empty_draft() -> Dict:
-    """Return an empty draft structure."""
     return {
         "title": "",
         "company_name": "",
@@ -50,6 +49,10 @@ def get_empty_draft() -> Dict:
         "experience_years": "",
         "employment_type": "",
         "required_skills": [],
+
+        # ADD THIS
+        "education_requirement": [],
+
         "generated_jd": "",
         "research_data": {},
         "research_summary": "",
@@ -61,11 +64,8 @@ def get_empty_draft() -> Dict:
         "jd_benefits": "",
         "jd_generated": False,
         "job_saved": False,
-        "jd_generated": False,
-        "job_saved": False,
         "job_id": None
     }
-
 
 class ChatService:
     """

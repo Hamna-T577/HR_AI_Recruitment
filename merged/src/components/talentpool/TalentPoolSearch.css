@@ -1,0 +1,90 @@
+
+/* frontend/src/components/talentpool/TalentPoolSearch.css */
+/* Scoped to .tps so it never leaks into the existing dashboard styles. */
+
+.tps { width: 100%; }
+
+.tps-controls { display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px; }
+
+.tps-searchbar { display: flex; gap: 10px; flex-wrap: wrap; }
+.tps-filters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 820px) { .tps-filters { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .tps-filters { grid-template-columns: 1fr; } }
+
+.tps-input {
+  padding: 10px 12px; border: 1px solid #d5d9e0; border-radius: 8px;
+  font-size: 14px; outline: none; background: #fff; width: 100%;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.tps-input:focus { border-color: #6c5ce7; box-shadow: 0 0 0 3px rgba(108,92,231,.15); }
+.tps-input--search { flex: 1 1 320px; }
+
+.tps-btn {
+  padding: 10px 18px; border-radius: 8px; font-size: 14px; font-weight: 600;
+  cursor: pointer; border: 1px solid transparent; white-space: nowrap;
+  transition: opacity .15s ease, background .15s ease;
+}
+.tps-btn:disabled { opacity: .55; cursor: not-allowed; }
+.tps-btn--primary { background: #6c5ce7; color: #fff; }
+.tps-btn--primary:hover:not(:disabled) { background: #5a4bd1; }
+.tps-btn--ghost { background: #fff; color: #444; border-color: #d5d9e0; }
+.tps-btn--ghost:hover:not(:disabled) { background: #f4f5f8; }
+
+.tps-alert { padding: 12px 14px; border-radius: 8px; font-size: 14px; margin-bottom: 16px; }
+.tps-alert--error { background: #fdecec; color: #b3261e; border: 1px solid #f5c2c0; }
+
+.tps-meta { font-size: 14px; color: #555; margin-bottom: 14px; }
+.tps-query { color: #6c5ce7; font-weight: 600; }
+
+.tps-skeleton, .tps-empty {
+  padding: 28px; text-align: center; color: #777; font-size: 14px;
+  background: #f7f8fa; border: 1px dashed #d5d9e0; border-radius: 10px;
+}
+
+.tps-results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 900px) { .tps-results { grid-template-columns: 1fr; } }
+
+.tps-card {
+  border: 1px solid #e6e8ee; border-radius: 12px; padding: 18px;
+  background: #fff; display: flex; flex-direction: column; gap: 12px;
+  box-shadow: 0 1px 2px rgba(16,24,40,.04);
+}
+
+.tps-card__head { display: flex; align-items: center; gap: 12px; }
+.tps-avatar {
+  width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
+  background: #ede9ff; color: #6c5ce7; font-weight: 700; font-size: 15px;
+  display: flex; align-items: center; justify-content: center;
+}
+.tps-card__title { flex: 1; min-width: 0; }
+.tps-card__name { margin: 0; font-size: 16px; font-weight: 700; color: #1a1a2e; }
+.tps-card__sub { margin: 2px 0 0; font-size: 13px; color: #777; }
+
+.tps-match { font-size: 13px; font-weight: 700; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.tps-match--high { background: #e6f7ed; color: #1a7f47; }
+.tps-match--mid  { background: #fff4e5; color: #b9791a; }
+.tps-match--low  { background: #f2f2f5; color: #777; }
+
+.tps-card__stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 16px; }
+.tps-card__stats span { display: flex; flex-direction: column; font-size: 14px; color: #222; }
+.tps-card__stats em { font-style: normal; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: #999; margin-bottom: 2px; }
+
+.tps-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.tps-chip { background: #f0f1f5; color: #444; font-size: 12px; padding: 4px 9px; border-radius: 6px; }
+
+.tps-summary { margin: 0; font-size: 13px; line-height: 1.5; color: #555; }
+
+.tps-projects em, .tps-matched em {
+  font-style: normal; font-size: 11px; text-transform: uppercase;
+  letter-spacing: .04em; color: #999; display: block; margin-bottom: 4px;
+}
+.tps-projects ul { margin: 0; padding-left: 18px; font-size: 13px; color: #444; }
+.tps-projects li { margin: 2px 0; }
+
+.tps-matched__tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tps-matched__tag { background: #e6f7ed; color: #1a7f47; font-size: 12px; font-weight: 600; padding: 4px 9px; border-radius: 6px; }
+
+.tps-card__actions { display: flex; gap: 10px; margin-top: auto; padding-top: 4px; }
+
+.tps-pagination { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 22px; }
+.tps-pagination__info { font-size: 14px; color: #555; }

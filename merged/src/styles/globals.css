@@ -1,0 +1,70 @@
+/*
+  Scoped intentionally: this app already has its own global styles.css for
+  the Sidebar/TopNavbar/Dashboard/Jobs/Candidates/Analytics pages, written
+  as plain CSS. To avoid Tailwind's base reset (and these old global rules)
+  clobbering that existing styling, preflight is disabled in
+  tailwind.config.js and the old `body`/`*` global overrides below have
+  been removed. Instead, the AI Assistant page applies the equivalent
+  classes (bg-canvas text-ink font-sans antialiased) directly on its own
+  root wrapper in AIAssistant.jsx, so only that page picks up the new
+  design system.
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  #ai-assistant-root {
+    @apply bg-canvas text-ink font-sans antialiased;
+  }
+  #ai-assistant-root ::selection {
+    @apply bg-brand-100;
+  }
+  #ai-assistant-root :focus-visible {
+    outline: 2px solid theme("colors.brand.500");
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply bg-line rounded-full;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+/* Markdown content inside chat bubbles */
+.md-content p {
+  margin: 0 0 0.6em 0;
+}
+.md-content p:last-child {
+  margin-bottom: 0;
+}
+.md-content strong {
+  font-weight: 600;
+}
+.md-content ul,
+.md-content ol {
+  margin: 0.4em 0 0.6em 1.2em;
+}
+.md-content code {
+  background: rgba(0, 0, 0, 0.06);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.85em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

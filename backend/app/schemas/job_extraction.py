@@ -9,3 +9,5 @@ class JobExtraction(BaseModel):
     experience_years: Optional[str] = None
     employment_type: Optional[str] = None
     required_skills: List[str] = []
+
+    education_requirement: List[str] = []

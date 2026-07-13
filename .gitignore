@@ -1,0 +1,89 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+myvenv/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Python Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# SQLite
+*.db
+*.sqlite3
+
+# Build
+build/
+dist/
+
+# Uploads
+uploads/
+temp/
+tmp/
+
+# AI Models
+models/
+*.onnx
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node (if frontend exists)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Frontend Build
+.next/
+dist/
+build/
+
+# Supabase Local
+.supabase/
+
+# Docker
+*.pid
+
+# Secrets
+credentials.json
+token.json
+
+# Misc
+.cache/
