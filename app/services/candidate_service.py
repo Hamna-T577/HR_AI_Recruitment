@@ -184,11 +184,7 @@ class CandidateService:
             .execute()
         )
 
-        if response.data:
-            return response.data
-
-        return None
-
+        return response.data
 
 
 

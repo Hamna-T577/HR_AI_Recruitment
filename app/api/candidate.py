@@ -60,7 +60,7 @@ def get_greeting(request: Request):
         return {"message": "", "history": [], "session_id": None, "show_upload": False}
     print("SESSION TOKEN :", request.session.get("job_token"))
     job = candidate_service.get_job_by_token(token)
-   
+    
 
     print(f"[INFO] Job Loaded: {job['title']}")
     if not job:
@@ -328,8 +328,83 @@ def _handle_resume_validation(session: SessionState, user_msg: str):
         session.save()
         return {"answer": reply, "show_upload": False}
 
+    
+
     current_field = missing[idx]
-    candidate_data[current_field] = user_msg
+    value = user_msg.strip()
+
+    # -----------------------------
+    # Validation
+    # -----------------------------
+    if current_field == "name":
+        if not re.fullmatch(r"[A-Za-z ]{2,50}", value):
+            return {
+                "answer": "❌ Invalid name. Please enter a valid name using only letters.",
+                "show_upload": False
+            }
+
+    elif current_field == "phone":
+        if not re.fullmatch(r"\d{10}", value):
+            return {
+                "answer": "❌ Invalid phone number. Please enter a valid 10-digit phone number.",
+                "show_upload": False
+            }
+
+    elif current_field == "email":
+        if not re.fullmatch(r"[^@]+@[^@]+\.[^@]+", value):
+            return {
+                "answer": "❌ Invalid email address. Please enter a valid email.",
+                "show_upload": False
+            }
+
+    elif current_field == "total_experience_years":
+        try:
+            exp = float(value)
+            if exp < 0 or exp > 50:
+                raise ValueError
+            value = exp
+        except:
+            return {
+                "answer": "❌ Invalid experience. Please enter the number of years (Example: 2 or 3.5).",
+                "show_upload": False
+            }
+
+    elif current_field == "notice_period_days":
+        try:
+            days = int(value)
+            if days < 0 or days > 365:
+                raise ValueError
+            value = days
+        except:
+            return {
+                "answer": "❌ Invalid notice period. Please enter the number of days.",
+                "show_upload": False
+            }
+
+    elif current_field == "expected_salary":
+        if not re.fullmatch(r"\d+", value.replace(",", "")):
+            return {
+                "answer": "❌ Invalid salary. Please enter only numbers.\nExample: 600000",
+                "show_upload": False
+            }
+    elif current_field == "location":
+        if not re.fullmatch(r"[A-Za-z][A-Za-z\s,.-]{1,49}", value):
+            return {
+                "answer": "❌ Invalid location. Please enter a valid city or location name.",
+                "show_upload": False
+            }
+    elif current_field == "current_company":
+        if value.lower() in ["fresher", "none", "nil", "na", "n/a"]:
+            value = "Fresher"
+        elif not re.fullmatch(r"[A-Za-z][A-Za-z0-9\s&.,'-]{1,99}", value):
+            return {
+                "answer": "❌ Invalid company name. Please enter a valid company name or type 'Fresher'.",
+                "show_upload": False
+            }
+
+    
+    # Save only after validation passes
+    candidate_data[current_field] = value
     session.ctx["candidate_data"] = candidate_data
 
     if current_field == "email":

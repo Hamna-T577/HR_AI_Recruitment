@@ -27,13 +27,14 @@ async def save_resume_node(state):
 
 def parse_resume_node(state):
     text = parser.extract_text(state["resume_path"])
+    
     state["resume_text"] = text
     return state
 
 
 def extract_candidate_node(state):
     candidate = llm.extract_candidate_data(state["resume_text"])
-
+    
     print("[INFO] Resume parsed successfully")
     candidate["raw_text"] = state["resume_text"]
 

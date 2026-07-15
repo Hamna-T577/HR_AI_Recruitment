@@ -15,7 +15,26 @@ class LLMService:
 
         
         prompt = """
-Extract candidate information from the resume.
+Extract the candidate information from the resume.
+
+Rules:
+
+- Return ONLY valid JSON.
+- Do not include markdown.
+- If a string value is missing, return "".
+
+-If a numeric value is missing, return null.
+
+-If a list is missing, return [].
+- Extract every education entry.
+- Extract CGPA if available.
+- Extract percentage if available.
+- Extract specialization.
+- Extract university.
+- Extract graduation year.
+- Extract projects, certifications, skills and work experience.
+
+Return ONLY JSON.
 
 If a value is missing, return an empty string "".
 
@@ -42,10 +61,15 @@ Return ONLY valid JSON.
     ],
 
     "education":[
-        {
-            "degree":"",
-            "institution":""
-        }
+    {
+    "degree":"",
+    "specialization":"",
+    "college":"",
+    "university":"",
+    "cgpa":null,
+    "percentage":null,
+    "graduation_year":null
+    }
     ],
 
     "projects":[

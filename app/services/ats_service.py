@@ -144,32 +144,103 @@ class ATSService:
     # Convert Degree to Level
     # ---------------------------------
 
+    # ---------------------------------
+# Convert Degree to Level
+# ---------------------------------
+
     def degree_level(self, degree):
 
         if not degree:
             return 0
 
-        degree = degree.lower()
+        degree = degree.lower().strip()
 
-        if "phd" in degree or "doctor" in degree:
-            return 4
+        mapping = {
 
-        if "master" in degree or "m.tech" in degree or "mtech" in degree or "mba" in degree or "msc" in degree:
-            return 3
+            "phd": 4,
+            "doctor": 4,
 
-        if "bachelor" in degree or "b.tech" in degree or "btech" in degree or "b.e" in degree or "be" in degree or "bsc" in degree:
-            return 2
+            "master": 3,
+            "m.tech": 3,
+            "mtech": 3,
+            "mba": 3,
+            "msc": 3,
+            "mca": 3,
 
-        if "diploma" in degree:
-            return 1
+            "bachelor": 2,
+            "b.tech": 2,
+            "btech": 2,
+            "b.e": 2,
+            "be": 2,
+            "bsc": 2,
+            "bca": 2,
+
+            "diploma": 1
+
+        }
+
+        for key, value in mapping.items():
+
+            if key in degree:
+                return value
 
         return 0
+
+    # ---------------------------------
+# Check Field Relevance
+# ---------------------------------
+
+    def field_matches(self, candidate_degree, required_degree):
+
+        if not candidate_degree or not required_degree:
+            return False
+
+        candidate = candidate_degree.lower()
+        required = required_degree.lower()
+
+        fields = [
+
+            "computer science",
+            "information technology",
+            "software",
+            "artificial intelligence",
+            "machine learning",
+            "data science",
+            "electronics",
+            "electrical",
+            "mechanical",
+            "civil"
+
+        ]
+
+        candidate_field = ""
+
+        required_field = ""
+
+        for field in fields:
+
+            if field in candidate:
+                candidate_field = field
+
+            if field in required:
+                required_field = field
+
+        return (
+            candidate_field != ""
+            and candidate_field == required_field
+        )
     
-
-
         # ---------------------------------
     # Education Score (15)
     # ---------------------------------
+
+    # ---------------------------------
+# Education Score (15)
+# ---------------------------------
+
+    # ---------------------------------
+# Education Score (15)
+# ---------------------------------
 
     def calculate_education_score(
         self,
@@ -181,63 +252,142 @@ class ATSService:
         if not required_degree:
 
             return {
+
                 "score": 15,
+
                 "candidate_degree": "",
-                "required_degree": ""
+
+                "required_degree": "",
+
+                "cgpa": None,
+
+                "percentage": None
+
             }
 
-        candidate_level = 0
-        candidate_degree = ""
+        if not candidate_education:
 
-        if candidate_education:
+            return {
 
-            first = candidate_education[0]
+                "score": 0,
 
-            if isinstance(first, dict):
+                "candidate_degree": "",
 
-                candidate_degree = first.get("degree", "")
+                "required_degree": required_degree,
 
-            else:
+                "cgpa": None,
 
-                candidate_degree = str(first)
+                "percentage": None
 
-            candidate_level = self.degree_level(candidate_degree)
+            }
 
+        education = candidate_education[0]
+
+        candidate_degree = education.get("degree", "")
+        specialization = education.get("specialization", "")
+        cgpa = education.get("cgpa")
+        percentage = education.get("percentage")
+
+        candidate_level = self.degree_level(candidate_degree)
         required_level = self.degree_level(required_degree)
 
-        difference = required_level - candidate_level
+        total_score = 0
 
-        if difference <= 0:
+        # ---------------------------------
+        # Degree Level (8 Marks)
+        # ---------------------------------
 
-            score = 15
+        if candidate_level >= required_level:
 
-        elif difference == 1:
+            total_score += 8
 
-            score = 10
+        elif candidate_level == required_level - 1:
 
-        elif difference == 2:
+            total_score += 5
 
-            score = 5
+        elif candidate_level == required_level - 2:
 
-        else:
+            total_score += 2
 
-            score = 0
+        # ---------------------------------
+        # Specialization Match (4 Marks)
+        # ---------------------------------
+
+        specialization = specialization.lower()
+        required = required_degree.lower()
+
+        if specialization:
+
+            if specialization in required:
+
+                total_score += 4
+
+            elif any(
+                word in specialization
+                for word in [
+                    "computer",
+                    "software",
+                    "information technology",
+                    "it",
+                    "artificial intelligence",
+                    "data science"
+                ]
+            ):
+
+                total_score += 2
+
+        # ---------------------------------
+        # CGPA / Percentage (2 Marks)
+        # ---------------------------------
+
+        if cgpa is not None:
+
+            if cgpa >= 9:
+
+                total_score += 2
+
+            elif cgpa >= 8:
+
+                total_score += 1
+
+        elif percentage is not None:
+
+            if percentage >= 90:
+
+                total_score += 2
+
+            elif percentage >= 80:
+
+                total_score += 1
+
+        # ---------------------------------
+        # Higher Qualification Bonus (1 Mark)
+        # ---------------------------------
+
+        if candidate_level > required_level:
+
+            total_score += 1
+
+        total_score = min(total_score, 15)
 
         return {
 
-            "score": score,
+            "score": total_score,
 
             "candidate_degree": candidate_degree,
 
-            "required_degree": required_degree
+            "required_degree": required_degree,
+
+            "specialization": specialization,
+
+            "cgpa": cgpa,
+
+            "percentage": percentage
 
         }
-    
-
-
+            # ---------------------------------
+        # Screening Score (20)
         # ---------------------------------
-    # Screening Score (20)
-    # ---------------------------------
 
     def calculate_screening_score(self, evaluation_score):
 
