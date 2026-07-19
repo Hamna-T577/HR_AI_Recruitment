@@ -1,8 +1,9 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-
+from app.routes.interview_routes import router as interview_router
 from app.routes.hr_chat import router as hr_router
 from app.routes.screening import router as screening_router
+from app.routes import hr_routes
 
 app = FastAPI()
 
@@ -38,19 +39,8 @@ app.include_router(
     tags=["Jobs"]
 )
 
-
-
-# backend/app/main.py
-# ... your existing imports ...
-from app.routes import hr_chat, job_routes, screening   # existing
-
-# +++ ADD THIS IMPORT +++
-from app.routes import hr_routes
-
-# ... your existing FastAPI app + existing include_router calls ...
-# app.include_router(hr_chat.router)
-# app.include_router(job_routes.router)
-# app.include_router(screening.router)
-
-# +++ ADD THIS LINE (registers /hr/* endpoints) +++
+app.include_router(
+    interview_router,
+    prefix="/hr"
+)
 app.include_router(hr_routes.router)

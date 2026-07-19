@@ -6,6 +6,7 @@ import CandidateResultCard from "../components/talentpool/CandidateResultCard";
 import CandidateProfileModal from "../components/talentpool/CandidateProfileModal";
 import "./Candidates.css";
 import "../components/talentpool/TalentPool.css";
+import ScheduleInterviewModal from "../components/talentpool/ScheduleInterviewModal";
 
 const PAGE_SIZE = 20;
 
@@ -33,6 +34,7 @@ export default function Candidates() {
 
   // ----- profile modal -----
   const [selected, setSelected] = useState(null);
+  const [scheduleCandidate, setScheduleCandidate] = useState(null);
 
   // Load the normal candidate list once (unchanged behaviour).
   useEffect(() => {
@@ -140,6 +142,8 @@ const data = await searchCandidates(params);
                 key={c.id}
                 candidate={c}
                 onViewProfile={() => setSelected(c)}
+                onScheduleInterview={() => setScheduleCandidate(c)}
+
               />
             ))}
           </div>
@@ -175,6 +179,8 @@ const data = await searchCandidates(params);
                 key={c.id}
                 candidate={c}
                 onViewProfile={() => setSelected(c)}
+                onScheduleInterview={() => setScheduleCandidate(c)}
+
               />
             ))
           )}
@@ -187,6 +193,18 @@ const data = await searchCandidates(params);
           onClose={() => setSelected(null)}
         />
       )}
+
+      {scheduleCandidate && (
+
+    <ScheduleInterviewModal
+
+        candidate={scheduleCandidate}
+
+        onClose={() => setScheduleCandidate(null)}
+
+    />
+
+)}
     </div>
   );
 }

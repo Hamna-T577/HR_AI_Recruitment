@@ -1,5 +1,6 @@
 import axios from 'axios';
 
+
 const BASE_URL = 'http://127.0.0.1:8000/hr';
 
 const api = axios.create({
@@ -90,8 +91,10 @@ export const searchCandidates = async (params) => {
 
     return response.data;
 };
-
-
+export const rescheduleInterview = (id, body) =>
+  api.put(`/interviews/${id}/reschedule`, body);
+export const getInterviews = () =>
+  api.get("/interviews");
 
 // ---------------------------------------------------------------------------
 // Recruiter Notes
@@ -124,5 +127,9 @@ export const addCandidateNote = async (
     }
   );
 
+ 
+
   return response.data;
 };
+ export const scheduleInterview = (body) =>
+  api.post("/interviews/schedule", body);

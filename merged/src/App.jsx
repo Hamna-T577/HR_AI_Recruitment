@@ -5,7 +5,7 @@ import {
   Route,
   Navigate,
 } from "react-router-dom";
-
+import CandidateDetails from "./pages/CandidateDetails";
 import Sidebar from "./components/Sidebar";
 import TopNavbar from "./components/TopNavbar";
 
@@ -172,6 +172,10 @@ function App() {
 
             </ProtectedRoute>
           }
+        />
+        <Route
+            path="/candidate/:id"
+            element={<CandidateDetails />}
         />
 
         <Route

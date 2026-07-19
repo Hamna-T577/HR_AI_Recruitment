@@ -46,6 +46,8 @@ const ScoreBadge = ({ label, value, color }) => (
 export default function CandidateResultCard({
   candidate,
   onViewProfile,
+  onScheduleInterview,
+
 }) {
   return (
     <div className="candidate-card">
@@ -228,7 +230,10 @@ export default function CandidateResultCard({
           >
             View Resume
           </button>
+        
+          
         )}
+        
 
       </div>
 

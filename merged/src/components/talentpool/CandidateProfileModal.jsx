@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { getCandidateNotes, addCandidateNote } from "../../api";
-
+import ScheduleInterviewModal from "./ScheduleInterviewModal";
 const Badge = ({ children, color = "#2563eb" }) => (
   <span
     style={{
@@ -33,6 +33,7 @@ export default function CandidateProfileModal({ candidate, onClose }) {
   const [noteText, setNoteText] = useState("");
   const [loadingNotes, setLoadingNotes] = useState(false);
   const [savingNote, setSavingNote] = useState(false);
+  const [showScheduleModal, setShowScheduleModal] = useState(false);
 
   // 3. Functions for loading and adding notes
   const loadNotes = async () => {
@@ -263,20 +264,40 @@ export default function CandidateProfileModal({ candidate, onClose }) {
 
         {/* Footer */}
         <div className="modal-footer">
-          {candidate.resume_storage_path && (
-            <button
-              className="btn-primary"
-              onClick={() =>
-                window.open(candidate.resume_storage_path, "_blank")
-              }
-            >
-              View Resume
-            </button>
-          )}
-          <button className="btn-secondary" onClick={onClose}>
-            Close
-          </button>
-        </div>
+
+  <button
+    className="btn-primary"
+    onClick={() => setShowScheduleModal(true)}
+  >
+    Schedule Interview
+  </button>
+
+  {candidate.resume_storage_path && (
+    <button
+      className="btn-primary"
+      onClick={() =>
+        window.open(candidate.resume_storage_path, "_blank")
+      }
+    >
+      View Resume
+    </button>
+  )}
+
+  <button
+    className="btn-secondary"
+    onClick={onClose}
+  >
+    Close
+  </button>
+
+</div>
+        {showScheduleModal && (
+    <ScheduleInterviewModal
+        candidate={candidate}
+        onClose={() => setShowScheduleModal(false)}
+    />
+)}
+
       </div>
     </div>
   );

@@ -1,10 +1,17 @@
 import React, { useEffect, useState } from 'react';
-import { getDashboard, getJobs, getCompanies } from '../api';
+import {
+  getDashboard,
+  getJobs,
+  getCompanies,
+  getCandidates,
+  getInterviews,
+  rescheduleInterview,
+} from "../api";
 import StatCard from '../components/StatCard';
 import FilterBar from '../components/FilterBar';
 import LoadingSkeleton from '../components/LoadingSkeleton';
 import { useNavigate } from 'react-router-dom';
-
+import CandidateProfileModal from "../components/talentpool/CandidateProfileModal";
 const Dashboard = () => {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -12,7 +19,48 @@ const Dashboard = () => {
   const [company, setCompany] = useState('');
   const [companies, setCompanies] = useState([]);
   const [jobs, setJobs] = useState([]);
+
+    // Candidate Shortlisting
+  const [allCandidates, setAllCandidates] = useState([]);
+  const [selectedInterview, setSelectedInterview] = useState(null);
+  const [newDateTime, setNewDateTime] = useState("");
+  const [showRescheduleModal, setShowRescheduleModal] = useState(false);
+  const [candidateSearch, setCandidateSearch] = useState("");
+  const [shortlistedCandidates, setShortlistedCandidates] = useState([]);
+  const [selectedCandidate, setSelectedCandidate] = useState(null);
+  const [interviews, setInterviews] = useState([]);
+  const [showInterviews, setShowInterviews] = useState(false);
+  const ATS_THRESHOLD = 50;
   const navigate = useNavigate();
+  const fetchShortlistedCandidates = async () => {
+  try {
+    const res = await getCandidates();
+
+    // Get all candidates
+    const candidates = res.data.candidates || [];
+
+    // Filter using ATS score and search text
+    const filtered = candidates.filter((candidate) => {
+      const ats = Number(candidate.ats_score || 0);
+
+      const jobTitle = (
+          candidate.applied_job_title || ""
+      ).toLowerCase();
+
+      return (
+        ats >= ATS_THRESHOLD &&
+        jobTitle.includes(candidateSearch.toLowerCase())
+      );
+    });
+
+    setShortlistedCandidates(filtered);
+
+  } catch (err) {
+    console.error("Failed to fetch candidates", err);
+  }
+};
+
+  
 
   useEffect(() => {
     const fetchDashboard = async () => {
@@ -21,6 +69,8 @@ const Dashboard = () => {
         setData(res.data);
         const compRes = await getCompanies();
         setCompanies(compRes.data.companies || []);
+        const candidateRes = await getCandidates();
+        setAllCandidates(candidateRes.data.candidates || []);
       } catch (err) {
         console.error(err);
       } finally {
@@ -29,8 +79,11 @@ const Dashboard = () => {
     };
     fetchDashboard();
   }, []);
-
   useEffect(() => {
+    fetchInterviews();
+}, []);
+  useEffect(() => {
+    
     const fetchFilteredJobs = async () => {
       try {
         const res = await getJobs({ search: search || undefined, company: company || undefined, page: 1, page_size: 5 });
@@ -41,10 +94,78 @@ const Dashboard = () => {
     };
     if (!loading) fetchFilteredJobs();
   }, [search, company, loading]);
+  useEffect(() => {
+  if (candidateSearch.trim() !== "") {
+    fetchShortlistedCandidates();
+    
+  } else {
+    setShortlistedCandidates([]);
+  }
+}, [candidateSearch]);
+const fetchInterviews = async () => {
+  try {
+    const res = await getInterviews();
+    setInterviews(res.data.interviews || []);
+  } catch (err) {
+    console.error("Failed to fetch interviews", err);
+  }
+};
+const handleReschedule = (interview) => {
+  console.log(interview);
+
+  setSelectedInterview(interview);
+  setShowRescheduleModal(true);
+};
+const saveReschedule = async () => {
+
+  try {
+
+    await rescheduleInterview(
+      selectedInterview.id,
+      {
+        interview_datetime: newDateTime,
+      }
+    );
+
+    alert("Interview rescheduled.");
+
+    setShowRescheduleModal(false);
+
+    fetchInterviews();
+
+  } catch (err) {
+
+    console.error(err);
+
+    alert("Failed.");
+
+  }
+
+};
 
   if (loading) return <div><LoadingSkeleton height="200px" /> <LoadingSkeleton height="200px" /></div>;
 
   const totals = data?.totals || data || {};
+  const filteredCandidates =
+  candidateSearch.trim() === ""
+    ? []
+    : shortlistedCandidates.filter((candidate) =>
+        (candidate.applied_job_title || "")
+          .toLowerCase()
+          .includes(candidateSearch.toLowerCase())
+      );
+const thStyle = {
+  border: "1px solid #ddd",
+  padding: "12px",
+  textAlign: "left",
+  fontWeight: "bold",
+};
+
+const tdStyle = {
+  border: "1px solid #ddd",
+  padding: "12px",
+};
+  
 
   return (
     <div>
@@ -55,6 +176,8 @@ const Dashboard = () => {
         <StatCard label="Closed" value={totals.closed_jobs || 0} emoji="🔒" />
         <StatCard label="Total Candidates" value={totals.total_candidates || 0} emoji="👥" />
       </div>
+
+      
 
       <FilterBar
         search={search}
@@ -86,6 +209,271 @@ const Dashboard = () => {
           )}
         </div>
       </div>
+
+
+      <div className="card" style={{ marginTop: "30px" }}>
+
+  <h2>Candidate Shortlisting</h2>
+
+  <input
+    type="text"
+    placeholder="Search Job Title..."
+    value={candidateSearch}
+    onChange={(e) => setCandidateSearch(e.target.value)}
+    style={{
+      width: "100%",
+      padding: "10px",
+      marginTop: "15px",
+      marginBottom: "20px",
+      borderRadius: "8px",
+      border: "1px solid #ccc",
+    }}
+  />
+
+  {candidateSearch.trim() === "" ? (
+
+    <p>Type a Job Title to search shortlisted candidates.</p>
+
+) : filteredCandidates.length === 0 ? (
+
+    <p>No shortlisted candidates found.</p>
+
+): (
+
+    filteredCandidates.map((candidate) => (
+
+      <div
+        key={candidate.id}
+        style={{
+          border: "1px solid #ddd",
+          borderRadius: "8px",
+          padding: "15px",
+          marginBottom: "15px",
+        }}
+      >
+
+        <h3>{candidate.name}</h3>
+
+        <p>
+          <strong>Applied Job:</strong>{" "}
+          {candidate.applied_job_title}
+        </p>
+
+        <p>
+          <strong>ATS Score:</strong>{" "}
+          {candidate.ats_score}
+        </p>
+
+        <button
+            onClick={() => setSelectedCandidate(candidate)}
+          >
+            View Details
+          </button>
+
+      </div>
+
+
+    ))
+
+  )}
+  
+
+
+</div>
+      {selectedCandidate && (
+  <CandidateProfileModal
+    candidate={selectedCandidate}
+    onClose={() => setSelectedCandidate(null)}
+  />
+)}
+
+<div className="card" style={{ marginTop: "30px" }}>
+
+  <div
+    style={{
+      display: "flex",
+      justifyContent: "space-between",
+      alignItems: "center",
+      marginBottom: "20px"
+    }}
+  >
+    <h2>Scheduled Interviews</h2>
+
+    <button
+      onClick={() => setShowInterviews(!showInterviews)}
+    >
+      {showInterviews ? "Hide Interviews" : "View Interviews"}
+    </button>
+  </div>
+
+  {showInterviews && (
+
+    interviews.length === 0 ?
+
+      <p>No interviews scheduled.</p>
+
+    :
+
+      <div style={{ overflowX: "auto" }}>
+
+        <table
+          style={{
+            width: "100%",
+            borderCollapse: "collapse",
+          }}
+        >
+
+          <thead>
+
+            <tr style={{ background: "#f3f4f6" }}>
+
+              <th style={thStyle}>Candidate</th>
+
+              <th style={thStyle}>Job</th>
+
+              <th style={thStyle}>Date</th>
+
+              <th style={thStyle}>Time</th>
+
+              <th style={thStyle}>Status</th>
+
+              <th style={thStyle}>Meeting</th>
+
+              <th style={thStyle}>Actions</th>
+
+            </tr>
+
+          </thead>
+
+          <tbody>
+
+            {interviews.map((item) => (
+
+              <tr key={item.id}>
+
+                <td style={tdStyle}>
+                  {item.candidates?.name}
+                </td>
+
+                <td style={tdStyle}>
+                  {item.jobs?.title}
+                </td>
+
+                <td style={tdStyle}>
+                  {item.interview_date}
+                </td>
+
+                <td style={tdStyle}>
+                  {item.interview_time}
+                </td>
+
+                <td style={tdStyle}>
+
+                  <span
+                    style={{
+                      padding: "5px 12px",
+                      borderRadius: "20px",
+                      color: "white",
+                      background:
+                        item.status === "Scheduled"
+                          ? "#2563eb"
+                          : item.status === "Completed"
+                          ? "#16a34a"
+                          : "#dc2626"
+                    }}
+                  >
+                    {item.status}
+                  </span>
+
+                </td>
+
+                <td style={tdStyle}>
+
+                  <a
+                    href={item.meet_link}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Join Meet
+                  </a>
+
+                </td>
+
+                <td style={tdStyle}>
+
+                  <button
+                    style={{ marginRight: "8px" }}
+                    onClick={() => {
+                      console.log("Reschedule button clicked");
+                      handleReschedule(item);
+                    }}
+                  
+
+                  >
+                    Reschedule
+                  </button>
+
+                  <button
+                    style={{
+                      background: "#ef4444",
+                      color: "white"
+                    }}
+                  >
+                    Cancel
+                  </button>
+
+                </td>
+
+              </tr>
+
+            ))}
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+  )}
+
+</div>
+
+
+{showRescheduleModal && (
+
+<div
+  style={{
+    position: "fixed",
+    top: "20%",
+    left: "35%",
+    background: "white",
+    padding: "20px",
+    border: "2px solid black",
+    zIndex: 9999,
+  }}
+>
+
+  <h3>Reschedule Interview</h3>
+
+  <input
+    type="datetime-local"
+    value={newDateTime}
+    onChange={(e) => setNewDateTime(e.target.value)}
+  />
+
+  <button onClick={saveReschedule}>
+    Save
+  </button>
+
+  <button
+    onClick={() => setShowRescheduleModal(false)}
+  >
+    Cancel
+  </button>
+
+</div>
+
+)}
     </div>
   );
 };

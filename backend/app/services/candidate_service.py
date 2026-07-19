@@ -6,6 +6,7 @@ from app.database.supabase_client import supabase
 _CANDIDATE_COLUMNS = (
     "id, name, email, phone, location, total_experience_years, "
     "current_company, expected_salary, pipeline_status, created_at, job_id, "
+    "ats_score, "
     "jobs(title, company_name), "
     "candidate_profiles(skills), "
     "candidate_resumes(file_name, storage_path, uploaded_at)"
@@ -55,7 +56,7 @@ def _flatten_candidate(row: dict) -> dict:
         "resume_file_name": latest_resume.get("file_name"),
         "resume_storage_path": latest_resume.get("storage_path"),
         # No ats_score column in deployed schema yet.
-        "ats_score": None,
+        "ats_score": row.get("ats_score"),
     }
 
 
