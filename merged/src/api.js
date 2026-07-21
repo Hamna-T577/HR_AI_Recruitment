@@ -133,3 +133,9 @@ export const addCandidateNote = async (
 };
  export const scheduleInterview = (body) =>
   api.post("/interviews/schedule", body);
+
+
+ 
+
+ export const cancelInterview = (id) =>
+  api.delete(`/interviews/${id}`);

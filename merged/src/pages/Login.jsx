@@ -28,7 +28,7 @@ export default function Login() {
 
       await login(email, password);
 
-      navigate("/dashboard");
+      navigate("/");
 
     } catch (err) {
 

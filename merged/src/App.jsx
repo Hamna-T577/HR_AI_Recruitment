@@ -1,3 +1,7 @@
+import CandidateLogin from "./pages/CandidateLogin";
+import CandidateRegister from "./pages/CandidateRegister";
+import CandidateChat from "./pages/CandidateChat";
+
 import React, { useState } from "react";
 import {
   BrowserRouter,
@@ -66,28 +70,47 @@ function App() {
 
     <BrowserRouter>
 
+
+
       <Routes>
 
+
+      
+                <Route
+              path="/candidate/login"
+              element={<CandidateLogin />}
+          />
+
+          <Route
+              path="/candidate/register"
+              element={<CandidateRegister />}
+          />
+
+          <Route
+              path="/candidate/chat"
+              element={<CandidateChat />}
+          />
         {/* ---------------- Public Routes ---------------- */}
+        <Route
+    path="/hr/dashboard"
+    element={
+        <ProtectedRoute>
+            <MainLayout title="Dashboard">
+                <Dashboard />
+            </MainLayout>
+        </ProtectedRoute>
+    }
+/>
 
         <Route
-          path="/login"
-          element={
-            isAuthenticated
-              ? <Navigate to="/dashboard" />
-              : <Login />
-          }
-        />
+    path="/hr/login"
+    element={<Login />}
+/>
 
-        <Route
-          path="/register"
-          element={
-            isAuthenticated
-              ? <Navigate to="/dashboard" />
-              : <Register />
-          }
-        />
-
+<Route
+    path="/hr/register"
+    element={<Register />}
+/>
         {/* ---------------- Protected Routes ---------------- */}
 
         <Route
