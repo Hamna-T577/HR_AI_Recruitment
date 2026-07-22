@@ -42,3 +42,32 @@ def get_current_user(
         )
 
     return response.data
+
+
+
+from app.core.security import decode_token
+
+
+def get_current_candidate(
+    credentials: HTTPAuthorizationCredentials = Depends(security)
+):
+
+    token = credentials.credentials
+
+    payload = decode_token(token)
+
+    if payload is None:
+
+        raise HTTPException(
+            status_code=401,
+            detail="Invalid token."
+        )
+
+    if payload.get("role") != "candidate":
+
+        raise HTTPException(
+            status_code=401,
+            detail="Candidate token required."
+        )
+
+    return payload

@@ -169,3 +169,69 @@ class InterviewService:
         return {
             "message": "Interview Rescheduled Successfully"
         }
+
+
+    
+    def cancel_interview(
+        self,
+        interview_id
+        ):
+
+        interview = (
+            supabase
+            .table("interviews")
+            .select("*")
+            .eq("id", interview_id)
+            .single()
+            .execute()
+        )
+
+        if not interview.data:
+            raise Exception("Interview not found")
+
+        interview = interview.data
+
+        # Delete Google Calendar Event
+        self.calendar.delete_event(
+            interview["calendar_event_id"]
+        )
+
+        # Candidate Details
+        candidate = (
+            supabase
+            .table("candidates")
+            .select("name,email")
+            .eq("id", interview["candidate_id"])
+            .single()
+            .execute()
+        )
+
+        candidate = candidate.data
+
+        # Send cancellation email
+
+        email_service.send_cancel_email(
+
+            candidate_email=candidate["email"],
+
+            candidate_name=candidate["name"],
+
+            interview_date=interview["interview_date"],
+
+            interview_time=interview["interview_time"]
+
+        )
+
+        # Delete Interview Record
+
+        (
+            supabase
+            .table("interviews")
+            .delete()
+            .eq("id", interview_id)
+            .execute()
+        )
+
+        return {
+            "message": "Interview Cancelled Successfully"
+        }

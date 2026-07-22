@@ -61,3 +61,13 @@ def reschedule_interview(
         interview_id=interview_id,
         interview_datetime=request.interview_datetime
     )
+
+
+
+
+@router.delete("/{interview_id}")
+def cancel_interview(interview_id: str):
+
+    return service.cancel_interview(
+        interview_id
+    )

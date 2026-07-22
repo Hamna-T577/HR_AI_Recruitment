@@ -1,5 +1,12 @@
 # app/graph/state.py
-from typing import TypedDict, Optional
+
+from typing import TypedDict
+from fastapi import UploadFile
+
+
+# =====================================================
+# HR JD STATE
+# =====================================================
 
 class JDState(TypedDict, total=False):
     current_message: str
@@ -12,7 +19,6 @@ class JDState(TypedDict, total=False):
     employment_type: str
     required_skills: list[str]
 
-    # ADD THIS
     education_requirement: list[str]
 
     missing_fields: list
@@ -32,3 +38,31 @@ class JDState(TypedDict, total=False):
     jd_benefits: str
 
     jd_generated: bool
+
+
+# =====================================================
+# Candidate Chat State
+# =====================================================
+
+class ChatState(TypedDict, total=False):
+    message: str
+
+    history: list
+
+    sql_query: str
+
+    sql_result: list
+
+    answer: str
+
+    show_upload: bool
+
+    resume_uploaded: bool
+
+    job: dict
+
+    file: UploadFile
+
+    chat_session_id: str
+
+    resume_path: str

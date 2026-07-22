@@ -120,4 +120,19 @@ class CalendarService:
         )
 
         return updated_event
+
+
+
+    
+    def delete_event(
+        self,
+        event_id
+        ):
+
+        self.service.events().delete(
+            calendarId="primary",
+            eventId=event_id
+        ).execute()
+
+        return True
         
