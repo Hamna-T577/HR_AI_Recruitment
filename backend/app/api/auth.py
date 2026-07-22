@@ -169,6 +169,7 @@ def react_logout(request: Request):
 
     request.session.pop("user_email", None)
     request.session.pop("chat_session_id", None)
+    request.session.pop("job_token", None)
 
     return {
         "success": True,

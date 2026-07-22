@@ -40,7 +40,10 @@ def open_job(job_token: str, request: Request):
     request.session.pop("chat_session_id", None)           # Remove previous login
     request.session["job_token"] = job_token
 
-    return RedirectResponse("/login", status_code=303)
+    return RedirectResponse(
+            f"/login?token={job_token}",
+            status_code=303
+        )
 
 # ============================================================
 # Greeting
@@ -56,6 +59,7 @@ def open_job(job_token: str, request: Request):
 def save_job_token(token: str, request: Request):
 
     request.session["job_token"] = token
+    print("Saving token:", token)
 
     print("Saved Job Token:", token)
     print("SESSION AFTER SAVE")

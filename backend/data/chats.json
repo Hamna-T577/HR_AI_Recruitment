@@ -957,5 +957,109 @@
     },
     "created_at": "2026-07-21T15:55:39.673718",
     "updated_at": "2026-07-21T15:55:39.673718"
+  },
+  "129786a3-fcc1-4384-80e0-1821698f051c": {
+    "chat_id": "129786a3-fcc1-4384-80e0-1821698f051c",
+    "title": "AI Developer",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ai developer in chennai , Y tech, 4 year, full time",
+        "timestamp": "2026-07-22T16:16:23.438851"
+      },
+      {
+        "role": "assistant",
+        "content": "\n# Job Summary\n\nWe are seeking an experienced AI Developer to join our team at Y Tech in Chennai. As an AI Developer, you will be responsible for designing and implementing AI strategies, developing and deploying machine learning algorithms, and improving operational workflows by automating processes with AI technology.\n\n# Responsibilities\n\nConsult with stakeholders to design and implement an AI strategy, Develop and deploy machine learning algorithms, Conduct routine tests on AI systems, Work with data professionals to incorporate models into decision-making processes, Improve operational workflows by automating processes with AI technology\n\n# Requirements\n\nStrong knowledge of natural language processing, deep learning, computer vision, and neural networks, Ability to code in Python, Java, R, or C++, Familiarity with AI frameworks such as PyTorch, Theano, Scikit-Learn, and Keras\n\n# Education\n\nBachelor's Degree, Master's Degree\n\n# Benefits\n\nCompetitive salary (₹4 LPA - ₹50+ LPA), Opportunity to work with a leading tech company, Collaborative and dynamic work environment\n\n\n---\n\n**Would you like to modify anything before saving?**\n\nExamples:\n• Increase experience to 3 years\n• Add AWS as required skill\n• Make it Remote\n• Increase salary\n• Remove Docker\n• Change education to MCA\n\nIf everything looks good, click **Submit Job**.\n",
+        "timestamp": "2026-07-22T16:16:23.485053"
+      }
+    ],
+    "draft": {
+      "title": "AI Developer",
+      "company_name": "Y Tech",
+      "location": "Chennai",
+      "salary_range": "₹4 LPA - ₹50+ LPA",
+      "experience_years": "4 year",
+      "employment_type": "full time",
+      "required_skills": [
+        "Communication skills",
+        "Analytical skills",
+        "Business sense",
+        "Programming skills",
+        "Statistical skills",
+        "Knowledge of Algorithms",
+        "Natural Language Processing"
+      ],
+      "education_requirement": [
+        "Bachelor's Degree",
+        "Master's Degree"
+      ],
+      "generated_jd": "\n# Job Summary\n\nWe are seeking an experienced AI Developer to join our team at Y Tech in Chennai. As an AI Developer, you will be responsible for designing and implementing AI strategies, developing and deploying machine learning algorithms, and improving operational workflows by automating processes with AI technology.\n\n# Responsibilities\n\nConsult with stakeholders to design and implement an AI strategy, Develop and deploy machine learning algorithms, Conduct routine tests on AI systems, Work with data professionals to incorporate models into decision-making processes, Improve operational workflows by automating processes with AI technology\n\n# Requirements\n\nStrong knowledge of natural language processing, deep learning, computer vision, and neural networks, Ability to code in Python, Java, R, or C++, Familiarity with AI frameworks such as PyTorch, Theano, Scikit-Learn, and Keras\n\n# Education\n\nBachelor's Degree, Master's Degree\n\n# Benefits\n\nCompetitive salary (₹4 LPA - ₹50+ LPA), Opportunity to work with a leading tech company, Collaborative and dynamic work environment\n",
+      "research_data": {
+        "query": "AI Developer job description,\nrequired skills,\nresponsibilities,\nrequirements,\nsalary range in India",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://skillfloor.com/blog/ai-salary-in-india",
+            "title": "AI Salary in India: Entry-Level to Expert Pay Guide 2026 - Skillfloor",
+            "content": "At this stage, AI Salary in India reflects a strong combination of advanced technical expertise, leadership skills, and the ability to deliver high-impact AI solutions.\n\n## AI Salary in India by Job Role\n\nSalaries in the AI field vary significantly depending on the specific job role, responsibilities, and required expertise. Each position plays a unique part in shaping the overall AI Salary in India trends.\n\nAI Engineer Salary in India\n\n Entry-level: ₹5–8 LPA\n Mid-level: ₹15–30 LPA\n Senior-level: ₹40 LPA and above\n\nMachine Learning Engineer Salary in India\n\n Average range: ₹10–20 LPA\n High-end roles: ₹35 LPA and above\n\nData Scientist Salary in India\n\n Freshers: ₹6–10 LPA\n Experienced professionals: ₹20–40 LPA\n\nAI Researcher Salary in India [...] What Drives Salary Growth at Mid-Level?\n\n Strong analytical and problem-solving skills\n Experience with model deployment and MLOps\n Domain knowledge in sectors like finance, healthcare, or e-commerce\n Hands-on expertise with cloud platforms such as AWS or Azure\n\n## AI Salary in India for Senior Professionals (7–10 Years)\n\nSenior AI professionals are responsible for designing and managing large-scale AI systems while mentoring teams and shaping technical direction. Their role goes beyond development and focuses on strategy, architecture, and long-term impact.\n\nSenior AI Job Titles\n\n Senior AI Engineer\n Lead Data Scientist\n AI Solutions Architect\n AI Research Scientist\n\nSenior-Level AI Salary in India\n\n ₹30 LPA – ₹50 LPA on average\n ₹60 LPA and above for highly specialized or niche roles [...] Average AI Salary in India (Overall Range)\n\n Minimum: ₹4 LPA\n Average: ₹10–15 LPA\n Maximum: ₹50+ LPA (for senior and niche roles)\n\nThis broad salary range exists because AI roles differ significantly in terms of complexity, responsibility, and business impact.\n\n## AI Salary in India for Entry-Level Professionals (0–2 Years)\n\nEntry-level AI professionals typically include fresh graduates and individuals transitioning from other technical fields who possess basic AI and data skills. These roles focus on learning, implementation, and supporting senior team members.\n\nCommon Entry-Level AI Roles\n\n Junior AI Engineer\n Machine Learning Engineer (Fresher)\n AI-focused Data Analyst\n NLP Engineer (Trainee)\n AI Research Assistant\n\nEntry-Level AI Salary in India",
+            "score": 0.7447496,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.careers360.com/careers/ai-developer",
+            "title": "How to Become a AI Developer - Salary, Qualification, Skills, Role and Responsibilities",
+            "content": "### Steps to become a AI Developer\n\nAn AI Developer is a professional who develops artificial intelligence software and applications. If you are interested in artificial intelligence, algorithms and computer programming then an AI Developer career is the best option for you. If you are looking for the details on how to become an AI Developer in India then below we have provided step-by-step guidance.\n\n1. Identifying the Skills\n2. Enrol in Formal Training/Course\n3. Develop Knowledge of Concepts\n4. Build a Strong Resume\n5. Pursue Certification Courses\n6. Explore Internship Opportunities\n7. Find Job and Apply\n8. Begin your Career\n\n01 Step\n\n### Identifying the Skills [...] 07 Step\n\n### Find Job and Apply\n\nAs the technology is increasing every day, an AI Developer is in high demand in various industries such as healthcare, finance, manufacturing and IT. You can apply for entry-level jobs gain some years of work experience and apply for the AI Developer jobs.\n\n08 Step\n\n### Begin your Career\n\nAfter applying for the AI Developer jobs, prepare for the interview and attend some of them. After passing the interview, you will have some of the offer letters. You must choose the best offer and begin your career as an AI Developer.\n\n## What are the skills and qualities required to become a/an AI Developer?\n\n Communication skills\n Analytical skills\n Business sense\n Programming skills\n Statistical skills\n Knowledge of Algorithms\n Natural Language Processing [...] Communication Skills:An individual will be working extensively on data. An AI engineer’s stakeholders will depend on them to solve their critical problems. An Individual is required to communicate findings efficiently. Also, having good communication skills will make the AI developer go to places and establish a good rapport with stakeholders.\n\nAnalytical Skills: To make a career as an AI developer, one has to gear up fast to fact-check the numbers and data. This requires analytical thinking. An AI developer also has to put questions to the data analytics team to ascertain the feasibility of data and brainstorm with the key stakeholders.",
+            "score": 0.74161834,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.terminal.io/job-descriptions/ai-developer-job-description-template",
+            "title": "AI Developer Job Description Template - Terminal.io - Terminal.io",
+            "content": "Sample Job Responsibilities for AI Developer:  \n  \n- Consult with stakeholders to design and implement an AI strategy  \n- Develop and deploy machine learning algorithms  \n- Conduct routine tests on AI systems  \n- Work with data professionals to incorporate models into decision-making processes  \n- Improve operational workflows by automating processes with AI technology  \n- [Insert any others…]\n\n### Must-have Skills and Qualifications\n\nEvery job role has non-negotiable requirements for success, commonly referred to as “must-have skills.” Using simple and concise language, outline any mandatory prerequisites (if available), such as education, certifications, technical skills, programming languages, software competencies, and work experience. [...] ### Job Responsibilities\n\n- Consult with stakeholders to design and implement an AI strategy  \n- Develop and deploy machine learning algorithms  \n- Conduct routine tests on AI systems  \n- Work with data professionals to incorporate models into decision-making processes  \n- Improve operational workflows by automating processes with AI technology  \n- [Insert any others…]\n\n### Must Have Qualifications\n\n- [-] years of experience working as an AI developer   \n- Strong knowledge of natural language processing, deep learning, computer vision, and neural networks   \n- Ability to code in Python, Java, R, or C++   \n- Familiarity with AI frameworks such as PyTorch, Theano, Scikit-Learn, and Keras   \n- [Insert any others…]\n\n### Nice to Have Qualifications [...] ### Nice to Have Qualifications\n\n- Bachelor’s degree or higher in computer science, software development, information technology, or similar fields   \n- Superb time management skills   \n- Exceptional critical thinking skills   \n- [Insert any others…]\n\nGuide To\n\n### Hiring UX Developers\n\n AI Developer Job Description Overview\n AI Developer Job Titles\n About the Company\n AI Developer Job Responsibilities\n Must-have Skills and Qualifications\n Nice-to-have Skills and Qualifications\n Salary, Benefits, and Perks\n\n### AI Developer Job Description Overview",
+            "score": 0.73778254,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.scaler.com/blog/ai-engineer-salary-in-india-job-roles-skills-and-top-companies",
+            "title": "AI Engineer Salary in India 2026: Job Roles, Skills and Top Companies - Scaler",
+            "content": "|  |  |  |  |\n ---  --- |\n| Experience Level | Average Annual Salary (₹) | Range (₹) | Common Job Titles |\n| Entry-Level (0–2 yrs) | ₹7,00,000 | ₹4L – ₹10L | AI Engineer, ML Associate |\n| Mid-Level (3–6 yrs) | ₹15,00,000 | ₹10L – ₹22L | Machine Learning Engineer, AI Developer |\n| Senior-Level (7–10 yrs) | ₹28,00,000 | ₹20L – ₹40L | Lead AI Engineer, Data Scientist |\n| Expert/Architect (10+ yrs) | ₹45,00,000+ | ₹35L – ₹60L+ | AI Architect, Research Scientist | [...] AI engineers help companies understand customer behavior, detect risks, and build automated workflows. Since their work directly affects accuracy and performance, the ai engineer salary in India 2026 is higher than many other technical roles. Their responsibilities include building models, improving performance, and ensuring systems run reliably in real environments. [...] ## Top Companies Hiring AI Engineers in India (2026)\n\nThese companies offer some of the highest artificial intelligence engineer salary packages because they work on global scale AI problems.\n\n|  |  |  |\n --- \n| Company | Focus Area | Average Salary (₹) |\n| Google India | Generative AI, TensorFlow R&D | ₹45L+ |\n| Microsoft India | AI for Azure & Copilot | ₹38L |\n| Amazon (AWS) | AI for Cloud Automation | ₹35L |\n| TCS | AI Implementation for Enterprises | ₹18L |\n| Infosys | Applied AI & Data Platforms | ₹16L |\n| Wipro | Automation & Cognitive Computing | ₹15L |\n| Accenture | AI Consulting & NLP Systems | ₹20L |\n| IBM | Watson AI & MLOps Solutions | ₹25L |\n| Fractal Analytics | AI Strategy & Analytics | ₹22L |\n| NVIDIA | Deep Learning & Computer Vision | ₹50L+ |",
+            "score": 0.69049704,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.lingayasvidyapeeth.edu.in/ai-developer-career-guide",
+            "title": "AI Developer Career Guide 2026: Skills, Salaries, and Roadmap",
+            "content": "A B.Tech CSE in AI (2022 batch) student, Vikram Singh worked hard on projects. He built a smart vision tool. He also took part in AI hackathons. With strong guidance from faculty, he gained confidence.\n\nAfter graduation, he got a package of ₹28 LPA from a top tech firm. His story inspires many new students. It also shows how strong guidance can shape your AI Developer Career.\n\n## Conclusion\n\nAI is the future. It powers every sector today. It will grow even more by 2026. So starting an AI Developer Career now is a smart decision. You only need clear steps, the right skills, and a strong learning path. [...] ### Step 2: Study AI and ML Concepts\n\nLearn how machines learn. Learn neural networks. Learn data handling. These ideas build your AI base.\n\n### Step 3: Work on Projects\n\nProjects help you grow fast. Build small apps. Try chatbots. Try prediction models. Try image recognition. Each project adds value to your AI Developer Career.\n\n### Step 4: Do Internships\n\nInternships give real experience. They teach teamwork. They teach industry tools.\n\n### Step 5: Join a Good Course or Degree\n\nA strong degree boosts your profile. Lingaya’s Vidyapeeth offers top programs in AI. They match industry needs. They also guide you with placement support.\n\n### Step 6: Keep Practicing\n\nAI keeps changing. So constant practice is key. Update your skills often. Learn new tools each year. [...] ### Diplomas and Short-Term Programs\n\nThese short courses help you sharpen your skills fast.\n\nIf you want structured learning with placement support, Lingaya’s Vidyapeeth is a great choice. Their AI labs and curriculum follow modern trends. They help you build a strong AI Developer Career step by step.\n\n### Salary Range for AI-Related Jobs\n\nSalary is one of the strongest reasons students choose AI. It is one of the highest-paying fields today. And it will grow even more by 2026.\n\nHere is a simple breakdown:\n\nIn global markets, salaries are even higher. Many fresh graduates with good projects get foreign job offers. A strong degree from a good university improves your chances.",
+            "score": 0.6326168,
+            "raw_content": null
+          }
+        ],
+        "response_time": 4.91,
+        "request_id": "65f6f3db-b7db-417d-abf3-d1b2e62277ac"
+      },
+      "research_summary": "SKILLS:\nCommunication skills, Analytical skills, Business sense, Programming skills, Statistical skills, Knowledge of Algorithms, Natural Language Processing\n\nSALARY:\n₹4 LPA - ₹50+ LPA\n\nRESPONSIBILITIES:\nConsult with stakeholders to design and implement an AI strategy, Develop and deploy machine learning algorithms, Conduct routine tests on AI systems, Work with data professionals to incorporate models into decision-making processes, Improve operational workflows by automating processes with AI technology\n\nREQUIREMENTS:\nStrong knowledge of natural language processing, deep learning, computer vision, and neural networks, Ability to code in Python, Java, R, or C++, Familiarity with AI frameworks such as PyTorch, Theano, Scikit-Learn, and Keras, Bachelor’s degree or higher in computer science, software development, information technology, or similar fields",
+      "suggested_skills": [
+        "Communication skills",
+        "Analytical skills",
+        "Business sense",
+        "Programming skills",
+        "Statistical skills",
+        "Knowledge of Algorithms",
+        "Natural Language Processing"
+      ],
+      "suggested_salary": "₹4 LPA - ₹50+ LPA",
+      "jd_summary": "We are seeking an experienced AI Developer to join our team at Y Tech in Chennai. As an AI Developer, you will be responsible for designing and implementing AI strategies, developing and deploying machine learning algorithms, and improving operational workflows by automating processes with AI technology.",
+      "jd_responsibilities": "Consult with stakeholders to design and implement an AI strategy, Develop and deploy machine learning algorithms, Conduct routine tests on AI systems, Work with data professionals to incorporate models into decision-making processes, Improve operational workflows by automating processes with AI technology",
+      "jd_requirements": "Strong knowledge of natural language processing, deep learning, computer vision, and neural networks, Ability to code in Python, Java, R, or C++, Familiarity with AI frameworks such as PyTorch, Theano, Scikit-Learn, and Keras",
+      "jd_benefits": "Competitive salary (₹4 LPA - ₹50+ LPA), Opportunity to work with a leading tech company, Collaborative and dynamic work environment",
+      "jd_generated": true,
+      "job_saved": true,
+      "job_id": "c7f0f4c1-c3ea-4420-8afb-5b8e04bf3bf1",
+      "questions_generated": true
+    },
+    "created_at": "2026-07-22T16:15:43.684948",
+    "updated_at": "2026-07-22T16:17:03.745116"
   }
 }
