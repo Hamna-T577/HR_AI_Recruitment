@@ -191,6 +191,8 @@ const data = await searchCandidates(params);
         <CandidateProfileModal
           candidate={selected}
           onClose={() => setSelected(null)}
+          showScheduleButton={false}
+
         />
       )}
 

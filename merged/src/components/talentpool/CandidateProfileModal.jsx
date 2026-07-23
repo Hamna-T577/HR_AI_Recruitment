@@ -25,7 +25,11 @@ const Section = ({ title, children }) => (
   </div>
 );
 
-export default function CandidateProfileModal({ candidate, onClose }) {
+export default function CandidateProfileModal({
+  candidate,
+  onClose,
+  showScheduleButton = false,
+}) {
   if (!candidate) return null;
 
   // 2. State variables for Recruiter Notes
@@ -265,12 +269,14 @@ export default function CandidateProfileModal({ candidate, onClose }) {
         {/* Footer */}
         <div className="modal-footer">
 
+  {showScheduleButton && (
   <button
     className="btn-primary"
     onClick={() => setShowScheduleModal(true)}
   >
     Schedule Interview
   </button>
+)}
 
   {candidate.resume_storage_path && (
     <button
@@ -291,11 +297,11 @@ export default function CandidateProfileModal({ candidate, onClose }) {
   </button>
 
 </div>
-        {showScheduleModal && (
-    <ScheduleInterviewModal
-        candidate={candidate}
-        onClose={() => setShowScheduleModal(false)}
-    />
+        {showScheduleButton && showScheduleModal && (
+  <ScheduleInterviewModal
+    candidate={candidate}
+    onClose={() => setShowScheduleModal(false)}
+  />
 )}
 
       </div>

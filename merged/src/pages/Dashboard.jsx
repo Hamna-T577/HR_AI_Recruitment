@@ -828,6 +828,8 @@ const tdStyle = {
   <CandidateProfileModal
     candidate={selectedCandidate}
     onClose={() => setSelectedCandidate(null)}
+    showScheduleButton={true}
+
   />
 )}
 

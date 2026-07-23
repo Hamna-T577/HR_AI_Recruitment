@@ -52,11 +52,15 @@ export default function CandidateLogin() {
 
 // }
 
-            const response = await candidateLogin({
-                email,
-                password,
-                job_token: params.get("token"),
-            });
+            const jobToken =
+            params.get("token") ||
+            localStorage.getItem("job_token");
+
+        const response = await candidateLogin({
+            email,
+            password,
+            job_token: jobToken,
+        });
 
             localStorage.setItem(
                 "candidate_token",

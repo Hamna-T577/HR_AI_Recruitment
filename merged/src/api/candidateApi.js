@@ -38,9 +38,14 @@ export const candidateRegister = (data) =>
 
 export const candidateLogin = (data) =>
     api.post("/candidate/api/login", data);
+export const candidateLogout = async () => {
 
-export const candidateLogout = () =>
-    api.post("/candidate/api/logout");
+    await api.post("/candidate/api/logout");
+
+    localStorage.removeItem("candidate_token");
+    localStorage.removeItem("candidate_user");
+    localStorage.removeItem("job_token");
+};
 // ----------------------------------
 // Greeting
 // ----------------------------------
