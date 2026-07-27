@@ -7,10 +7,13 @@ from PIL import Image
 
 import pytesseract
 from docx import Document
-pytesseract.pytesseract.tesseract_cmd = (
-        r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+import os
+import platform
 
-)
+if platform.system() == "Windows":
+    pytesseract.pytesseract.tesseract_cmd = (
+        r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+    )
 
 class ParserService:
 

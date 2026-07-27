@@ -1,0 +1,50 @@
+
+
+services:
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+
+    container_name: hr_backend
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./backend:/app
+      - ./files:/app/files
+
+    env_file:
+      - .env
+
+    restart: unless-stopped
+
+    command: >
+      uvicorn main:app
+      --host 0.0.0.0
+      --port 8000
+      --reload
+
+
+  frontend:
+    build:
+      context: ./merged
+      dockerfile: Dockerfile
+
+    container_name: hr_frontend
+
+    ports:
+      - "3000:3000"
+
+    volumes:
+      - ./merged:/app
+      - /app/node_modules
+
+    depends_on:
+      - backend
+
+    restart: unless-stopped
+
+    command: npm run dev -- --host

@@ -1,0 +1,38 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+logs/
+
+# Git
+.git
+.gitignore
+
+# Environment
+.env
+
+# Node
+node_modules/
+npm-debug.log
+
+# React Build
+dist/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Uploaded temporary files
+*.tmp
