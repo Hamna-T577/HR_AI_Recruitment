@@ -278,7 +278,7 @@ export default function CandidateProfileModal({
   </button>
 )}
 
-  {candidate.resume_storage_path && (
+  {/* {candidate.resume_storage_path && (
     <button
       className="btn-primary"
       onClick={() =>
@@ -287,7 +287,7 @@ export default function CandidateProfileModal({
     >
       View Resume
     </button>
-  )}
+  )} */}
 
   <button
     className="btn-secondary"
